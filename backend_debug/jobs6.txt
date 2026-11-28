@@ -1,0 +1,4 @@
+bilbao_w2 g_bushabs --bush-abs-tdsm
+bilbao_w2 c_bushabs --bush-abs-tdsm CPU
+kronhuset g_bushabs --bush-abs-tdsm
+kronhuset c_bushabs --bush-abs-tdsm CPU

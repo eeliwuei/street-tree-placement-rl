@@ -1,0 +1,16 @@
+# Field check at three Los Angeles schoolyards (satellite/scripts/p3).
+# Interpreters: TREE_RL_PY_SAT (p3_naip, p3_layers), TREE_RL_PY_LIDAR (p3_ept), TREE_RL_PY_SOLWEIG (p3_insitu*).
+# This file also contains solweig, so one environment built from it can serve all three variables.
+# The contrast and fit scripts alone need only numpy, pandas and pyproj.
+numpy
+scipy
+pandas
+rasterio
+pyproj
+shapely>=2
+scikit-image
+matplotlib
+pystac-client
+planetary-computer
+laspy[lazrs]
+solweig==0.1.0b103  # CPU mode via SOLWEIG_NO_GPU=1

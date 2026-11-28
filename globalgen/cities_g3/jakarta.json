@@ -1,0 +1,370 @@
+{
+ "city": "jakarta",
+ "label": "Jakarta (Menteng)",
+ "lat": -6.19,
+ "lon": 106.83,
+ "epsg": 32748,
+ "window": [
+  701700,
+  9314700,
+  703200,
+  9316200
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Af",
+  "koppen_mode5km": "Af",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "IDN_JW_Jakarta.Obs.967450_TMYx.2004-2018.zip",
+  "station_lat": -6.183,
+  "station_lon": 106.833,
+  "distance_km": 0.8,
+  "url": "https://climate.onebuilding.org/WMO_Region_5_Southwest_Pacific/IDN_Indonesia/JW_Jawa/IDN_JW_Jakarta.Obs.967450_TMYx.2004-2018.zip",
+  "period": "2004-2018"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g3_jakarta_t0000_0300",
+   "role": "train",
+   "building": 0.321,
+   "canopy": 0.262,
+   "water": 0.003,
+   "relief": 3.7,
+   "real_height_share": 0.505,
+   "flags": [
+    "many_buildings_missing_in_footprints"
+   ],
+   "google_qc": {
+    "google_building_cells": 34859,
+    "google_far_from_footprints_ratio": 0.1621,
+    "google_building_without_footprint": 0.371,
+    "footprint_without_google_building": 0.2493,
+    "canopy_on_google_building": 0.0541
+   }
+  },
+  {
+   "name": "g3_jakarta_t0000_0600",
+   "role": "train",
+   "building": 0.342,
+   "canopy": 0.209,
+   "water": 0.0,
+   "relief": 3.4,
+   "real_height_share": 0.474,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 32752,
+    "google_far_from_footprints_ratio": 0.1192,
+    "google_building_without_footprint": 0.3505,
+    "footprint_without_google_building": 0.3107,
+    "canopy_on_google_building": 0.0603
+   }
+  },
+  {
+   "name": "g3_jakarta_t0000_1200",
+   "role": "train",
+   "building": 0.287,
+   "canopy": 0.209,
+   "water": 0.002,
+   "relief": 1.7,
+   "real_height_share": 0.241,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 30116,
+    "google_far_from_footprints_ratio": 0.1088,
+    "google_building_without_footprint": 0.3498,
+    "footprint_without_google_building": 0.2604,
+    "canopy_on_google_building": 0.0618
+   }
+  },
+  {
+   "name": "g3_jakarta_t0300_0900",
+   "role": "train",
+   "building": 0.367,
+   "canopy": 0.261,
+   "water": 0.001,
+   "relief": 1.6,
+   "real_height_share": 0.363,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 36824,
+    "google_far_from_footprints_ratio": 0.0884,
+    "google_building_without_footprint": 0.3582,
+    "footprint_without_google_building": 0.3075,
+    "canopy_on_google_building": 0.064
+   }
+  },
+  {
+   "name": "g3_jakarta_t0600_0300",
+   "role": "test",
+   "building": 0.33,
+   "canopy": 0.298,
+   "water": 0.0,
+   "relief": 2.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 34487,
+    "google_far_from_footprints_ratio": 0.0663,
+    "google_building_without_footprint": 0.4017,
+    "footprint_without_google_building": 0.3365,
+    "canopy_on_google_building": 0.0861
+   }
+  },
+  {
+   "name": "g3_jakarta_t0600_0900",
+   "role": "test",
+   "building": 0.347,
+   "canopy": 0.185,
+   "water": 0.0,
+   "relief": 3.2,
+   "real_height_share": 0.069,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 38799,
+    "google_far_from_footprints_ratio": 0.1558,
+    "google_building_without_footprint": 0.4231,
+    "footprint_without_google_building": 0.2981,
+    "canopy_on_google_building": 0.0692
+   }
+  },
+  {
+   "name": "g3_jakarta_t0900_0300",
+   "role": "train",
+   "building": 0.322,
+   "canopy": 0.446,
+   "water": 0.001,
+   "relief": 2.6,
+   "real_height_share": 0.05,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 35569,
+    "google_far_from_footprints_ratio": 0.0728,
+    "google_building_without_footprint": 0.3783,
+    "footprint_without_google_building": 0.2515,
+    "canopy_on_google_building": 0.068
+   }
+  },
+  {
+   "name": "g3_jakarta_t0900_0900",
+   "role": "train",
+   "building": 0.363,
+   "canopy": 0.235,
+   "water": 0.0,
+   "relief": 3.9,
+   "real_height_share": 0.304,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 36457,
+    "google_far_from_footprints_ratio": 0.0888,
+    "google_building_without_footprint": 0.3396,
+    "footprint_without_google_building": 0.2653,
+    "canopy_on_google_building": 0.0433
+   }
+  },
+  {
+   "name": "g3_jakarta_t0900_1200",
+   "role": "train",
+   "building": 0.308,
+   "canopy": 0.189,
+   "water": 0.0,
+   "relief": 2.0,
+   "real_height_share": 0.409,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 32361,
+    "google_far_from_footprints_ratio": 0.1192,
+    "google_building_without_footprint": 0.4156,
+    "footprint_without_google_building": 0.3273,
+    "canopy_on_google_building": 0.0216
+   }
+  },
+  {
+   "name": "g3_jakarta_t1200_0300",
+   "role": "train",
+   "building": 0.36,
+   "canopy": 0.26,
+   "water": 0.0,
+   "relief": 2.9,
+   "real_height_share": 0.052,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 39945,
+    "google_far_from_footprints_ratio": 0.0935,
+    "google_building_without_footprint": 0.3794,
+    "footprint_without_google_building": 0.2513,
+    "canopy_on_google_building": 0.0582
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/jakarta_32748_701700_9314700_703200_9316200/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-05-31"
+  ],
+  "google_covered": true,
+  "default_height_m": 5.5625,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0925,
+   "components": 711
+  },
+  "building_source_shares_window": {
+   "gba": 0.0021,
+   "ghsl": 0.0007,
+   "google": 0.7947,
+   "ov_floors": 0.1827,
+   "ov_height": 0.0198
+  },
+  "worldcover_tiles": [
+   "S09E105"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S07_00_E106_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R10_C29"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "jakarta",
+  "epsg": 32748,
+  "window": [
+   701700,
+   9314700,
+   703200,
+   9316200
+  ],
+  "overture": {
+   "n": 3585,
+   "bytes": 8662726
+  },
+  "gba": {
+   "n": 4306,
+   "bytes": 11141094
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/2e69c_2023_06_30/tile_JDbRGh8s2A8.tif"
+   ],
+   "year": 2023,
+   "bytes": 15238801,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R10_C29"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "310012111"
+   ],
+   "dates": [],
+   "bytes": 9569267,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "3100121113"
+   ],
+   "dates": [
+    "2019-05-31"
+   ],
+   "bytes": 506943,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "S09E105"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_S07_00_E106_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 10,
+   "bytes": 18227207,
+   "subtypes": [
+    "human_made",
+    "river",
+    "water"
+   ],
+   "classes": [
+    "river",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 187.1
+ }
+}

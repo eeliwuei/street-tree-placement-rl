@@ -1,0 +1,307 @@
+{
+ "city": "shanghai",
+ "label": "Shanghai (Huangpu / Jing'an)",
+ "lat": 31.23,
+ "lon": 121.46,
+ "epsg": 32651,
+ "window": [
+  352500,
+  3455400,
+  354000,
+  3456900
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Cfa",
+  "koppen_mode5km": "Cfa",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "CHN_SH_Shanghai-Hongqiao.Intl.AP.583670_TMYx.2009-2023.zip",
+  "station_lat": 31.198,
+  "station_lon": 121.336,
+  "distance_km": 12.3,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/CHN_China/SH_Shanghai/CHN_SH_Shanghai-Hongqiao.Intl.AP.583670_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g3_shanghai_t0000_0300",
+   "role": "train",
+   "building": 0.344,
+   "canopy": 0.282,
+   "water": 0.0,
+   "relief": 2.6,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_shanghai_t0000_0600",
+   "role": "train",
+   "building": 0.428,
+   "canopy": 0.138,
+   "water": 0.0,
+   "relief": 3.9,
+   "real_height_share": 0.002,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_shanghai_t0000_1200",
+   "role": "train",
+   "building": 0.287,
+   "canopy": 0.442,
+   "water": 0.0,
+   "relief": 1.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_shanghai_t0300_0900",
+   "role": "train",
+   "building": 0.346,
+   "canopy": 0.265,
+   "water": 0.0,
+   "relief": 4.1,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_shanghai_t0600_0300",
+   "role": "test",
+   "building": 0.267,
+   "canopy": 0.354,
+   "water": 0.033,
+   "relief": 2.8,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_shanghai_t0600_0900",
+   "role": "test",
+   "building": 0.344,
+   "canopy": 0.287,
+   "water": 0.0,
+   "relief": 1.6,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_shanghai_t0900_0300",
+   "role": "train",
+   "building": 0.17,
+   "canopy": 0.5,
+   "water": 0.025,
+   "relief": 2.3,
+   "real_height_share": 0.007,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_shanghai_t0900_0900",
+   "role": "train",
+   "building": 0.295,
+   "canopy": 0.144,
+   "water": 0.0,
+   "relief": 1.1,
+   "real_height_share": 0.089,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_shanghai_t0900_1200",
+   "role": "train",
+   "building": 0.148,
+   "canopy": 0.322,
+   "water": 0.0,
+   "relief": 2.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_shanghai_t1200_0300",
+   "role": "train",
+   "building": 0.31,
+   "canopy": 0.267,
+   "water": 0.0,
+   "relief": 1.0,
+   "real_height_share": 0.25,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/shanghai_32651_352500_3455400_354000_3456900/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-11-09"
+  ],
+  "google_covered": false,
+  "default_height_m": 11.05320930480957,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0445
+  },
+  "building_source_shares_window": {
+   "gba": 0.9567,
+   "ghsl": 0.0034,
+   "ov_floors": 0.0232,
+   "ov_height": 0.0167
+  },
+  "worldcover_tiles": [
+   "N30E120"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N31_00_E121_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C30"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "shanghai",
+  "epsg": 32651,
+  "window": [
+   352500,
+   3455400,
+   354000,
+   3456900
+  ],
+  "overture": {
+   "n": 1830,
+   "bytes": 4685105
+  },
+  "gba": {
+   "n": 2082,
+   "bytes": 6363302
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C30"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "132121102"
+   ],
+   "dates": [],
+   "bytes": 8717126,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1321211021"
+   ],
+   "dates": [
+    "2019-11-09"
+   ],
+   "bytes": 609836,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N30E120"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N31_00_E121_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 7,
+   "bytes": 11168250,
+   "subtypes": [
+    "ocean",
+    "pond",
+    "reservoir",
+    "river",
+    "water"
+   ],
+   "classes": [
+    "ocean",
+    "pond",
+    "reservoir",
+    "river",
+    "water"
+   ],
+   "ocean_polygons": 1
+  },
+  "fetch_seconds": 49.4
+ }
+}

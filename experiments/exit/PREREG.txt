@@ -1,0 +1,22 @@
+ExIt round 0 pre-registration (2026-11-27, fixed before launch and before any result was available)
+Split split_v1.json, sha256 prefix 4290fd3560ba2260: val = 5 whole cities (g3_delhi, g3_dubai, g3_kolkata, g3_madrid, g3_santiago), 80 conditions; imit 664; held_out 332 (unseen 162 / seen 170).
+Demonstrations demos_r0.jsonl (c9ce63633abb5c58): for every imit condition the best physics-evaluated design in the 9 corrected-physics training logs; mean R 1.0700, init argmax 1.0600, gap mean +1.01 / median +0.73 percentage points.
+Control demos_c1.jsonl (7012d3a0bb967966): the initial policy's own argmax designs (same imitation pressure and sharpening, but no new information).
+Initial policy p16surr_from_p11/last.pt (= best.pt, iteration 40). Code: the ExIt development version of policy/train_policy.py (policy/train_policy_exitdev_v1.py in this repository); with its switches at their defaults (off) it was checked line by line to be equivalent to train_policy.py.
+Arms (--exit-only, 30 epochs, each epoch passes over all demonstrations, one Adam step per 32 conditions, constant lr 1e-4, KL(pi_init || pi) coefficient 0.05, evaluation on val every 2 epochs, best.pt selected by the val mean):
+  C0      iters 0: evaluation of the initial policy on all conditions on the evaluation machine (baseline; the original p16surr record was computed on a different GPU machine, and the argmax differs at near ties in 3/80 conditions)
+  E0-lse  s1, s2: demos_r0, lse objective (main arm)
+  E0-max  s1: demos_r0, max objective
+  C1-self s1, s2: demos_c1, lse objective
+Primary endpoint: mean argmax physics ratio of best.pt on the held-out conditions, with the 20 blocks of the 5 validation cities removed from the held-out set (312 conditions; final_best_summary.test_excl_valcity_A). Also reported: all 332, unseen 162, seen, small/large trees.
+Statistics: delta = per-condition difference of the two-seed mean of an arm (against C0 or against C1), 90 % CI from a city-cluster bootstrap (10,000 resamples).
+Continue (round 0b GRPO + imitation, round 1 with new hill-climbing demonstrations) only if all three hold:
+  (a) E0-lse - C0 >= +0.3 percentage points with CI lower bound > 0;
+  (b) E0-lse - C1 >= +0.2 percentage points;
+  (c) on unseen, E0-lse - C0 >= 0.
+Otherwise interpret as follows and stop: imit gain below +0.3 = loss or capacity problem (check top1, max arm); imit gain >= +0.6 while val/held-out < +0.1 = only the training conditions were memorised; E0 ~ C1 = the gain comes from sharpening/regularisation rather than from the demonstrations; gain on seen only = transfer within the same cities only.
+Known limitations: the val cities were used when the initial policy was trained (val measures the drift caused by imitation, not entirely new cities); one run per arm and seed; randomness only from the order of the demonstrations.
+
+Addendum (2026-11-27 02:10 UTC, after looking only at training diagnostics and val at epoch 2, no held-out results):
+At lr 1e-4, C1 (imitating itself) drops top1 from 1.0 to 0.44, KL(pi_init || pi) rises to 1.3 and val goes 1.0477 -> 1.0455, which shows that the update step itself damages the policy.
+A pair of low learning-rate arms is added: E0-lse-lr2e-5 (s1) and C1-lr2e-5 (s1), otherwise as above. Interpretation as above; the lr 2e-5 pair is compared on its own (E0 vs C1 vs C0) and not pooled with the lr 1e-4 arms.

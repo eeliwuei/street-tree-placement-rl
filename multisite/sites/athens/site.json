@@ -1,0 +1,19 @@
+{
+ "tree_polygons": 6,
+ "tree_heights": [
+  6.0,
+  6.0,
+  6.0,
+  6.0,
+  10.0,
+  14.0
+ ],
+ "canopy_cells": 5838,
+ "canopy_cells_on_dsm_objects": 9,
+ "shape": [
+  400,
+  400
+ ],
+ "building_fraction": 0.48858125,
+ "canopy_fraction": 0.0364875
+}

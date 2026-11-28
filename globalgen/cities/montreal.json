@@ -1,0 +1,304 @@
+{
+ "city": "montreal",
+ "label": "Montréal (Plateau / Centre-Sud)",
+ "lat": 45.52,
+ "lon": -73.575,
+ "epsg": 32618,
+ "window": [
+  610500,
+  5040900,
+  612000,
+  5042400
+ ],
+ "seed": 42,
+ "heldout_city": true,
+ "koppen": {
+  "koppen": "Dfb",
+  "koppen_mode5km": "Dfb",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "CAN_QC_Montreal.Center-Jean.Brebeuf-McGill.Univ-McTavish.716120_TMYx.2004-2018.zip",
+  "station_lat": 45.5061,
+  "station_lon": -73.5789,
+  "distance_km": 1.6,
+  "url": "https://climate.onebuilding.org/WMO_Region_4_North_and_Central_America/CAN_Canada/QC_Quebec/CAN_QC_Montreal.Center-Jean.Brebeuf-McGill.Univ-McTavish.716120_TMYx.2004-2018.zip",
+  "period": "2004-2018"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 0,
+   "y": 0,
+   "building": 0.001,
+   "water": 0.004,
+   "relief": 24.8,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_montreal_t0000_0600",
+   "role": "test",
+   "building": 0.461,
+   "canopy": 0.148,
+   "water": 0.0,
+   "relief": 11.5,
+   "real_height_share": 0.21,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_montreal_t0000_0900",
+   "role": "test",
+   "building": 0.408,
+   "canopy": 0.238,
+   "water": 0.0,
+   "relief": 9.7,
+   "real_height_share": 0.161,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_montreal_t0300_0000",
+   "role": "test",
+   "building": 0.158,
+   "canopy": 0.17,
+   "water": 0.0,
+   "relief": 14.5,
+   "real_height_share": 0.297,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_montreal_t0300_0900",
+   "role": "test",
+   "building": 0.454,
+   "canopy": 0.146,
+   "water": 0.0,
+   "relief": 7.2,
+   "real_height_share": 0.293,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_montreal_t0300_1200",
+   "role": "test",
+   "building": 0.405,
+   "canopy": 0.232,
+   "water": 0.0,
+   "relief": 3.1,
+   "real_height_share": 0.106,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_montreal_t0600_0600",
+   "role": "test",
+   "building": 0.44,
+   "canopy": 0.222,
+   "water": 0.0,
+   "relief": 4.3,
+   "real_height_share": 0.054,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_montreal_t0600_0900",
+   "role": "test",
+   "building": 0.425,
+   "canopy": 0.233,
+   "water": 0.0,
+   "relief": 2.7,
+   "real_height_share": 0.058,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_montreal_t0900_0300",
+   "role": "test",
+   "building": 0.379,
+   "canopy": 0.276,
+   "water": 0.0,
+   "relief": 2.0,
+   "real_height_share": 0.124,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_montreal_t0900_0900",
+   "role": "test",
+   "building": 0.416,
+   "canopy": 0.228,
+   "water": 0.0,
+   "relief": 2.8,
+   "real_height_share": 0.109,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_montreal_t1200_0300",
+   "role": "test",
+   "building": 0.356,
+   "canopy": 0.168,
+   "water": 0.0,
+   "relief": 8.5,
+   "real_height_share": 0.439,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-09-19",
+   "2019-09-21"
+  ],
+  "google_covered": false,
+  "default_height_m": 6.3519978523254395,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0038
+  },
+  "building_source_shares_window": {
+   "gba": 0.7157,
+   "ghsl": 0.0017,
+   "ov_floors": 0.0825,
+   "ov_height": 0.2001
+  },
+  "worldcover_tiles": [
+   "N45W075"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N45_00_W074_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R4_C13"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "montreal",
+  "epsg": 32618,
+  "window": [
+   610500,
+   5040900,
+   612000,
+   5042400
+  ],
+  "overture": {
+   "n": 5311,
+   "bytes": 6311193
+  },
+  "gba": {
+   "n": 5310,
+   "bytes": 4480799
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R4_C13"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "030230333"
+   ],
+   "dates": [],
+   "bytes": 13215180,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "0302303330"
+   ],
+   "dates": [
+    "2019-09-19",
+    "2019-09-21"
+   ],
+   "bytes": 799756,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N45W075"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N45_00_W074_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 4,
+   "bytes": 5469719,
+   "subtypes": [
+    "human_made",
+    "pond",
+    "river"
+   ],
+   "classes": [
+    "pond",
+    "river",
+    "swimming_pool"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 41.9
+ }
+}

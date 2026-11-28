@@ -1,0 +1,294 @@
+{
+ "city": "seoul",
+ "label": "Seoul (Jongno / Jung-gu)",
+ "lat": 37.57,
+ "lon": 126.99,
+ "epsg": 32652,
+ "window": [
+  321600,
+  4159200,
+  323100,
+  4160700
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Dwa",
+  "koppen_mode5km": "Dwa",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "KOR_SO_Seoul.WS.471080_TMYx.2009-2023.zip",
+  "station_lat": 37.5714,
+  "station_lon": 126.9658,
+  "distance_km": 2.1,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/KOR_South_Korea/SO_Seoul/KOR_SO_Seoul.WS.471080_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 1200,
+   "y": 900,
+   "building": 0.054,
+   "water": 0.01,
+   "relief": 8.2,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_seoul_t0000_0300",
+   "role": "train",
+   "building": 0.308,
+   "canopy": 0.022,
+   "water": 0.0,
+   "relief": 5.3,
+   "real_height_share": 0.581,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_seoul_t0000_0600",
+   "role": "train",
+   "building": 0.205,
+   "canopy": 0.028,
+   "water": 0.024,
+   "relief": 1.9,
+   "real_height_share": 0.912,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_seoul_t0000_1200",
+   "role": "train",
+   "building": 0.261,
+   "canopy": 0.094,
+   "water": 0.0,
+   "relief": 2.6,
+   "real_height_share": 0.657,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_seoul_t0300_0600",
+   "role": "train",
+   "building": 0.349,
+   "canopy": 0.024,
+   "water": 0.03,
+   "relief": 1.9,
+   "real_height_share": 0.419,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_seoul_t0300_0900",
+   "role": "test",
+   "building": 0.387,
+   "canopy": 0.035,
+   "water": 0.0,
+   "relief": 2.5,
+   "real_height_share": 0.411,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_seoul_t0600_0300",
+   "role": "test",
+   "building": 0.331,
+   "canopy": 0.017,
+   "water": 0.016,
+   "relief": 6.3,
+   "real_height_share": 0.803,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_seoul_t0600_0600",
+   "role": "train",
+   "building": 0.342,
+   "canopy": 0.067,
+   "water": 0.015,
+   "relief": 3.1,
+   "real_height_share": 0.219,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_seoul_t0900_0000",
+   "role": "train",
+   "building": 0.29,
+   "canopy": 0.037,
+   "water": 0.0,
+   "relief": 8.6,
+   "real_height_share": 0.415,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_seoul_t0900_0600",
+   "role": "train",
+   "building": 0.298,
+   "canopy": 0.031,
+   "water": 0.023,
+   "relief": 3.1,
+   "real_height_share": 0.125,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_seoul_t1200_0000",
+   "role": "train",
+   "building": 0.285,
+   "canopy": 0.037,
+   "water": 0.0,
+   "relief": 4.8,
+   "real_height_share": 0.476,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-02-24"
+  ],
+  "google_covered": false,
+  "default_height_m": 8.845183849334717,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0884
+  },
+  "building_source_shares_window": {
+   "gba": 0.5449,
+   "ghsl": 0.0373,
+   "ov_floors": 0.0946,
+   "ov_height": 0.3233
+  },
+  "worldcover_tiles": [
+   "N36E126"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N37_00_E126_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C30"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "seoul",
+  "epsg": 32652,
+  "window": [
+   321600,
+   4159200,
+   323100,
+   4160700
+  ],
+  "overture": {
+   "n": 3926,
+   "bytes": 6257122
+  },
+  "gba": {
+   "n": 3703,
+   "bytes": 4865806
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C30"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "132110320"
+   ],
+   "dates": [],
+   "bytes": 8420199,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1321103201"
+   ],
+   "dates": [
+    "2019-02-24"
+   ],
+   "bytes": 431866,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N36E126"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N37_00_E126_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 9,
+   "bytes": 16899106,
+   "subtypes": [
+    "pond",
+    "river",
+    "water"
+   ],
+   "classes": [
+    "pond",
+    "river",
+    "water"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 42.4
+ }
+}

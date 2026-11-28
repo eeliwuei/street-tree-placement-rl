@@ -1,0 +1,6 @@
+# Training environment (TREE_RL_PY_TORCH): policy/train_policy.py, policy/submod_bound.py, policy/fit_out_model.py,
+# experiments/rules/gen_rules_v2.py. The paper runs used a CUDA build of torch on one H100 GPU;
+# install the torch wheel that matches your CUDA version.
+torch
+numpy
+scipy

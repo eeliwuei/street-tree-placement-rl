@@ -1,0 +1,156 @@
+{
+ "generator": "globalgen",
+ "city": "bangkok",
+ "role": "train",
+ "heldout_city": false,
+ "epsg": 32647,
+ "window": [
+  665100,
+  1519200,
+  665400,
+  1519500
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.26105555555555554,
+ "canopy_fraction": 0.5235555555555556,
+ "water_fraction": 0.0134,
+ "water_cells": 1206,
+ "bridge_cells": 0,
+ "relief_m": 1.7659087181091309,
+ "footprint_fraction": 0.2649222222222222,
+ "osm_footprint_fraction": 0.2649222222222222,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "gba": 0.0089,
+  "google": 0.1403,
+  "ov_floors": 0.8508
+ },
+ "real_height_share": 0.8508,
+ "quality_flags": [],
+ "google_qc": {
+  "google_building_cells": 21596,
+  "google_far_from_footprints_ratio": 0.0203,
+  "google_building_without_footprint": 0.1558,
+  "footprint_without_google_building": 0.2354,
+  "canopy_on_google_building": 0.0112
+ },
+ "koppen": "Aw",
+ "koppen_mode5km": "Aw",
+ "city_lat": 13.74,
+ "city_lon": 100.53,
+ "epw": "THA_CRG_Bangkok.Metropolis.484550_TMYx.2009-2023.epw",
+ "epw_station": {
+  "station": "THA_CRG_Bangkok.Metropolis.484550_TMYx.2009-2023.zip",
+  "station_lat": 13.7264,
+  "station_lon": 100.56,
+  "distance_km": 3.6,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/THA_Thailand/CRG_Central/THA_CRG_Bangkok.Metropolis.484550_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/bangkok_32647_664800_1518600_666300_1520100/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-11-05"
+  ],
+  "google_covered": true,
+  "default_height_m": 9.0,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [
+   {
+    "id": 1462,
+    "area_m2": 15887.7
+   },
+   {
+    "id": 1465,
+    "area_m2": 1639.8
+   },
+   {
+    "id": 1473,
+    "area_m2": 1711.2
+   },
+   {
+    "id": 1475,
+    "area_m2": 5771.5
+   }
+  ],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0603,
+   "components": 222
+  },
+  "building_source_shares_window": {
+   "gba": 0.0034,
+   "ghsl": 0.0022,
+   "google": 0.4838,
+   "ov_floors": 0.4586,
+   "ov_height": 0.0519
+  },
+  "worldcover_tiles": [
+   "N12E099"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N13_00_E100_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R8_C28"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/bangkok_32647_664800_1518600_666300_1520100/noplant_mask8.npz",
+  "share": 0.9192,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence; CC BY-NC 4.0 (GlobalBuildingAtlas data used)",
+ "uses_nc_data": true
+}

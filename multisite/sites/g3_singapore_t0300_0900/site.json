@@ -1,0 +1,146 @@
+{
+ "generator": "globalgen",
+ "city": "singapore",
+ "role": "train",
+ "heldout_city": false,
+ "epsg": 32648,
+ "window": [
+  372300,
+  144900,
+  372600,
+  145200
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.3527777777777778,
+ "canopy_fraction": 0.14206666666666667,
+ "water_fraction": 0.0,
+ "water_cells": 0,
+ "bridge_cells": 0,
+ "relief_m": 1.4456839561462402,
+ "footprint_fraction": 0.4080666666666667,
+ "osm_footprint_fraction": 0.4080666666666667,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "gba": 0.0023,
+  "ghsl": 0.0023,
+  "google": 0.4891,
+  "ov_floors": 0.5064
+ },
+ "real_height_share": 0.5064,
+ "quality_flags": [],
+ "google_qc": {
+  "google_building_cells": 15085,
+  "google_far_from_footprints_ratio": 0.0187,
+  "google_building_without_footprint": 0.2074,
+  "footprint_without_google_building": 0.6744,
+  "canopy_on_google_building": 0.0228
+ },
+ "koppen": "Af",
+ "koppen_mode5km": "Af",
+ "city_lat": 1.31,
+ "city_lon": 103.855,
+ "epw": "SGP_SG_Singapore-Paya.Lebar.AB.486940_TMYx.2009-2023.epw",
+ "epw_station": {
+  "station": "SGP_SG_Singapore-Paya.Lebar.AB.486940_TMYx.2009-2023.zip",
+  "station_lat": 1.36,
+  "station_lon": 103.91,
+  "distance_km": 8.3,
+  "url": "https://climate.onebuilding.org/WMO_Region_5_Southwest_Pacific/SGP_Singapore/SGP_SG_Singapore-Paya.Lebar.AB.486940_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/singapore_32648_372000_144000_373500_145500/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2017-10-17",
+   "2019-04-12"
+  ],
+  "google_covered": true,
+  "default_height_m": 7.625,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [
+   {
+    "id": 2347,
+    "area_m2": 1402.5
+   }
+  ],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0248,
+   "components": 224
+  },
+  "building_source_shares_window": {
+   "gba": 0.0014,
+   "ghsl": 0.0067,
+   "google": 0.5203,
+   "ov_floors": 0.4612,
+   "ov_height": 0.0103
+  },
+  "worldcover_tiles": [
+   "N00E102"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N01_00_E103_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C29"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/singapore_32648_372000_144000_373500_145500/noplant_mask8.npz",
+  "share": 0.7771,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence; CC BY-NC 4.0 (GlobalBuildingAtlas data used)",
+ "uses_nc_data": true
+}

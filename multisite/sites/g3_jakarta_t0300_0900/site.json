@@ -1,0 +1,143 @@
+{
+ "generator": "globalgen",
+ "city": "jakarta",
+ "role": "train",
+ "heldout_city": false,
+ "epsg": 32748,
+ "window": [
+  702000,
+  9315600,
+  702300,
+  9315900
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.36665555555555557,
+ "canopy_fraction": 0.2612111111111111,
+ "water_fraction": 0.0013222222222222222,
+ "water_cells": 119,
+ "bridge_cells": 0,
+ "relief_m": 1.5756521224975586,
+ "footprint_fraction": 0.3792333333333333,
+ "osm_footprint_fraction": 0.3792333333333333,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "gba": 0.0021,
+  "ghsl": 0.0008,
+  "google": 0.6341,
+  "ov_floors": 0.319,
+  "ov_height": 0.044
+ },
+ "real_height_share": 0.363,
+ "quality_flags": [
+  "buildings_mostly_without_real_height"
+ ],
+ "google_qc": {
+  "google_building_cells": 36824,
+  "google_far_from_footprints_ratio": 0.0884,
+  "google_building_without_footprint": 0.3582,
+  "footprint_without_google_building": 0.3075,
+  "canopy_on_google_building": 0.064
+ },
+ "koppen": "Af",
+ "koppen_mode5km": "Af",
+ "city_lat": -6.19,
+ "city_lon": 106.83,
+ "epw": "IDN_JW_Jakarta.Obs.967450_TMYx.2004-2018.epw",
+ "epw_station": {
+  "station": "IDN_JW_Jakarta.Obs.967450_TMYx.2004-2018.zip",
+  "station_lat": -6.183,
+  "station_lon": 106.833,
+  "distance_km": 0.8,
+  "url": "https://climate.onebuilding.org/WMO_Region_5_Southwest_Pacific/IDN_Indonesia/JW_Jawa/IDN_JW_Jakarta.Obs.967450_TMYx.2004-2018.zip",
+  "period": "2004-2018"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/jakarta_32748_701700_9314700_703200_9316200/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-05-31"
+  ],
+  "google_covered": true,
+  "default_height_m": 5.5625,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0925,
+   "components": 711
+  },
+  "building_source_shares_window": {
+   "gba": 0.0021,
+   "ghsl": 0.0007,
+   "google": 0.7947,
+   "ov_floors": 0.1827,
+   "ov_height": 0.0198
+  },
+  "worldcover_tiles": [
+   "S09E105"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S07_00_E106_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R10_C29"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/jakarta_32748_701700_9314700_703200_9316200/noplant_mask8.npz",
+  "share": 0.9203,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence; CC BY-NC 4.0 (GlobalBuildingAtlas data used)",
+ "uses_nc_data": true
+}

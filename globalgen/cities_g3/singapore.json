@@ -1,0 +1,366 @@
+{
+ "city": "singapore",
+ "label": "Singapore (Little India / Kallang)",
+ "lat": 1.31,
+ "lon": 103.855,
+ "epsg": 32648,
+ "window": [
+  372000,
+  144000,
+  373500,
+  145500
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Af",
+  "koppen_mode5km": "Af",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "SGP_SG_Singapore-Paya.Lebar.AB.486940_TMYx.2009-2023.zip",
+  "station_lat": 1.36,
+  "station_lon": 103.91,
+  "distance_km": 8.3,
+  "url": "https://climate.onebuilding.org/WMO_Region_5_Southwest_Pacific/SGP_Singapore/SGP_SG_Singapore-Paya.Lebar.AB.486940_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g3_singapore_t0000_0300",
+   "role": "train",
+   "building": 0.43,
+   "canopy": 0.055,
+   "water": 0.0,
+   "relief": 2.3,
+   "real_height_share": 0.678,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 36947,
+    "google_far_from_footprints_ratio": 0.0218,
+    "google_building_without_footprint": 0.1732,
+    "footprint_without_google_building": 0.2149,
+    "canopy_on_google_building": 0.0177
+   }
+  },
+  {
+   "name": "g3_singapore_t0000_0600",
+   "role": "train",
+   "building": 0.3,
+   "canopy": 0.074,
+   "water": 0.0,
+   "relief": 2.8,
+   "real_height_share": 0.797,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 12987,
+    "google_far_from_footprints_ratio": 0.0455,
+    "google_building_without_footprint": 0.2045,
+    "footprint_without_google_building": 0.6173,
+    "canopy_on_google_building": 0.0033
+   }
+  },
+  {
+   "name": "g3_singapore_t0000_1200",
+   "role": "train",
+   "building": 0.253,
+   "canopy": 0.372,
+   "water": 0.001,
+   "relief": 2.0,
+   "real_height_share": 0.882,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 21009,
+    "google_far_from_footprints_ratio": 0.0193,
+    "google_building_without_footprint": 0.2129,
+    "footprint_without_google_building": 0.2757,
+    "canopy_on_google_building": 0.0142
+   }
+  },
+  {
+   "name": "g3_singapore_t0300_0900",
+   "role": "train",
+   "building": 0.353,
+   "canopy": 0.142,
+   "water": 0.0,
+   "relief": 1.4,
+   "real_height_share": 0.506,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 15085,
+    "google_far_from_footprints_ratio": 0.0187,
+    "google_building_without_footprint": 0.2074,
+    "footprint_without_google_building": 0.6744,
+    "canopy_on_google_building": 0.0228
+   }
+  },
+  {
+   "name": "g3_singapore_t0600_0300",
+   "role": "test",
+   "building": 0.423,
+   "canopy": 0.057,
+   "water": 0.005,
+   "relief": 1.6,
+   "real_height_share": 0.719,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 30108,
+    "google_far_from_footprints_ratio": 0.0106,
+    "google_building_without_footprint": 0.1918,
+    "footprint_without_google_building": 0.3633,
+    "canopy_on_google_building": 0.0137
+   }
+  },
+  {
+   "name": "g3_singapore_t0600_0900",
+   "role": "test",
+   "building": 0.387,
+   "canopy": 0.128,
+   "water": 0.003,
+   "relief": 1.9,
+   "real_height_share": 0.509,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 23747,
+    "google_far_from_footprints_ratio": 0.0281,
+    "google_building_without_footprint": 0.1868,
+    "footprint_without_google_building": 0.4462,
+    "canopy_on_google_building": 0.0219
+   }
+  },
+  {
+   "name": "g3_singapore_t0900_0300",
+   "role": "train",
+   "building": 0.283,
+   "canopy": 0.167,
+   "water": 0.052,
+   "relief": 1.7,
+   "real_height_share": 0.71,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 18043,
+    "google_far_from_footprints_ratio": 0.0297,
+    "google_building_without_footprint": 0.178,
+    "footprint_without_google_building": 0.4418,
+    "canopy_on_google_building": 0.0046
+   }
+  },
+  {
+   "name": "g3_singapore_t0900_0900",
+   "role": "train",
+   "building": 0.337,
+   "canopy": 0.217,
+   "water": 0.006,
+   "relief": 1.2,
+   "real_height_share": 0.349,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 26248,
+    "google_far_from_footprints_ratio": 0.0259,
+    "google_building_without_footprint": 0.2224,
+    "footprint_without_google_building": 0.3289,
+    "canopy_on_google_building": 0.0174
+   }
+  },
+  {
+   "name": "g3_singapore_t0900_1200",
+   "role": "train",
+   "building": 0.382,
+   "canopy": 0.161,
+   "water": 0.001,
+   "relief": 1.5,
+   "real_height_share": 0.144,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 30021,
+    "google_far_from_footprints_ratio": 0.0213,
+    "google_building_without_footprint": 0.203,
+    "footprint_without_google_building": 0.3072,
+    "canopy_on_google_building": 0.0275
+   }
+  },
+  {
+   "name": "g3_singapore_t1200_0300",
+   "role": "train",
+   "building": 0.271,
+   "canopy": 0.239,
+   "water": 0.058,
+   "relief": 2.1,
+   "real_height_share": 0.458,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 18041,
+    "google_far_from_footprints_ratio": 0.0376,
+    "google_building_without_footprint": 0.2083,
+    "footprint_without_google_building": 0.4153,
+    "canopy_on_google_building": 0.0234
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/singapore_32648_372000_144000_373500_145500/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2017-10-17",
+   "2019-04-12"
+  ],
+  "google_covered": true,
+  "default_height_m": 7.625,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [
+   {
+    "id": 2347,
+    "area_m2": 1402.5
+   }
+  ],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0248,
+   "components": 224
+  },
+  "building_source_shares_window": {
+   "gba": 0.0014,
+   "ghsl": 0.0067,
+   "google": 0.5203,
+   "ov_floors": 0.4612,
+   "ov_height": 0.0103
+  },
+  "worldcover_tiles": [
+   "N00E102"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N01_00_E103_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C29"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "singapore",
+  "epsg": 32648,
+  "window": [
+   372000,
+   144000,
+   373500,
+   145500
+  ],
+  "overture": {
+   "n": 3422,
+   "bytes": 10661286
+  },
+  "gba": {
+   "n": 3035,
+   "bytes": 10008108
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/31da4_2023_06_30/tile_Fx4twcQEU-c.tif"
+   ],
+   "year": 2023,
+   "bytes": 14807112,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C29"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "132232231"
+   ],
+   "dates": [],
+   "bytes": 5585227,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1322322311"
+   ],
+   "dates": [
+    "2017-10-17",
+    "2019-04-12"
+   ],
+   "bytes": 259889,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N00E102"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N01_00_E103_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 28,
+   "bytes": 6481183,
+   "subtypes": [
+    "human_made",
+    "ocean",
+    "reservoir",
+    "river",
+    "water"
+   ],
+   "classes": [
+    "ocean",
+    "reservoir",
+    "river",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 1
+  },
+  "fetch_seconds": 35.7
+ }
+}

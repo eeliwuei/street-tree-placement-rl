@@ -1,0 +1,146 @@
+{
+ "generator": "globalgen",
+ "city": "ahmedabad",
+ "role": "train",
+ "heldout_city": false,
+ "epsg": 32643,
+ "window": [
+  252900,
+  2548800,
+  253200,
+  2549100
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.5170666666666667,
+ "canopy_fraction": 0.17973333333333333,
+ "water_fraction": 0.0,
+ "water_cells": 0,
+ "bridge_cells": 0,
+ "relief_m": 2.3136520385742188,
+ "footprint_fraction": 0.5224333333333333,
+ "osm_footprint_fraction": 0.5224333333333333,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "google": 0.5854,
+  "google_fill": 0.4146
+ },
+ "real_height_share": 0,
+ "quality_flags": [
+  "buildings_gap_filled_from_google_presence",
+  "buildings_mostly_without_real_height"
+ ],
+ "google_qc": {
+  "google_building_cells": 50807,
+  "google_far_from_footprints_ratio": 0.7082,
+  "google_building_without_footprint": 0.2351,
+  "footprint_without_google_building": 0.1735,
+  "canopy_on_google_building": 0.1514,
+  "gap_filled_building_cells": 19493
+ },
+ "koppen": "BSh",
+ "koppen_mode5km": "BSh",
+ "city_lat": 23.025,
+ "city_lon": 72.595,
+ "epw": "IND_GJ_Ahmedabad.Intl.AP.426470_TMYx.2009-2023.epw",
+ "epw_station": {
+  "station": "IND_GJ_Ahmedabad.Intl.AP.426470_TMYx.2009-2023.zip",
+  "station_lat": 23.0766,
+  "station_lon": 72.6276,
+  "distance_km": 6.6,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/IND_India/GJ_Gujarat/IND_GJ_Ahmedabad.Intl.AP.426470_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/ahmedabad_32643_252900_2547600_254400_2549100/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2020-03-12",
+   "2020-03-17"
+  ],
+  "google_covered": true,
+  "default_height_m": 6.75,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": true,
+   "ratio": 0.3245,
+   "components": 1194,
+   "source": "google_presence",
+   "added_cells": 233376
+  },
+  "building_source_shares_window": {
+   "gba": 0.0054,
+   "ghsl": 0.0005,
+   "google": 0.7491,
+   "google_fill": 0.245
+  },
+  "worldcover_tiles": [
+   "N21E072"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N23_00_E072_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C25"
+  ]
+ },
+ "noplant": {
+  "tag": "mask2",
+  "params": {
+   "t_p": null,
+   "t_m": null,
+   "t_n": 0.55,
+   "t_s": 0.2,
+   "fp": true,
+   "r": 0
+  },
+  "share": 0.8314,
+  "fallback_history": [
+   "mask8"
+  ],
+  "note": "1 = do not plant (possibly existing canopy or small structure)"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence",
+ "uses_nc_data": false
+}

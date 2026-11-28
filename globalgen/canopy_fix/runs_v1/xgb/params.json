@@ -1,0 +1,17 @@
+{
+ "xgb": {
+  "tree_method": "hist",
+  "device": "cpu",
+  "nthread": 16,
+  "max_depth": 10,
+  "eta": 0.08,
+  "subsample": 0.8,
+  "colsample_bytree": 0.8,
+  "min_child_weight": 5,
+  "seed": 42
+ },
+ "rounds": 600,
+ "t": 0.35,
+ "val_iou": 0.4844850341361589,
+ "n_train_px": 6400000
+}

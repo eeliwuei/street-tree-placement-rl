@@ -1,0 +1,389 @@
+{
+ "city": "kinshasa",
+ "label": "Kinshasa (Gombe / Lingwala)",
+ "lat": -4.33,
+ "lon": 15.31,
+ "epsg": 32733,
+ "window": [
+  533700,
+  9520500,
+  535200,
+  9522000
+ ],
+ "seed": 42,
+ "heldout_city": true,
+ "koppen": {
+  "koppen": "Aw",
+  "koppen_mode5km": "Aw",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "COD_KN_Kinshasa.N-Dolo.AP.642110_TMYx.2009-2023.zip",
+  "station_lat": -4.317,
+  "station_lon": 15.317,
+  "distance_km": 1.6,
+  "url": "https://climate.onebuilding.org/WMO_Region_1_Africa/COD_Congo-Kinshasa/COD_KN_Kinshasa.N-Dolo.AP.642110_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 22,
+ "rejected": [
+  {
+   "x": 0,
+   "y": 300,
+   "building": 0.058,
+   "water": 0.0,
+   "relief": 1.8,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 300,
+   "y": 600,
+   "building": 0.041,
+   "water": 0.0,
+   "relief": 3.3,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 900,
+   "y": 600,
+   "building": 0.07,
+   "water": 0.0,
+   "relief": 1.6,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_kinshasa_t0000_0600",
+   "role": "test",
+   "building": 0.15,
+   "canopy": 0.129,
+   "water": 0.0,
+   "relief": 3.3,
+   "real_height_share": 0.077,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 12938,
+    "google_far_from_footprints_ratio": 0.0809,
+    "google_building_without_footprint": 0.4506,
+    "footprint_without_google_building": 0.4844,
+    "canopy_on_google_building": 0.0338
+   }
+  },
+  {
+   "name": "g_kinshasa_t0000_0900",
+   "role": "test",
+   "building": 0.432,
+   "canopy": 0.052,
+   "water": 0.0,
+   "relief": 5.9,
+   "real_height_share": 0.013,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 43385,
+    "google_far_from_footprints_ratio": 0.1113,
+    "google_building_without_footprint": 0.3149,
+    "footprint_without_google_building": 0.2446,
+    "canopy_on_google_building": 0.1242
+   }
+  },
+  {
+   "name": "g_kinshasa_t0300_0000",
+   "role": "test",
+   "building": 0.424,
+   "canopy": 0.041,
+   "water": 0.0,
+   "relief": 1.9,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 36137,
+    "google_far_from_footprints_ratio": 0.1043,
+    "google_building_without_footprint": 0.4146,
+    "footprint_without_google_building": 0.4487,
+    "canopy_on_google_building": 0.3096
+   }
+  },
+  {
+   "name": "g_kinshasa_t0300_1200",
+   "role": "test",
+   "building": 0.34,
+   "canopy": 0.038,
+   "water": 0.0,
+   "relief": 2.6,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 35851,
+    "google_far_from_footprints_ratio": 0.1414,
+    "google_building_without_footprint": 0.4585,
+    "footprint_without_google_building": 0.3681,
+    "canopy_on_google_building": 0.2352
+   }
+  },
+  {
+   "name": "g_kinshasa_t0600_0300",
+   "role": "test",
+   "building": 0.226,
+   "canopy": 0.036,
+   "water": 0.0,
+   "relief": 1.9,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 16447,
+    "google_far_from_footprints_ratio": 0.046,
+    "google_building_without_footprint": 0.4428,
+    "footprint_without_google_building": 0.5554,
+    "canopy_on_google_building": 0.1504
+   }
+  },
+  {
+   "name": "g_kinshasa_t0600_0600",
+   "role": "test",
+   "building": 0.224,
+   "canopy": 0.016,
+   "water": 0.0,
+   "relief": 1.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 3619,
+    "google_far_from_footprints_ratio": 0.008,
+    "google_building_without_footprint": 0.0475,
+    "footprint_without_google_building": 0.8295,
+    "canopy_on_google_building": 0.0041
+   }
+  },
+  {
+   "name": "g_kinshasa_t0900_0000",
+   "role": "test",
+   "building": 0.441,
+   "canopy": 0.034,
+   "water": 0.0,
+   "relief": 2.2,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 40305,
+    "google_far_from_footprints_ratio": 0.0917,
+    "google_building_without_footprint": 0.4021,
+    "footprint_without_google_building": 0.3957,
+    "canopy_on_google_building": 0.3211
+   }
+  },
+  {
+   "name": "g_kinshasa_t0900_0900",
+   "role": "test",
+   "building": 0.371,
+   "canopy": 0.044,
+   "water": 0.0,
+   "relief": 2.4,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 37143,
+    "google_far_from_footprints_ratio": 0.0968,
+    "google_building_without_footprint": 0.4263,
+    "footprint_without_google_building": 0.3703,
+    "canopy_on_google_building": 0.3159
+   }
+  },
+  {
+   "name": "g_kinshasa_t0900_1200",
+   "role": "test",
+   "building": 0.392,
+   "canopy": 0.034,
+   "water": 0.0,
+   "relief": 1.7,
+   "real_height_share": 0.005,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 42758,
+    "google_far_from_footprints_ratio": 0.1206,
+    "google_building_without_footprint": 0.4806,
+    "footprint_without_google_building": 0.3794,
+    "canopy_on_google_building": 0.3536
+   }
+  },
+  {
+   "name": "g_kinshasa_t1200_0300",
+   "role": "test",
+   "building": 0.337,
+   "canopy": 0.07,
+   "water": 0.0,
+   "relief": 1.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 27632,
+    "google_far_from_footprints_ratio": 0.0774,
+    "google_building_without_footprint": 0.43,
+    "footprint_without_google_building": 0.4836,
+    "canopy_on_google_building": 0.1272
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-04-20"
+  ],
+  "google_covered": true,
+  "default_height_m": 5.125,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0949,
+   "components": 672
+  },
+  "building_source_shares_window": {
+   "ghsl": 0.0047,
+   "google": 0.9897,
+   "ov_floors": 0.0053,
+   "ov_height": 0.0002
+  },
+  "worldcover_tiles": [
+   "S06E015"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S05_00_E015_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R10_C20"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "kinshasa",
+  "epsg": 32733,
+  "window": [
+   533700,
+   9520500,
+   535200,
+   9522000
+  ],
+  "overture": {
+   "n": 5865,
+   "bytes": 14562413
+  },
+  "gba": {
+   "n": 8363,
+   "bytes": 11911008
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/1a6a4_2023_06_30/tile_al73jygkAUg.tif",
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/1a6a4_2023_06_30/tile_w0y6_Tv1Vyw.tif"
+   ],
+   "year": 2023,
+   "bytes": 12009511,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R10_C20"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "300010321"
+   ],
+   "dates": [],
+   "bytes": 6989502,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "3000103211"
+   ],
+   "dates": [
+    "2019-04-20"
+   ],
+   "bytes": 394714,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "S06E015"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_S05_00_E015_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 2,
+   "bytes": 19789402,
+   "subtypes": [
+    "lake",
+    "water"
+   ],
+   "classes": [
+    "lake",
+    "water"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 51.8
+ }
+}

@@ -1,0 +1,8 @@
+bilbao_w2 g_mincan4 --min-canopy 4
+bilbao_w2 c_mincan4 --min-canopy 4 CPU
+kronhuset g_mincan4 --min-canopy 4
+kronhuset c_mincan4 --min-canopy 4 CPU
+athens g_tr010 --trunk-ratio 0.10
+athens c_tr010 --trunk-ratio 0.10 CPU
+bilbao_w2 g_tfloor --trunk-floor 1.0
+bilbao_w2 c_tfloor --trunk-floor 1.0 CPU

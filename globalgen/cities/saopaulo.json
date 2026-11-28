@@ -1,0 +1,369 @@
+{
+ "city": "saopaulo",
+ "label": "São Paulo (Centro / Bela Vista)",
+ "lat": -23.55,
+ "lon": -46.64,
+ "epsg": 32723,
+ "window": [
+  331800,
+  7393800,
+  333300,
+  7395300
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Cfa",
+  "koppen_mode5km": "Cfa",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "BRA_SP_Sao.Paulo-Campo.de.Marte.AP.837790_TMYx.2009-2023.zip",
+  "station_lat": -23.509,
+  "station_lon": -46.638,
+  "distance_km": 4.6,
+  "url": "https://climate.onebuilding.org/WMO_Region_3_South_America/BRA_Brazil/SP_Sao_Paulo/BRA_SP_Sao.Paulo-Campo.de.Marte.AP.837790_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 22,
+ "rejected": [
+  {
+   "x": 600,
+   "y": 1200,
+   "building": 0.616,
+   "water": 0.0,
+   "relief": 14.4,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 1200,
+   "y": 900,
+   "building": 0.638,
+   "water": 0.0,
+   "relief": 7.2,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 1200,
+   "y": 1200,
+   "building": 0.611,
+   "water": 0.0,
+   "relief": 13.9,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_saopaulo_t0000_0300",
+   "role": "train",
+   "building": 0.464,
+   "canopy": 0.075,
+   "water": 0.0,
+   "relief": 8.8,
+   "real_height_share": 0.968,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 33485,
+    "google_far_from_footprints_ratio": 0.0036,
+    "google_building_without_footprint": 0.165,
+    "footprint_without_google_building": 0.3302,
+    "canopy_on_google_building": 0.0211
+   }
+  },
+  {
+   "name": "g_saopaulo_t0000_0600",
+   "role": "train",
+   "building": 0.328,
+   "canopy": 0.116,
+   "water": 0.0,
+   "relief": 6.2,
+   "real_height_share": 0.924,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 18773,
+    "google_far_from_footprints_ratio": 0.0206,
+    "google_building_without_footprint": 0.1698,
+    "footprint_without_google_building": 0.4723,
+    "canopy_on_google_building": 0.0056
+   }
+  },
+  {
+   "name": "g_saopaulo_t0000_1200",
+   "role": "train",
+   "building": 0.526,
+   "canopy": 0.032,
+   "water": 0.001,
+   "relief": 11.1,
+   "real_height_share": 0.974,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 36809,
+    "google_far_from_footprints_ratio": 0.0326,
+    "google_building_without_footprint": 0.175,
+    "footprint_without_google_building": 0.3591,
+    "canopy_on_google_building": 0.0142
+   }
+  },
+  {
+   "name": "g_saopaulo_t0300_0600",
+   "role": "train",
+   "building": 0.387,
+   "canopy": 0.109,
+   "water": 0.001,
+   "relief": 10.2,
+   "real_height_share": 0.988,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 23646,
+    "google_far_from_footprints_ratio": 0.0123,
+    "google_building_without_footprint": 0.1351,
+    "footprint_without_google_building": 0.4123,
+    "canopy_on_google_building": 0.0087
+   }
+  },
+  {
+   "name": "g_saopaulo_t0300_1200",
+   "role": "test",
+   "building": 0.452,
+   "canopy": 0.08,
+   "water": 0.0,
+   "relief": 9.5,
+   "real_height_share": 0.902,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 25866,
+    "google_far_from_footprints_ratio": 0.0136,
+    "google_building_without_footprint": 0.0973,
+    "footprint_without_google_building": 0.4264,
+    "canopy_on_google_building": 0.0162
+   }
+  },
+  {
+   "name": "g_saopaulo_t0600_0000",
+   "role": "test",
+   "building": 0.413,
+   "canopy": 0.095,
+   "water": 0.0,
+   "relief": 7.2,
+   "real_height_share": 0.924,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 26455,
+    "google_far_from_footprints_ratio": 0.01,
+    "google_building_without_footprint": 0.1827,
+    "footprint_without_google_building": 0.4181,
+    "canopy_on_google_building": 0.0082
+   }
+  },
+  {
+   "name": "g_saopaulo_t0600_0900",
+   "role": "train",
+   "building": 0.359,
+   "canopy": 0.129,
+   "water": 0.0,
+   "relief": 16.0,
+   "real_height_share": 0.92,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 20259,
+    "google_far_from_footprints_ratio": 0.0062,
+    "google_building_without_footprint": 0.1277,
+    "footprint_without_google_building": 0.457,
+    "canopy_on_google_building": 0.008
+   }
+  },
+  {
+   "name": "g_saopaulo_t0900_0300",
+   "role": "train",
+   "building": 0.32,
+   "canopy": 0.166,
+   "water": 0.0,
+   "relief": 5.0,
+   "real_height_share": 0.886,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 18955,
+    "google_far_from_footprints_ratio": 0.0024,
+    "google_building_without_footprint": 0.1028,
+    "footprint_without_google_building": 0.4087,
+    "canopy_on_google_building": 0.0018
+   }
+  },
+  {
+   "name": "g_saopaulo_t0900_0600",
+   "role": "train",
+   "building": 0.374,
+   "canopy": 0.09,
+   "water": 0.0,
+   "relief": 13.1,
+   "real_height_share": 0.921,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 24550,
+    "google_far_from_footprints_ratio": 0.0171,
+    "google_building_without_footprint": 0.1412,
+    "footprint_without_google_building": 0.3745,
+    "canopy_on_google_building": 0.0009
+   }
+  },
+  {
+   "name": "g_saopaulo_t0900_1200",
+   "role": "train",
+   "building": 0.297,
+   "canopy": 0.093,
+   "water": 0.003,
+   "relief": 9.5,
+   "real_height_share": 0.881,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 22851,
+    "google_far_from_footprints_ratio": 0.0639,
+    "google_building_without_footprint": 0.1679,
+    "footprint_without_google_building": 0.2896,
+    "canopy_on_google_building": 0.0092
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-09-07"
+  ],
+  "google_covered": true,
+  "default_height_m": 9.998,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0124,
+   "components": 108
+  },
+  "building_source_shares_window": {
+   "gba": 0.0006,
+   "ghsl": 0.0015,
+   "google": 0.0453,
+   "ov_floors": 0.023,
+   "ov_height": 0.9296
+  },
+  "worldcover_tiles": [
+   "S24W048"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S24_00_W047_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R12_C14"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "saopaulo",
+  "epsg": 32723,
+  "window": [
+   331800,
+   7393800,
+   333300,
+   7395300
+  ],
+  "overture": {
+   "n": 5240,
+   "bytes": 10124720
+  },
+  "gba": {
+   "n": 5908,
+   "bytes": 6678677
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/94ce4_2023_06_30/tile_xzoLs4a0mz0.tif",
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/94cec_2023_06_30/tile_2C1T7EiUtHI.tif"
+   ],
+   "year": 2023,
+   "bytes": 15310076,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R12_C14"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "210311121"
+   ],
+   "dates": [],
+   "bytes": 12769414,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "2103111211"
+   ],
+   "dates": [
+    "2019-09-07"
+   ],
+   "bytes": 334074,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "S24W048"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_S24_00_W047_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 8,
+   "bytes": 21564332,
+   "subtypes": [
+    "human_made",
+    "pond",
+    "river",
+    "water"
+   ],
+   "classes": [
+    "pond",
+    "river",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 47.5
+ }
+}

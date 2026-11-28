@@ -1,0 +1,61 @@
+{
+ "site": "athens",
+ "tree": "large",
+ "n_trees": 10,
+ "hours": [
+  9,
+  16
+ ],
+ "method": "greedy",
+ "n_candidates": 13156,
+ "area_A_cells": 81827,
+ "area_B_cells": 36066,
+ "full_evaluations": 0,
+ "cool_A": 0.2265226870621785,
+ "cool_B": 0.4457536991382691,
+ "objective": 119588.4,
+ "feasible_hillclimber_rule": true,
+ "positions": [
+  [
+   378,
+   246
+  ],
+  [
+   189,
+   379
+  ],
+  [
+   344,
+   379
+  ],
+  [
+   352,
+   379
+  ],
+  [
+   44,
+   375
+  ],
+  [
+   27,
+   379
+  ],
+  [
+   342,
+   338
+  ],
+  [
+   360,
+   379
+  ],
+  [
+   50,
+   365
+  ],
+  [
+   194,
+   367
+  ]
+ ],
+ "seconds": 31.571877479553223
+}

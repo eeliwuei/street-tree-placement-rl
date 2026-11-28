@@ -1,0 +1,281 @@
+{
+ "city": "losangeles",
+ "label": "Los Angeles (Westlake / Downtown)",
+ "lat": 34.055,
+ "lon": -118.265,
+ "epsg": 32611,
+ "window": [
+  382500,
+  3768300,
+  384000,
+  3769800
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Csa",
+  "koppen_mode5km": "Csa",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "USA_CA_Los.Angeles.Downtown-USC.Campus.722874_TMYx.2009-2023.zip",
+  "station_lat": 34.024,
+  "station_lon": -118.291,
+  "distance_km": 4.2,
+  "url": "https://climate.onebuilding.org/WMO_Region_4_North_and_Central_America/USA_United_States_of_America/CA_California/USA_CA_Los.Angeles.Downtown-USC.Campus.722874_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g3_losangeles_t0000_0300",
+   "role": "train",
+   "building": 0.335,
+   "canopy": 0.033,
+   "water": 0.0,
+   "relief": 8.9,
+   "real_height_share": 0.97,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_losangeles_t0000_0600",
+   "role": "train",
+   "building": 0.255,
+   "canopy": 0.074,
+   "water": 0.0,
+   "relief": 10.1,
+   "real_height_share": 1.0,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_losangeles_t0000_1200",
+   "role": "train",
+   "building": 0.387,
+   "canopy": 0.076,
+   "water": 0.0,
+   "relief": 12.7,
+   "real_height_share": 1.0,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_losangeles_t0300_0900",
+   "role": "train",
+   "building": 0.41,
+   "canopy": 0.079,
+   "water": 0.0,
+   "relief": 14.9,
+   "real_height_share": 1.0,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_losangeles_t0600_0300",
+   "role": "test",
+   "building": 0.44,
+   "canopy": 0.059,
+   "water": 0.001,
+   "relief": 19.3,
+   "real_height_share": 0.963,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_losangeles_t0600_0900",
+   "role": "test",
+   "building": 0.411,
+   "canopy": 0.129,
+   "water": 0.0,
+   "relief": 11.8,
+   "real_height_share": 1.0,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_losangeles_t0900_0300",
+   "role": "train",
+   "building": 0.43,
+   "canopy": 0.098,
+   "water": 0.0,
+   "relief": 13.7,
+   "real_height_share": 1.0,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_losangeles_t0900_0900",
+   "role": "train",
+   "building": 0.319,
+   "canopy": 0.102,
+   "water": 0.005,
+   "relief": 6.4,
+   "real_height_share": 1.0,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_losangeles_t0900_1200",
+   "role": "train",
+   "building": 0.384,
+   "canopy": 0.169,
+   "water": 0.0,
+   "relief": 10.7,
+   "real_height_share": 1.0,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_losangeles_t1200_0300",
+   "role": "train",
+   "building": 0.19,
+   "canopy": 0.177,
+   "water": 0.0,
+   "relief": 15.6,
+   "real_height_share": 0.999,
+   "flags": [],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/losangeles_32611_382500_3768300_384000_3769800/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2020-03-26"
+  ],
+  "google_covered": false,
+  "default_height_m": 7.9,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0053
+  },
+  "building_source_shares_window": {
+   "gba": 0.0031,
+   "ghsl": 0.0032,
+   "ov_floors": 0.0011,
+   "ov_height": 0.9925
+  },
+  "worldcover_tiles": [
+   "N33W120"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N34_00_W119_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C8"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "losangeles",
+  "epsg": 32611,
+  "window": [
+   382500,
+   3768300,
+   384000,
+   3769800
+  ],
+  "overture": {
+   "n": 1424,
+   "bytes": 4639295
+  },
+  "gba": {
+   "n": 1437,
+   "bytes": 8048336
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C8"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "023012311"
+   ],
+   "dates": [],
+   "bytes": 10561514,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "0230123111"
+   ],
+   "dates": [
+    "2020-03-26"
+   ],
+   "bytes": 373825,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N33W120"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N34_00_W119_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 21,
+   "bytes": 6660109,
+   "subtypes": [
+    "human_made",
+    "river"
+   ],
+   "classes": [
+    "river",
+    "swimming_pool"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 49.6
+ }
+}

@@ -1,0 +1,370 @@
+{
+ "city": "accra",
+ "label": "Accra (Adabraka)",
+ "lat": 5.58,
+ "lon": -0.21,
+ "epsg": 32630,
+ "window": [
+  808500,
+  616800,
+  810000,
+  618300
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Aw",
+  "koppen_mode5km": "Aw",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "GHA_AA_Accra-Kotoka.Intl.AP.654720_TMYx.2009-2023.zip",
+  "station_lat": 5.605,
+  "station_lon": -0.167,
+  "distance_km": 5.5,
+  "url": "https://climate.onebuilding.org/WMO_Region_1_Africa/GHA_Ghana/AA_Greater_Accra/GHA_AA_Accra-Kotoka.Intl.AP.654720_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 900,
+   "y": 900,
+   "building": 0.622,
+   "water": 0.0,
+   "relief": 11.3,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_accra_t0000_0300",
+   "role": "train",
+   "building": 0.331,
+   "canopy": 0.041,
+   "water": 0.0,
+   "relief": 9.5,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 36958,
+    "google_far_from_footprints_ratio": 0.0547,
+    "google_building_without_footprint": 0.4151,
+    "footprint_without_google_building": 0.3018,
+    "canopy_on_google_building": 0.1811
+   }
+  },
+  {
+   "name": "g_accra_t0000_0600",
+   "role": "train",
+   "building": 0.306,
+   "canopy": 0.052,
+   "water": 0.0,
+   "relief": 11.1,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 34739,
+    "google_far_from_footprints_ratio": 0.1039,
+    "google_building_without_footprint": 0.4286,
+    "footprint_without_google_building": 0.3186,
+    "canopy_on_google_building": 0.108
+   }
+  },
+  {
+   "name": "g_accra_t0000_1200",
+   "role": "train",
+   "building": 0.273,
+   "canopy": 0.107,
+   "water": 0.0,
+   "relief": 9.9,
+   "real_height_share": 0.008,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 30566,
+    "google_far_from_footprints_ratio": 0.0991,
+    "google_building_without_footprint": 0.4249,
+    "footprint_without_google_building": 0.332,
+    "canopy_on_google_building": 0.0613
+   }
+  },
+  {
+   "name": "g_accra_t0300_0600",
+   "role": "train",
+   "building": 0.344,
+   "canopy": 0.058,
+   "water": 0.0,
+   "relief": 10.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 37215,
+    "google_far_from_footprints_ratio": 0.0574,
+    "google_building_without_footprint": 0.4163,
+    "footprint_without_google_building": 0.3185,
+    "canopy_on_google_building": 0.1427
+   }
+  },
+  {
+   "name": "g_accra_t0300_0900",
+   "role": "test",
+   "building": 0.399,
+   "canopy": 0.047,
+   "water": 0.0,
+   "relief": 10.7,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 50121,
+    "google_far_from_footprints_ratio": 0.1051,
+    "google_building_without_footprint": 0.4188,
+    "footprint_without_google_building": 0.2229,
+    "canopy_on_google_building": 0.2648
+   }
+  },
+  {
+   "name": "g_accra_t0600_0300",
+   "role": "test",
+   "building": 0.328,
+   "canopy": 0.061,
+   "water": 0.0,
+   "relief": 4.8,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 40090,
+    "google_far_from_footprints_ratio": 0.1251,
+    "google_building_without_footprint": 0.471,
+    "footprint_without_google_building": 0.3286,
+    "canopy_on_google_building": 0.195
+   }
+  },
+  {
+   "name": "g_accra_t0600_0600",
+   "role": "train",
+   "building": 0.427,
+   "canopy": 0.016,
+   "water": 0.0,
+   "relief": 3.8,
+   "real_height_share": 0.005,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 55849,
+    "google_far_from_footprints_ratio": 0.1191,
+    "google_building_without_footprint": 0.4358,
+    "footprint_without_google_building": 0.1851,
+    "canopy_on_google_building": 0.288
+   }
+  },
+  {
+   "name": "g_accra_t0900_0000",
+   "role": "train",
+   "building": 0.286,
+   "canopy": 0.045,
+   "water": 0.0,
+   "relief": 11.9,
+   "real_height_share": 0,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 42988,
+    "google_far_from_footprints_ratio": 0.3278,
+    "google_building_without_footprint": 0.58,
+    "footprint_without_google_building": 0.3414,
+    "canopy_on_google_building": 0.2321
+   }
+  },
+  {
+   "name": "g_accra_t0900_0600",
+   "role": "train",
+   "building": 0.486,
+   "canopy": 0.014,
+   "water": 0.0,
+   "relief": 10.8,
+   "real_height_share": 0.393,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 55058,
+    "google_far_from_footprints_ratio": 0.0562,
+    "google_building_without_footprint": 0.375,
+    "footprint_without_google_building": 0.2167,
+    "canopy_on_google_building": 0.3511
+   }
+  },
+  {
+   "name": "g_accra_t1200_0300",
+   "role": "train",
+   "building": 0.349,
+   "canopy": 0.074,
+   "water": 0.0,
+   "relief": 4.5,
+   "real_height_share": 0.037,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 41886,
+    "google_far_from_footprints_ratio": 0.111,
+    "google_building_without_footprint": 0.451,
+    "footprint_without_google_building": 0.2906,
+    "canopy_on_google_building": 0.26
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2020-03-09"
+  ],
+  "google_covered": true,
+  "default_height_m": 3.25,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0774,
+   "components": 728
+  },
+  "building_source_shares_window": {
+   "gba": 0.0007,
+   "ghsl": 0.0001,
+   "google": 0.6783,
+   "ov_floors": 0.3206,
+   "ov_height": 0.0003
+  },
+  "worldcover_tiles": [
+   "N03W003"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N05_00_W001_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C19"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "accra",
+  "epsg": 32630,
+  "window": [
+   808500,
+   616800,
+   810000,
+   618300
+  ],
+  "overture": {
+   "n": 10725,
+   "bytes": 10252117
+  },
+  "gba": {
+   "n": 13634,
+   "bytes": 16393412
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/0fdfc_2023_06_30/tile_GncQPs3naac.tif"
+   ],
+   "year": 2023,
+   "bytes": 16570650,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C19"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "033333111"
+   ],
+   "dates": [],
+   "bytes": 5372655,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "0333331111"
+   ],
+   "dates": [
+    "2020-03-09"
+   ],
+   "bytes": 354249,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N03W003"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N05_00_W001_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 1,
+   "bytes": 15588643,
+   "subtypes": [
+    "ocean"
+   ],
+   "classes": [
+    "ocean"
+   ],
+   "ocean_polygons": 1
+  },
+  "fetch_seconds": 49.8
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "generator": "globalgen",
+ "city": "moscow",
+ "role": "test",
+ "heldout_city": false,
+ "epsg": 32637,
+ "window": [
+  413400,
+  6180900,
+  413700,
+  6181200
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.31605555555555553,
+ "canopy_fraction": 0.24476666666666666,
+ "water_fraction": 0.0,
+ "water_cells": 0,
+ "bridge_cells": 0,
+ "relief_m": 8.2484130859375,
+ "footprint_fraction": 0.31605555555555553,
+ "osm_footprint_fraction": 0.31605555555555553,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "gba": 0.0003,
+  "ghsl": 0.0011,
+  "ov_floors": 0.9986
+ },
+ "real_height_share": 0.9986,
+ "quality_flags": [],
+ "google_qc": {},
+ "koppen": "Dfb",
+ "koppen_mode5km": "Dfb",
+ "city_lat": 55.77,
+ "city_lon": 37.62,
+ "epw": "RUS_MOS_Moscow-Bibirevo.276120_TMYx.2009-2023.epw",
+ "epw_station": {
+  "station": "RUS_MOS_Moscow-Bibirevo.276120_TMYx.2009-2023.zip",
+  "station_lat": 55.8314,
+  "station_lon": 37.6221,
+  "distance_km": 6.8,
+  "url": "https://climate.onebuilding.org/WMO_Region_6_Europe/RUS_Russian_Federation/MOS_Moscow/RUS_MOS_Moscow-Bibirevo.276120_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/moscow_32637_412800_6180600_414300_6182100/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-06-04"
+  ],
+  "google_covered": false,
+  "default_height_m": 9.0,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0121
+  },
+  "building_source_shares_window": {
+   "gba": 0.0713,
+   "ghsl": 0.0081,
+   "ov_floors": 0.9173,
+   "ov_height": 0.0033
+  },
+  "worldcover_tiles": [
+   "N54E036"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N55_00_E037_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R3_C21"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/moscow_32637_412800_6180600_414300_6182100/noplant_mask8.npz",
+  "share": 0.8151,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence; CC BY-NC 4.0 (GlobalBuildingAtlas data used)",
+ "uses_nc_data": true
+}

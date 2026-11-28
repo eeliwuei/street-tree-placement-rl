@@ -1,0 +1,379 @@
+{
+ "city": "baghdad",
+ "label": "Baghdad (Karrada / Rusafa)",
+ "lat": 33.32,
+ "lon": 44.44,
+ "epsg": 32638,
+ "window": [
+  447000,
+  3686100,
+  448500,
+  3687600
+ ],
+ "seed": 42,
+ "heldout_city": true,
+ "koppen": {
+  "koppen": "BWh",
+  "koppen_mode5km": "BWh",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "IRQ_BG_Baghdad.Intl.AP.406500_TMYx.2009-2023.zip",
+  "station_lat": 33.267,
+  "station_lon": 44.233,
+  "distance_km": 20.1,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/IRQ_Iraq/BG_Baghdad/IRQ_BG_Baghdad.Intl.AP.406500_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 20,
+ "rejected": [
+  {
+   "x": 0,
+   "y": 1200,
+   "building": 0.035,
+   "water": 0.0,
+   "relief": 1.8,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 300,
+   "y": 900,
+   "building": 0.05,
+   "water": 0.014,
+   "relief": 1.4,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 600,
+   "y": 600,
+   "building": 0.017,
+   "water": 0.0,
+   "relief": 1.5,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 600,
+   "y": 900,
+   "building": 0.076,
+   "water": 0.014,
+   "relief": 1.2,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 600,
+   "y": 1200,
+   "building": 0.07,
+   "water": 0.0,
+   "relief": 0.8,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g3_baghdad_t0000_0000",
+   "role": "test",
+   "building": 0.324,
+   "canopy": 0.032,
+   "water": 0.0,
+   "relief": 0.9,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_gba_polygons",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "gap_filled_building_cells": 22823
+   }
+  },
+  {
+   "name": "g3_baghdad_t0000_0300",
+   "role": "test",
+   "building": 0.243,
+   "canopy": 0.022,
+   "water": 0.0,
+   "relief": 0.7,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_gba_polygons",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "gap_filled_building_cells": 18135
+   }
+  },
+  {
+   "name": "g3_baghdad_t0000_0900",
+   "role": "test",
+   "building": 0.194,
+   "canopy": 0.094,
+   "water": 0.001,
+   "relief": 2.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_gba_polygons",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "gap_filled_building_cells": 13934
+   }
+  },
+  {
+   "name": "g3_baghdad_t0300_0600",
+   "role": "test",
+   "building": 0.172,
+   "canopy": 0.024,
+   "water": 0.0,
+   "relief": 1.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_gba_polygons",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "gap_filled_building_cells": 13173
+   }
+  },
+  {
+   "name": "g3_baghdad_t0600_0000",
+   "role": "test",
+   "building": 0.356,
+   "canopy": 0.015,
+   "water": 0.0,
+   "relief": 0.8,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_gba_polygons",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "gap_filled_building_cells": 24036
+   }
+  },
+  {
+   "name": "g3_baghdad_t0600_0300",
+   "role": "test",
+   "building": 0.38,
+   "canopy": 0.011,
+   "water": 0.0,
+   "relief": 1.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_gba_polygons",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "gap_filled_building_cells": 32930
+   }
+  },
+  {
+   "name": "g3_baghdad_t0900_0600",
+   "role": "test",
+   "building": 0.13,
+   "canopy": 0.013,
+   "water": 0.0,
+   "relief": 1.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_gba_polygons",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "gap_filled_building_cells": 1329
+   }
+  },
+  {
+   "name": "g3_baghdad_t0900_0900",
+   "role": "test",
+   "building": 0.239,
+   "canopy": 0.03,
+   "water": 0.0,
+   "relief": 1.7,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_gba_polygons",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "gap_filled_building_cells": 15608
+   }
+  },
+  {
+   "name": "g3_baghdad_t0900_1200",
+   "role": "test",
+   "building": 0.32,
+   "canopy": 0.032,
+   "water": 0.0,
+   "relief": 1.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_gba_polygons",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "gap_filled_building_cells": 23231
+   }
+  },
+  {
+   "name": "g3_baghdad_t1200_1200",
+   "role": "test",
+   "building": 0.266,
+   "canopy": 0.049,
+   "water": 0.0,
+   "relief": 1.1,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_gba_polygons",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "gap_filled_building_cells": 16240
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/baghdad_32638_447000_3686100_448500_3687600/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2020-03-10"
+  ],
+  "google_covered": false,
+  "default_height_m": 5.14069938659668,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": true,
+   "source_checked": "gba_polygons",
+   "ratio": 2.4425,
+   "source": "gba_polygons",
+   "added_cells": 371309
+  },
+  "building_source_shares_window": {
+   "gba": 0.2641,
+   "gba_added": 0.7095,
+   "ghsl": 0.0033,
+   "ov_height": 0.023
+  },
+  "worldcover_tiles": [
+   "N33E042"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N33_00_E044_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C23"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "baghdad",
+  "epsg": 32638,
+  "window": [
+   447000,
+   3686100,
+   448500,
+   3687600
+  ],
+  "overture": {
+   "n": 1169,
+   "bytes": 5039800
+  },
+  "gba": {
+   "n": 4478,
+   "bytes": 6280860
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C23"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "122113313"
+   ],
+   "dates": [],
+   "bytes": 2596000,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1221133132"
+   ],
+   "dates": [
+    "2020-03-10"
+   ],
+   "bytes": 243811,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N33E042"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N33_00_E044_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 4,
+   "bytes": 12749257,
+   "subtypes": [
+    "human_made",
+    "water"
+   ],
+   "classes": [
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 39.7
+ }
+}

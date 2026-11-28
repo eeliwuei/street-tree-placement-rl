@@ -1,0 +1,42 @@
+
+=== E1 robustness (332 held-out conditions): policy / greedy ===
+V0 reproduces the greedy denominator: max relative deviation 0.00e+00
+V0     mean ratio 1.0531 [1.0486,1.0577]  ratio of means 1.0438  win 0.95  greedy 0.207 K  small 1.0623  large 1.0439  fully held-out cities 1.0546  errors 0
+T01    mean ratio 1.0533 [1.0488,1.0579]  ratio of means 1.0439  win 0.95  greedy 0.211 K  small 1.0626  large 1.0440  fully held-out cities 1.0548  errors 0
+T05    mean ratio 1.0530 [1.0484,1.0576]  ratio of means 1.0438  win 0.95  greedy 0.203 K  small 1.0620  large 1.0439  fully held-out cities 1.0545  errors 0
+T15    mean ratio 1.0522 [1.0473,1.0572]  ratio of means 1.0434  win 0.94  greedy 0.184 K  small 1.0606  large 1.0439  fully held-out cities 1.0536  errors 0
+ISO    mean ratio 1.0339 [1.0277,1.0403]  ratio of means 1.0257  win 0.82  greedy 0.154 K  small 1.0443  large 1.0235  fully held-out cities 1.0372  errors 0
+LC     mean ratio 1.0526 [1.0480,1.0573]  ratio of means 1.0433  win 0.94  greedy 0.207 K  small 1.0617  large 1.0434  fully held-out cities 1.0546  errors 0
+GS     mean ratio 1.0527 [1.0452,1.0605]  ratio of means 1.0399  win 0.84  greedy 0.161 K  small 1.0623  large 1.0432  fully held-out cities 1.0569  errors 0
+TRK50  mean ratio 1.0567 [1.0522,1.0613]  ratio of means 1.0483  win 0.95  greedy 0.169 K  small 1.0659  large 1.0476  fully held-out cities 1.0591  errors 0
+paired difference ISO-V0: -0.0192 [-0.0251,-0.0134] (n=332)
+paired difference GS-LC: +0.0002 [-0.0039,+0.0045] (n=332)
+paired difference LC-V0: -0.0005 [-0.0011,-0.0001] (n=332)
+
+=== E2 decomposition: contribution of each region to the area-mean cooling (K, mean over conditions) ===
+-- V0 (n=332) region: greedy K / policy K / (policy-greedy) / greedy total cooling [95% CI]
+   canopy 0.0526 / 0.0506 / -1.43% [-1.65,-1.22]  kdown d-0.032 kup d-0.009 ldown d-0.002 lup d-0.008
+   shade  0.1137 / 0.1156 / +1.35% [+1.09,+1.60]  kdown d+0.051 kup d-0.003 ldown d-0.002 lup d-0.001
+   near   0.0107 / 0.0141 / +1.96% [+1.78,+2.15]  kdown d+0.027 kup d+0.024 ldown d-0.038 lup d+0.018
+   mid    0.0141 / 0.0183 / +2.36% [+2.12,+2.60]  kdown d+0.046 kup d+0.025 ldown d-0.025 lup d+0.020
+   far    0.0156 / 0.0172 / +1.08% [+0.76,+1.43]  kdown d+0.050 kup d+0.007 ldown d-0.006 lup d+0.006
+-- ISO (n=332) region: greedy K / policy K / (policy-greedy) / greedy total cooling [95% CI]
+   canopy 0.0435 / 0.0424 / -1.10% [-1.32,-0.89]  kdown d-0.037 kup d-0.009 ldown d+0.000 lup d-0.008
+   shade  0.0972 / 0.1004 / +3.10% [+2.79,+3.40]  kdown d+0.037 kup d-0.003 ldown d+0.002 lup d-0.001
+   near   0.0023 / 0.0029 / +0.58% [+0.32,+0.85]  kdown d+0.029 kup d+0.024 ldown d-0.037 lup d+0.018
+   mid    0.0063 / 0.0074 / +0.76% [+0.52,+0.99]  kdown d+0.022 kup d+0.025 ldown d-0.031 lup d+0.020
+   far    0.0044 / 0.0045 / +0.05% [-0.17,+0.26]  kdown d+0.007 kup d+0.007 ldown d-0.013 lup d+0.006
+
+=== E3 strong baselines and upper bounds (finished 30/30, / TreePlanter greedy) ===
+policy     mean 1.0479 [1.0358,1.0616] median 1.0399  n=30
+PG         mean 1.0400 [1.0317,1.0483] median 1.0369  n=30
+HC_ref     mean 1.0573 [1.0460,1.0695] median 1.0557  n=30
+HC_policy  mean 1.0655 [1.0531,1.0790] median 1.0598  n=30
+HC_PG      mean 1.0637 [1.0516,1.0768] median 1.0599  n=30
+best known mean 1.0671 [1.0546,1.0800]
+share of (best known - greedy) reached by the policy: median 0.72
+HC_ref by number of evaluations: 0:1.0000  96:1.0324  192:1.0457  288:1.0530  400:1.0573
+HC_policy by number of evaluations: 0:1.0479  96:1.0554  192:1.0600  288:1.0633  400:1.0655
+HC_PG by number of evaluations: 0:1.0400  96:1.0518  192:1.0576  288:1.0615  400:1.0637
+  small: policy 1.0592  PG 1.0501  HC_ref 1.0698  HC_policy 1.0804  HC_PG 1.0772
+  large: policy 1.0365  PG 1.0300  HC_ref 1.0447  HC_policy 1.0506  HC_PG 1.0502

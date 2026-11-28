@@ -1,0 +1,147 @@
+{
+ "generator": "globalgen",
+ "city": "delhi",
+ "role": "train",
+ "heldout_city": false,
+ "epsg": 32643,
+ "window": [
+  716100,
+  3170700,
+  716400,
+  3171000
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.5118444444444444,
+ "canopy_fraction": 0.13448888888888888,
+ "water_fraction": 0.0,
+ "water_cells": 0,
+ "bridge_cells": 0,
+ "relief_m": 1.8917999267578125,
+ "footprint_fraction": 0.5120555555555556,
+ "osm_footprint_fraction": 0.5120555555555556,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "google": 0.5157,
+  "google_fill": 0.4843
+ },
+ "real_height_share": 0,
+ "quality_flags": [
+  "buildings_gap_filled_from_google_presence",
+  "canopy_on_probable_roofs",
+  "buildings_mostly_without_real_height"
+ ],
+ "google_qc": {
+  "google_building_cells": 61038,
+  "google_far_from_footprints_ratio": 0.939,
+  "google_building_without_footprint": 0.3322,
+  "footprint_without_google_building": 0.1155,
+  "canopy_on_google_building": 0.3538,
+  "gap_filled_building_cells": 22317
+ },
+ "koppen": "BSh",
+ "koppen_mode5km": "BSh",
+ "city_lat": 28.65,
+ "city_lon": 77.21,
+ "epw": "IND_DL_New.Delhi-Safdarjung.AP.421820_TMYx.2009-2023.epw",
+ "epw_station": {
+  "station": "IND_DL_New.Delhi-Safdarjung.AP.421820_TMYx.2009-2023.zip",
+  "station_lat": 28.5886,
+  "station_lon": 77.2222,
+  "distance_km": 6.9,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/IND_India/DL_Delhi/IND_DL_New.Delhi-Safdarjung.AP.421820_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/delhi_32643_715200_3170400_716700_3171900/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2020-01-29",
+   "2020-03-30"
+  ],
+  "google_covered": true,
+  "default_height_m": 7.5,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": true,
+   "ratio": 0.3916,
+   "components": 931,
+   "source": "google_presence",
+   "added_cells": 216030
+  },
+  "building_source_shares_window": {
+   "gba": 0.0056,
+   "ghsl": 0.001,
+   "google": 0.6784,
+   "google_fill": 0.2814,
+   "ov_floors": 0.0302,
+   "ov_height": 0.0035
+  },
+  "worldcover_tiles": [
+   "N27E075"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N28_00_E077_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C26"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/delhi_32643_715200_3170400_716700_3171900/noplant_mask8.npz",
+  "share": 0.9288,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence",
+ "uses_nc_data": false
+}

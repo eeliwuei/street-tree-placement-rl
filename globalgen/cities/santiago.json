@@ -1,0 +1,381 @@
+{
+ "city": "santiago",
+ "label": "Santiago (Centro / Barrio Brasil)",
+ "lat": -33.445,
+ "lon": -70.66,
+ "epsg": 32719,
+ "window": [
+  345000,
+  6297300,
+  346500,
+  6298800
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "BSk",
+  "koppen_mode5km": "BSk",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "CHL_RM_Santiago-Quinta.Normal.855770_TMYx.2009-2023.zip",
+  "station_lat": -33.445,
+  "station_lon": -70.6828,
+  "distance_km": 2.1,
+  "url": "https://climate.onebuilding.org/WMO_Region_3_South_America/CHL_Chile/RM_Region_Metropolitana_de_Santiago/CHL_RM_Santiago-Quinta.Normal.855770_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 23,
+ "rejected": [
+  {
+   "x": 900,
+   "y": 1200,
+   "building": 0.607,
+   "water": 0.0,
+   "relief": 11.6,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 1200,
+   "y": 1200,
+   "building": 0.634,
+   "water": 0.0,
+   "relief": 8.5,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_santiago_t0000_0300",
+   "role": "train",
+   "building": 0.356,
+   "canopy": 0.101,
+   "water": 0.0,
+   "relief": 3.0,
+   "real_height_share": 0.257,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 38685,
+    "google_far_from_footprints_ratio": 0.1326,
+    "google_building_without_footprint": 0.3575,
+    "footprint_without_google_building": 0.2258,
+    "canopy_on_google_building": 0.039
+   }
+  },
+  {
+   "name": "g_santiago_t0000_0600",
+   "role": "train",
+   "building": 0.538,
+   "canopy": 0.1,
+   "water": 0.0,
+   "relief": 3.9,
+   "real_height_share": 0.118,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 46756,
+    "google_far_from_footprints_ratio": 0.0247,
+    "google_building_without_footprint": 0.1668,
+    "footprint_without_google_building": 0.1996,
+    "canopy_on_google_building": 0.0354
+   }
+  },
+  {
+   "name": "g_santiago_t0000_1200",
+   "role": "train",
+   "building": 0.364,
+   "canopy": 0.159,
+   "water": 0.002,
+   "relief": 4.9,
+   "real_height_share": 0.109,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 37016,
+    "google_far_from_footprints_ratio": 0.124,
+    "google_building_without_footprint": 0.2989,
+    "footprint_without_google_building": 0.2184,
+    "canopy_on_google_building": 0.016
+   }
+  },
+  {
+   "name": "g_santiago_t0300_0600",
+   "role": "train",
+   "building": 0.387,
+   "canopy": 0.194,
+   "water": 0.003,
+   "relief": 3.7,
+   "real_height_share": 0.278,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 35657,
+    "google_far_from_footprints_ratio": 0.0866,
+    "google_building_without_footprint": 0.2709,
+    "footprint_without_google_building": 0.2579,
+    "canopy_on_google_building": 0.0141
+   }
+  },
+  {
+   "name": "g_santiago_t0600_0000",
+   "role": "test",
+   "building": 0.303,
+   "canopy": 0.107,
+   "water": 0.0,
+   "relief": 4.0,
+   "real_height_share": 0.361,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 24924,
+    "google_far_from_footprints_ratio": 0.0529,
+    "google_building_without_footprint": 0.2287,
+    "footprint_without_google_building": 0.2978,
+    "canopy_on_google_building": 0.018
+   }
+  },
+  {
+   "name": "g_santiago_t0600_0300",
+   "role": "test",
+   "building": 0.316,
+   "canopy": 0.11,
+   "water": 0.0,
+   "relief": 5.7,
+   "real_height_share": 0.199,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 27422,
+    "google_far_from_footprints_ratio": 0.0817,
+    "google_building_without_footprint": 0.2576,
+    "footprint_without_google_building": 0.2855,
+    "canopy_on_google_building": 0.0226
+   }
+  },
+  {
+   "name": "g_santiago_t0600_1200",
+   "role": "train",
+   "building": 0.272,
+   "canopy": 0.112,
+   "water": 0.0,
+   "relief": 9.3,
+   "real_height_share": 0.064,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 22306,
+    "google_far_from_footprints_ratio": 0.0773,
+    "google_building_without_footprint": 0.2263,
+    "footprint_without_google_building": 0.2961,
+    "canopy_on_google_building": 0.0121
+   }
+  },
+  {
+   "name": "g_santiago_t0900_0300",
+   "role": "train",
+   "building": 0.534,
+   "canopy": 0.071,
+   "water": 0.002,
+   "relief": 7.5,
+   "real_height_share": 0.176,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 41829,
+    "google_far_from_footprints_ratio": 0.014,
+    "google_building_without_footprint": 0.1183,
+    "footprint_without_google_building": 0.234,
+    "canopy_on_google_building": 0.0146
+   }
+  },
+  {
+   "name": "g_santiago_t0900_0600",
+   "role": "train",
+   "building": 0.428,
+   "canopy": 0.15,
+   "water": 0.0,
+   "relief": 6.6,
+   "real_height_share": 0.238,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 32391,
+    "google_far_from_footprints_ratio": 0.0051,
+    "google_building_without_footprint": 0.0885,
+    "footprint_without_google_building": 0.2331,
+    "canopy_on_google_building": 0.0063
+   }
+  },
+  {
+   "name": "g_santiago_t1200_0000",
+   "role": "train",
+   "building": 0.161,
+   "canopy": 0.3,
+   "water": 0.001,
+   "relief": 4.0,
+   "real_height_share": 0.082,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 12092,
+    "google_far_from_footprints_ratio": 0.0451,
+    "google_building_without_footprint": 0.1766,
+    "footprint_without_google_building": 0.3429,
+    "canopy_on_google_building": 0.0036
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-11-17"
+  ],
+  "google_covered": true,
+  "default_height_m": 9.0,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.056,
+   "components": 308
+  },
+  "building_source_shares_window": {
+   "gba": 0.0014,
+   "ghsl": 0.0002,
+   "google": 0.7878,
+   "ov_floors": 0.1849,
+   "ov_height": 0.0256
+  },
+  "worldcover_tiles": [
+   "S36W072"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S34_00_W071_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R14_C12"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "santiago",
+  "epsg": 32719,
+  "window": [
+   345000,
+   6297300,
+   346500,
+   6298800
+  ],
+  "overture": {
+   "n": 2909,
+   "bytes": 5688916
+  },
+  "gba": {
+   "n": 4601,
+   "bytes": 7540610
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/9662c_2023_06_30/tile_TS3_b5IzBc8.tif",
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/9662c_2023_06_30/tile_uC5JezMZfDo.tif"
+   ],
+   "year": 2023,
+   "bytes": 16146899,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R14_C12"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "210231031"
+   ],
+   "dates": [],
+   "bytes": 8075815,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "2102310312",
+    "2102310313"
+   ],
+   "dates": [
+    "2019-11-17"
+   ],
+   "bytes": 469973,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "S36W072"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_S34_00_W071_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 43,
+   "bytes": 30353542,
+   "subtypes": [
+    "human_made",
+    "pond",
+    "river",
+    "water"
+   ],
+   "classes": [
+    "pond",
+    "river",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 199.0
+ }
+}

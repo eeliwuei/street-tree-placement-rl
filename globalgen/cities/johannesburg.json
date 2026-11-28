@@ -1,0 +1,367 @@
+{
+ "city": "johannesburg",
+ "label": "Johannesburg (Hillbrow / Braamfontein)",
+ "lat": -26.195,
+ "lon": 28.04,
+ "epsg": 32735,
+ "window": [
+  603300,
+  7101600,
+  604800,
+  7103100
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Cwb",
+  "koppen_mode5km": "Cwb",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "ZAF_GT_Johannesburg.Botanical.Gardens.683610_TMYx.2009-2023.zip",
+  "station_lat": -26.15,
+  "station_lon": 28.0,
+  "distance_km": 6.4,
+  "url": "https://climate.onebuilding.org/WMO_Region_1_Africa/ZAF_South_Africa/GT_Gauteng/ZAF_GT_Johannesburg.Botanical.Gardens.683610_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 23,
+ "rejected": [
+  {
+   "x": 0,
+   "y": 300,
+   "building": 0.085,
+   "water": 0.0,
+   "relief": 13.1,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 900,
+   "y": 0,
+   "building": 0.626,
+   "water": 0.0,
+   "relief": 4.3,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_johannesburg_t0000_0600",
+   "role": "train",
+   "building": 0.373,
+   "canopy": 0.05,
+   "water": 0.0,
+   "relief": 18.6,
+   "real_height_share": 0.137,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 27430,
+    "google_far_from_footprints_ratio": 0.1301,
+    "google_building_without_footprint": 0.1755,
+    "footprint_without_google_building": 0.3266,
+    "canopy_on_google_building": 0.0
+   }
+  },
+  {
+   "name": "g_johannesburg_t0000_0900",
+   "role": "train",
+   "building": 0.468,
+   "canopy": 0.101,
+   "water": 0.0,
+   "relief": 17.3,
+   "real_height_share": 0.622,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 34460,
+    "google_far_from_footprints_ratio": 0.1288,
+    "google_building_without_footprint": 0.1793,
+    "footprint_without_google_building": 0.328,
+    "canopy_on_google_building": 0.0475
+   }
+  },
+  {
+   "name": "g_johannesburg_t0300_0000",
+   "role": "train",
+   "building": 0.384,
+   "canopy": 0.016,
+   "water": 0.0,
+   "relief": 9.7,
+   "real_height_share": 0.086,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 30943,
+    "google_far_from_footprints_ratio": 0.1763,
+    "google_building_without_footprint": 0.2445,
+    "footprint_without_google_building": 0.323,
+    "canopy_on_google_building": 0.0272
+   }
+  },
+  {
+   "name": "g_johannesburg_t0300_0900",
+   "role": "train",
+   "building": 0.367,
+   "canopy": 0.144,
+   "water": 0.0,
+   "relief": 21.1,
+   "real_height_share": 0.187,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 23535,
+    "google_far_from_footprints_ratio": 0.0294,
+    "google_building_without_footprint": 0.0779,
+    "footprint_without_google_building": 0.3434,
+    "canopy_on_google_building": 0.0023
+   }
+  },
+  {
+   "name": "g_johannesburg_t0600_0300",
+   "role": "test",
+   "building": 0.333,
+   "canopy": 0.014,
+   "water": 0.0,
+   "relief": 11.2,
+   "real_height_share": 0.965,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 28080,
+    "google_far_from_footprints_ratio": 0.0287,
+    "google_building_without_footprint": 0.0457,
+    "footprint_without_google_building": 0.105,
+    "canopy_on_google_building": 0.0
+   }
+  },
+  {
+   "name": "g_johannesburg_t0600_0600",
+   "role": "test",
+   "building": 0.269,
+   "canopy": 0.09,
+   "water": 0.0,
+   "relief": 19.7,
+   "real_height_share": 0.473,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 19350,
+    "google_far_from_footprints_ratio": 0.0624,
+    "google_building_without_footprint": 0.1778,
+    "footprint_without_google_building": 0.3737,
+    "canopy_on_google_building": 0.0053
+   }
+  },
+  {
+   "name": "g_johannesburg_t0900_0300",
+   "role": "train",
+   "building": 0.467,
+   "canopy": 0.064,
+   "water": 0.0,
+   "relief": 5.1,
+   "real_height_share": 0.583,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 36953,
+    "google_far_from_footprints_ratio": 0.0278,
+    "google_building_without_footprint": 0.0832,
+    "footprint_without_google_building": 0.197,
+    "canopy_on_google_building": 0.0317
+   }
+  },
+  {
+   "name": "g_johannesburg_t0900_0900",
+   "role": "train",
+   "building": 0.359,
+   "canopy": 0.144,
+   "water": 0.0,
+   "relief": 16.2,
+   "real_height_share": 0.588,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 30194,
+    "google_far_from_footprints_ratio": 0.0376,
+    "google_building_without_footprint": 0.1518,
+    "footprint_without_google_building": 0.2146,
+    "canopy_on_google_building": 0.0039
+   }
+  },
+  {
+   "name": "g_johannesburg_t0900_1200",
+   "role": "train",
+   "building": 0.329,
+   "canopy": 0.068,
+   "water": 0.0,
+   "relief": 5.6,
+   "real_height_share": 0.362,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 22668,
+    "google_far_from_footprints_ratio": 0.0072,
+    "google_building_without_footprint": 0.103,
+    "footprint_without_google_building": 0.3169,
+    "canopy_on_google_building": 0.0054
+   }
+  },
+  {
+   "name": "g_johannesburg_t1200_0300",
+   "role": "train",
+   "building": 0.316,
+   "canopy": 0.159,
+   "water": 0.0,
+   "relief": 6.3,
+   "real_height_share": 0.114,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 24413,
+    "google_far_from_footprints_ratio": 0.0026,
+    "google_building_without_footprint": 0.0676,
+    "footprint_without_google_building": 0.2139,
+    "canopy_on_google_building": 0.0
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-08-15"
+  ],
+  "google_covered": true,
+  "default_height_m": 9.0,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0666,
+   "components": 196
+  },
+  "building_source_shares_window": {
+   "gba": 0.0009,
+   "ghsl": 0.0,
+   "google": 0.5719,
+   "ov_floors": 0.052,
+   "ov_height": 0.3751
+  },
+  "worldcover_tiles": [
+   "S27E027"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S27_00_E028_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R13_C21"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "johannesburg",
+  "epsg": 32735,
+  "window": [
+   603300,
+   7101600,
+   604800,
+   7103100
+  ],
+  "overture": {
+   "n": 1001,
+   "bytes": 5100895
+  },
+  "gba": {
+   "n": 3108,
+   "bytes": 6124279
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/1e954_2023_06_30/tile_RdV_iimgDaE.tif",
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/1e95c_2023_06_30/tile_sgo8J1z41pg.tif"
+   ],
+   "year": 2023,
+   "bytes": 13617792,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R13_C21"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "300300331"
+   ],
+   "dates": [],
+   "bytes": 4165058,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "3003003313"
+   ],
+   "dates": [
+    "2019-08-15"
+   ],
+   "bytes": 317812,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "S27E027"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_S27_00_E028_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 1,
+   "bytes": 24815357,
+   "subtypes": [
+    "human_made"
+   ],
+   "classes": [
+    "swimming_pool"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 47.8
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "city": "lima",
+ "label": "Lima (Cercado / Breña)",
+ "lat": -12.06,
+ "lon": -77.04,
+ "epsg": 32718,
+ "window": [
+  277200,
+  8665200,
+  278700,
+  8666700
+ ],
+ "seed": 42,
+ "heldout_city": true,
+ "koppen": {
+  "koppen": "BWh",
+  "koppen_mode5km": "BWh",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "PER_LMA_Lima-Chavez.Intl.AP.846280_TMYx.2009-2023.zip",
+  "station_lat": -12.022,
+  "station_lon": -77.114,
+  "distance_km": 9.1,
+  "url": "https://climate.onebuilding.org/WMO_Region_3_South_America/PER_Peru/LMA_Lima_Province/PER_LMA_Lima-Chavez.Intl.AP.846280_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 0,
+   "y": 900,
+   "building": 0.674,
+   "water": 0.0,
+   "relief": 6.1,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g3_lima_t0000_0300",
+   "role": "test",
+   "building": 0.349,
+   "canopy": 0.023,
+   "water": 0.0,
+   "relief": 5.1,
+   "real_height_share": 0.252,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 32043,
+    "google_far_from_footprints_ratio": 0.1556,
+    "google_building_without_footprint": 0.4607,
+    "footprint_without_google_building": 0.472,
+    "canopy_on_google_building": 0.047
+   }
+  },
+  {
+   "name": "g3_lima_t0000_0600",
+   "role": "test",
+   "building": 0.267,
+   "canopy": 0.012,
+   "water": 0.0,
+   "relief": 5.1,
+   "real_height_share": 0.149,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 21104,
+    "google_far_from_footprints_ratio": 0.239,
+    "google_building_without_footprint": 0.5561,
+    "footprint_without_google_building": 0.6191,
+    "canopy_on_google_building": 0.0909
+   }
+  },
+  {
+   "name": "g3_lima_t0300_0000",
+   "role": "test",
+   "building": 0.251,
+   "canopy": 0.098,
+   "water": 0.0,
+   "relief": 5.0,
+   "real_height_share": 0.271,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 22380,
+    "google_far_from_footprints_ratio": 0.1476,
+    "google_building_without_footprint": 0.4178,
+    "footprint_without_google_building": 0.4593,
+    "canopy_on_google_building": 0.0254
+   }
+  },
+  {
+   "name": "g3_lima_t0300_0900",
+   "role": "test",
+   "building": 0.58,
+   "canopy": 0.002,
+   "water": 0.0,
+   "relief": 6.8,
+   "real_height_share": 0.836,
+   "flags": [
+    "almost_no_canopy"
+   ],
+   "google_qc": {
+    "google_building_cells": 37498,
+    "google_far_from_footprints_ratio": 0.0278,
+    "google_building_without_footprint": 0.1787,
+    "footprint_without_google_building": 0.4128,
+    "canopy_on_google_building": 0.1005
+   }
+  },
+  {
+   "name": "g3_lima_t0300_1200",
+   "role": "test",
+   "building": 0.53,
+   "canopy": 0.002,
+   "water": 0.0,
+   "relief": 5.9,
+   "real_height_share": 0.821,
+   "flags": [
+    "almost_no_canopy"
+   ],
+   "google_qc": {
+    "google_building_cells": 44458,
+    "google_far_from_footprints_ratio": 0.0683,
+    "google_building_without_footprint": 0.1745,
+    "footprint_without_google_building": 0.2306,
+    "canopy_on_google_building": 0.1075
+   }
+  },
+  {
+   "name": "g3_lima_t0600_0600",
+   "role": "test",
+   "building": 0.38,
+   "canopy": 0.012,
+   "water": 0.0,
+   "relief": 6.9,
+   "real_height_share": 0,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 37808,
+    "google_far_from_footprints_ratio": 0.1761,
+    "google_building_without_footprint": 0.3879,
+    "footprint_without_google_building": 0.331,
+    "canopy_on_google_building": 0.0464
+   }
+  },
+  {
+   "name": "g3_lima_t0600_0900",
+   "role": "test",
+   "building": 0.407,
+   "canopy": 0.004,
+   "water": 0.0,
+   "relief": 8.0,
+   "real_height_share": 0.022,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height",
+    "almost_no_canopy"
+   ],
+   "google_qc": {
+    "google_building_cells": 42174,
+    "google_far_from_footprints_ratio": 0.2026,
+    "google_building_without_footprint": 0.3831,
+    "footprint_without_google_building": 0.2915,
+    "canopy_on_google_building": 0.2534
+   }
+  },
+  {
+   "name": "g3_lima_t0900_0300",
+   "role": "test",
+   "building": 0.158,
+   "canopy": 0.236,
+   "water": 0.015,
+   "relief": 5.7,
+   "real_height_share": 0.256,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 20173,
+    "google_far_from_footprints_ratio": 0.3654,
+    "google_building_without_footprint": 0.4701,
+    "footprint_without_google_building": 0.2822,
+    "canopy_on_google_building": 0.0025
+   }
+  },
+  {
+   "name": "g3_lima_t0900_0900",
+   "role": "test",
+   "building": 0.235,
+   "canopy": 0.147,
+   "water": 0.0,
+   "relief": 6.4,
+   "real_height_share": 0.675,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 20680,
+    "google_far_from_footprints_ratio": 0.0617,
+    "google_building_without_footprint": 0.1824,
+    "footprint_without_google_building": 0.2058,
+    "canopy_on_google_building": 0.007
+   }
+  },
+  {
+   "name": "g3_lima_t1200_0300",
+   "role": "test",
+   "building": 0.179,
+   "canopy": 0.142,
+   "water": 0.025,
+   "relief": 5.5,
+   "real_height_share": 0.419,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 25822,
+    "google_far_from_footprints_ratio": 0.4983,
+    "google_building_without_footprint": 0.5321,
+    "footprint_without_google_building": 0.2591,
+    "canopy_on_google_building": 0.0133
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/lima_32718_277200_8665200_278700_8666700/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-04-10"
+  ],
+  "google_covered": true,
+  "default_height_m": 6.875,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.1287,
+   "components": 482
+  },
+  "building_source_shares_window": {
+   "gba": 0.0022,
+   "ghsl": 0.0003,
+   "google": 0.5901,
+   "ov_floors": 0.0407,
+   "ov_height": 0.3667
+  },
+  "worldcover_tiles": [
+   "S15W078"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S13_00_W078_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R11_C11"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "lima",
+  "epsg": 32718,
+  "window": [
+   277200,
+   8665200,
+   278700,
+   8666700
+  ],
+  "overture": {
+   "n": 3247,
+   "bytes": 4827840
+  },
+  "gba": {
+   "n": 4442,
+   "bytes": 8917835
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/9105c_2023_06_30/tile_6hPXQKPdXqM.tif"
+   ],
+   "year": 2023,
+   "bytes": 12052252,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R11_C11"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "210030012"
+   ],
+   "dates": [],
+   "bytes": 2097549,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "2100300120"
+   ],
+   "dates": [
+    "2019-04-10"
+   ],
+   "bytes": 199576,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "S15W078"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_S13_00_W078_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 7,
+   "bytes": 21010367,
+   "subtypes": [
+    "human_made",
+    "ocean",
+    "water"
+   ],
+   "classes": [
+    "ocean",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 1
+  },
+  "fetch_seconds": 47.5
+ }
+}

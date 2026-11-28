@@ -1,0 +1,874 @@
+{
+ "bilbao_t0600_0000": {
+  "kind": "bilbao",
+  "window": [
+   500200,
+   4794000,
+   500500,
+   4794300
+  ],
+  "role": "test",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.42,
+  "canopy": 0.095,
+  "label": "Bilbao tile 600,0 (resampled to 1 m)"
+ },
+ "bilbao_t0600_1200": {
+  "kind": "bilbao",
+  "window": [
+   500200,
+   4795200,
+   500500,
+   4795500
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.281,
+  "canopy": 0.054,
+  "label": "Bilbao tile 600,1200 (resampled to 1 m)"
+ },
+ "bilbao_t0900_0000": {
+  "kind": "bilbao",
+  "window": [
+   500500,
+   4794000,
+   500800,
+   4794300
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.546,
+  "canopy": 0.086,
+  "label": "Bilbao tile 900,0 (resampled to 1 m)"
+ },
+ "bilbao_t1200_2400": {
+  "kind": "bilbao",
+  "window": [
+   500800,
+   4796400,
+   501100,
+   4796700
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.249,
+  "canopy": 0.2,
+  "label": "Bilbao tile 1200,2400 (resampled to 1 m)"
+ },
+ "bilbao_t1200_2700": {
+  "kind": "bilbao",
+  "window": [
+   500800,
+   4796700,
+   501100,
+   4797000
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.368,
+  "canopy": 0.183,
+  "label": "Bilbao tile 1200,2700 (resampled to 1 m)"
+ },
+ "bilbao_t1500_0000": {
+  "kind": "bilbao",
+  "window": [
+   501100,
+   4794000,
+   501400,
+   4794300
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.453,
+  "canopy": 0.077,
+  "label": "Bilbao tile 1500,0 (resampled to 1 m)"
+ },
+ "bilbao_t1500_1800": {
+  "kind": "bilbao",
+  "window": [
+   501100,
+   4795800,
+   501400,
+   4796100
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.405,
+  "canopy": 0.159,
+  "label": "Bilbao tile 1500,1800 (resampled to 1 m)"
+ },
+ "bilbao_t1500_2700": {
+  "kind": "bilbao",
+  "window": [
+   501100,
+   4796700,
+   501400,
+   4797000
+  ],
+  "role": "test",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.329,
+  "canopy": 0.165,
+  "label": "Bilbao tile 1500,2700 (resampled to 1 m)"
+ },
+ "bilbao_t1800_1800": {
+  "kind": "bilbao",
+  "window": [
+   501400,
+   4795800,
+   501700,
+   4796100
+  ],
+  "role": "test",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.367,
+  "canopy": 0.181,
+  "label": "Bilbao tile 1800,1800 (resampled to 1 m)"
+ },
+ "bilbao_t1800_2400": {
+  "kind": "bilbao",
+  "window": [
+   501400,
+   4796400,
+   501700,
+   4796700
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.211,
+  "canopy": 0.141,
+  "label": "Bilbao tile 1800,2400 (resampled to 1 m)"
+ },
+ "bilbao_t2100_2100": {
+  "kind": "bilbao",
+  "window": [
+   501700,
+   4796100,
+   502000,
+   4796400
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.117,
+  "canopy": 0.212,
+  "label": "Bilbao tile 2100,2100 (resampled to 1 m)"
+ },
+ "bilbao_t2400_2400": {
+  "kind": "bilbao",
+  "window": [
+   502000,
+   4796400,
+   502300,
+   4796700
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.143,
+  "canopy": 0.261,
+  "label": "Bilbao tile 2400,2400 (resampled to 1 m)"
+ },
+ "bilbao_t0000_0150": {
+  "kind": "bilbao",
+  "window": [
+   499600,
+   4794150,
+   499900,
+   4794450
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.418,
+  "canopy": 0.078,
+  "label": "Bilbao tile 0,150 (resampled to 1 m)"
+ },
+ "bilbao_t0000_1350": {
+  "kind": "bilbao",
+  "window": [
+   499600,
+   4795350,
+   499900,
+   4795650
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.229,
+  "canopy": 0.106,
+  "label": "Bilbao tile 0,1350 (resampled to 1 m)"
+ },
+ "bilbao_t0300_1350": {
+  "kind": "bilbao",
+  "window": [
+   499900,
+   4795350,
+   500200,
+   4795650
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.295,
+  "canopy": 0.053,
+  "label": "Bilbao tile 300,1350 (resampled to 1 m)"
+ },
+ "bilbao_t1200_2250": {
+  "kind": "bilbao",
+  "window": [
+   500800,
+   4796250,
+   501100,
+   4796550
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.28,
+  "canopy": 0.149,
+  "label": "Bilbao tile 1200,2250 (resampled to 1 m)"
+ },
+ "bilbao_t1200_2550": {
+  "kind": "bilbao",
+  "window": [
+   500800,
+   4796550,
+   501100,
+   4796850
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.319,
+  "canopy": 0.197,
+  "label": "Bilbao tile 1200,2550 (resampled to 1 m)"
+ },
+ "bilbao_t1500_1650": {
+  "kind": "bilbao",
+  "window": [
+   501100,
+   4795650,
+   501400,
+   4795950
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.372,
+  "canopy": 0.192,
+  "label": "Bilbao tile 1500,1650 (resampled to 1 m)"
+ },
+ "bilbao_t1800_2250": {
+  "kind": "bilbao",
+  "window": [
+   501400,
+   4796250,
+   501700,
+   4796550
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.116,
+  "canopy": 0.091,
+  "label": "Bilbao tile 1800,2250 (resampled to 1 m)"
+ },
+ "bilbao_t1800_2550": {
+  "kind": "bilbao",
+  "window": [
+   501400,
+   4796550,
+   501700,
+   4796850
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.203,
+  "canopy": 0.17,
+  "label": "Bilbao tile 1800,2550 (resampled to 1 m)"
+ },
+ "bilbao_t2100_2250": {
+  "kind": "bilbao",
+  "window": [
+   501700,
+   4796250,
+   502000,
+   4796550
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.102,
+  "canopy": 0.152,
+  "label": "Bilbao tile 2100,2250 (resampled to 1 m)"
+ },
+ "bilbao_t2400_1950": {
+  "kind": "bilbao",
+  "window": [
+   502000,
+   4795950,
+   502300,
+   4796250
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.135,
+  "canopy": 0.264,
+  "label": "Bilbao tile 2400,1950 (resampled to 1 m)"
+ },
+ "bilbao_t2400_2550": {
+  "kind": "bilbao",
+  "window": [
+   502000,
+   4796550,
+   502300,
+   4796850
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.12,
+  "canopy": 0.286,
+  "label": "Bilbao tile 2400,2550 (resampled to 1 m)"
+ },
+ "bilbao_t0150_1500": {
+  "kind": "bilbao",
+  "window": [
+   499750,
+   4795500,
+   500050,
+   4795800
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.399,
+  "canopy": 0.027,
+  "label": "Bilbao tile 150,1500 (resampled to 1 m)"
+ },
+ "bilbao_t0450_1200": {
+  "kind": "bilbao",
+  "window": [
+   500050,
+   4795200,
+   500350,
+   4795500
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.25,
+  "canopy": 0.086,
+  "label": "Bilbao tile 450,1200 (resampled to 1 m)"
+ },
+ "bilbao_t0450_2700": {
+  "kind": "bilbao",
+  "window": [
+   500050,
+   4796700,
+   500350,
+   4797000
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.102,
+  "canopy": 0.291,
+  "label": "Bilbao tile 450,2700 (resampled to 1 m)"
+ },
+ "bilbao_t0750_1200": {
+  "kind": "bilbao",
+  "window": [
+   500350,
+   4795200,
+   500650,
+   4795500
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.469,
+  "canopy": 0.022,
+  "label": "Bilbao tile 750,1200 (resampled to 1 m)"
+ },
+ "bilbao_t1050_0000": {
+  "kind": "bilbao",
+  "window": [
+   500650,
+   4794000,
+   500950,
+   4794300
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.503,
+  "canopy": 0.092,
+  "label": "Bilbao tile 1050,0 (resampled to 1 m)"
+ },
+ "bilbao_t1350_0900": {
+  "kind": "bilbao",
+  "window": [
+   500950,
+   4794900,
+   501250,
+   4795200
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.567,
+  "canopy": 0.022,
+  "label": "Bilbao tile 1350,900 (resampled to 1 m)"
+ },
+ "bilbao_t1350_1800": {
+  "kind": "bilbao",
+  "window": [
+   500950,
+   4795800,
+   501250,
+   4796100
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.14,
+  "canopy": 0.2,
+  "label": "Bilbao tile 1350,1800 (resampled to 1 m)"
+ },
+ "bilbao_t1350_2400": {
+  "kind": "bilbao",
+  "window": [
+   500950,
+   4796400,
+   501250,
+   4796700
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.343,
+  "canopy": 0.158,
+  "label": "Bilbao tile 1350,2400 (resampled to 1 m)"
+ },
+ "bilbao_t1650_2400": {
+  "kind": "bilbao",
+  "window": [
+   501250,
+   4796400,
+   501550,
+   4796700
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.265,
+  "canopy": 0.178,
+  "label": "Bilbao tile 1650,2400 (resampled to 1 m)"
+ },
+ "bilbao_t2250_1800": {
+  "kind": "bilbao",
+  "window": [
+   501850,
+   4795800,
+   502150,
+   4796100
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.102,
+  "canopy": 0.306,
+  "label": "Bilbao tile 2250,1800 (resampled to 1 m)"
+ },
+ "bilbao_t2250_2100": {
+  "kind": "bilbao",
+  "window": [
+   501850,
+   4796100,
+   502150,
+   4796400
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.158,
+  "canopy": 0.25,
+  "label": "Bilbao tile 2250,2100 (resampled to 1 m)"
+ },
+ "bilbao_t2250_2400": {
+  "kind": "bilbao",
+  "window": [
+   501850,
+   4796400,
+   502150,
+   4796700
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.114,
+  "canopy": 0.231,
+  "label": "Bilbao tile 2250,2400 (resampled to 1 m)"
+ },
+ "bilbao_t0150_1350": {
+  "kind": "bilbao",
+  "window": [
+   499750,
+   4795350,
+   500050,
+   4795650
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.176,
+  "canopy": 0.092,
+  "label": "Bilbao tile 150,1350 (resampled to 1 m)"
+ },
+ "bilbao_t0450_1350": {
+  "kind": "bilbao",
+  "window": [
+   500050,
+   4795350,
+   500350,
+   4795650
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.411,
+  "canopy": 0.034,
+  "label": "Bilbao tile 450,1350 (resampled to 1 m)"
+ },
+ "bilbao_t1050_2250": {
+  "kind": "bilbao",
+  "window": [
+   500650,
+   4796250,
+   500950,
+   4796550
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.142,
+  "canopy": 0.205,
+  "label": "Bilbao tile 1050,2250 (resampled to 1 m)"
+ },
+ "bilbao_t1350_0750": {
+  "kind": "bilbao",
+  "window": [
+   500950,
+   4794750,
+   501250,
+   4795050
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.321,
+  "canopy": 0.057,
+  "label": "Bilbao tile 1350,750 (resampled to 1 m)"
+ },
+ "bilbao_t1350_1650": {
+  "kind": "bilbao",
+  "window": [
+   500950,
+   4795650,
+   501250,
+   4795950
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.248,
+  "canopy": 0.182,
+  "label": "Bilbao tile 1350,1650 (resampled to 1 m)"
+ },
+ "bilbao_t1650_2250": {
+  "kind": "bilbao",
+  "window": [
+   501250,
+   4796250,
+   501550,
+   4796550
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.122,
+  "canopy": 0.101,
+  "label": "Bilbao tile 1650,2250 (resampled to 1 m)"
+ },
+ "bilbao_t2250_1950": {
+  "kind": "bilbao",
+  "window": [
+   501850,
+   4795950,
+   502150,
+   4796250
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.164,
+  "canopy": 0.317,
+  "label": "Bilbao tile 2250,1950 (resampled to 1 m)"
+ },
+ "bilbao_t2250_2250": {
+  "kind": "bilbao",
+  "window": [
+   501850,
+   4796250,
+   502150,
+   4796550
+  ],
+  "role": "train",
+  "met_file": "solweig_demos/data/bilbao/bilbao_2021.epw",
+  "building": 0.103,
+  "canopy": 0.21,
+  "label": "Bilbao tile 2250,2250 (resampled to 1 m)"
+ },
+ "amsterdam_t0000_0000": {
+  "kind": "prepared",
+  "met_file": "citygen/download/amsterdam/NLD_NH_Amsterdam-Schipol.AP.062400_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.357,
+  "canopy": 0.101,
+  "water": 0.098,
+  "label": "Amsterdam tile 0,0 (AHN + OSM, 1 m)"
+ },
+ "amsterdam_t0000_0300": {
+  "kind": "prepared",
+  "met_file": "citygen/download/amsterdam/NLD_NH_Amsterdam-Schipol.AP.062400_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.43,
+  "canopy": 0.077,
+  "water": 0.12,
+  "label": "Amsterdam tile 0,300 (AHN + OSM, 1 m)"
+ },
+ "amsterdam_t0000_0900": {
+  "kind": "prepared",
+  "met_file": "citygen/download/amsterdam/NLD_NH_Amsterdam-Schipol.AP.062400_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.318,
+  "canopy": 0.119,
+  "water": 0.095,
+  "label": "Amsterdam tile 0,900 (AHN + OSM, 1 m)"
+ },
+ "amsterdam_t0300_0000": {
+  "kind": "prepared",
+  "met_file": "citygen/download/amsterdam/NLD_NH_Amsterdam-Schipol.AP.062400_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.471,
+  "canopy": 0.092,
+  "water": 0.033,
+  "label": "Amsterdam tile 300,0 (AHN + OSM, 1 m)"
+ },
+ "amsterdam_t0300_0300": {
+  "kind": "prepared",
+  "met_file": "citygen/download/amsterdam/NLD_NH_Amsterdam-Schipol.AP.062400_TMYx.2009-2023.epw",
+  "role": "test",
+  "building": 0.355,
+  "canopy": 0.142,
+  "water": 0.159,
+  "label": "Amsterdam tile 300,300 (AHN + OSM, 1 m)"
+ },
+ "amsterdam_t0300_0900": {
+  "kind": "prepared",
+  "met_file": "citygen/download/amsterdam/NLD_NH_Amsterdam-Schipol.AP.062400_TMYx.2009-2023.epw",
+  "role": "test",
+  "building": 0.347,
+  "canopy": 0.083,
+  "water": 0.162,
+  "label": "Amsterdam tile 300,900 (AHN + OSM, 1 m)"
+ },
+ "amsterdam_t0600_0600": {
+  "kind": "prepared",
+  "met_file": "citygen/download/amsterdam/NLD_NH_Amsterdam-Schipol.AP.062400_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.597,
+  "canopy": 0.068,
+  "water": 0.059,
+  "label": "Amsterdam tile 600,600 (AHN + OSM, 1 m)"
+ },
+ "amsterdam_t0900_0000": {
+  "kind": "prepared",
+  "met_file": "citygen/download/amsterdam/NLD_NH_Amsterdam-Schipol.AP.062400_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.542,
+  "canopy": 0.046,
+  "water": 0.108,
+  "label": "Amsterdam tile 900,0 (AHN + OSM, 1 m)"
+ },
+ "amsterdam_t0900_0600": {
+  "kind": "prepared",
+  "met_file": "citygen/download/amsterdam/NLD_NH_Amsterdam-Schipol.AP.062400_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.543,
+  "canopy": 0.106,
+  "water": 0.148,
+  "label": "Amsterdam tile 900,600 (AHN + OSM, 1 m)"
+ },
+ "amsterdam_t1200_0900": {
+  "kind": "prepared",
+  "met_file": "citygen/download/amsterdam/NLD_NH_Amsterdam-Schipol.AP.062400_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.444,
+  "canopy": 0.056,
+  "water": 0.153,
+  "label": "Amsterdam tile 1200,900 (AHN + OSM, 1 m)"
+ },
+ "marseille_t0000_0000": {
+  "kind": "prepared",
+  "met_file": "citygen/download/marseille/FRA_PR_Marseille.Provence.AP.076500_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.543,
+  "canopy": 0.114,
+  "water": 0.0,
+  "label": "Marseille tile 0,0 (IGN LiDAR HD + OSM, 1 m)"
+ },
+ "marseille_t0300_0000": {
+  "kind": "prepared",
+  "met_file": "citygen/download/marseille/FRA_PR_Marseille.Provence.AP.076500_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.519,
+  "canopy": 0.154,
+  "water": 0.0,
+  "label": "Marseille tile 300,0 (IGN LiDAR HD + OSM, 1 m)"
+ },
+ "marseille_t0300_0300": {
+  "kind": "prepared",
+  "met_file": "citygen/download/marseille/FRA_PR_Marseille.Provence.AP.076500_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.563,
+  "canopy": 0.158,
+  "water": 0.002,
+  "label": "Marseille tile 300,300 (IGN LiDAR HD + OSM, 1 m)"
+ },
+ "marseille_t0600_0000": {
+  "kind": "prepared",
+  "met_file": "citygen/download/marseille/FRA_PR_Marseille.Provence.AP.076500_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.532,
+  "canopy": 0.112,
+  "water": 0.0,
+  "label": "Marseille tile 600,0 (IGN LiDAR HD + OSM, 1 m)"
+ },
+ "marseille_t0900_0300": {
+  "kind": "prepared",
+  "met_file": "citygen/download/marseille/FRA_PR_Marseille.Provence.AP.076500_TMYx.2009-2023.epw",
+  "role": "test",
+  "building": 0.575,
+  "canopy": 0.143,
+  "water": 0.0,
+  "label": "Marseille tile 900,300 (IGN LiDAR HD + OSM, 1 m)"
+ },
+ "marseille_t1200_0000": {
+  "kind": "prepared",
+  "met_file": "citygen/download/marseille/FRA_PR_Marseille.Provence.AP.076500_TMYx.2009-2023.epw",
+  "role": "test",
+  "building": 0.401,
+  "canopy": 0.088,
+  "water": 0.0,
+  "label": "Marseille tile 1200,0 (IGN LiDAR HD + OSM, 1 m)"
+ },
+ "marseille_t1200_0600": {
+  "kind": "prepared",
+  "met_file": "citygen/download/marseille/FRA_PR_Marseille.Provence.AP.076500_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.486,
+  "canopy": 0.12,
+  "water": 0.0,
+  "label": "Marseille tile 1200,600 (IGN LiDAR HD + OSM, 1 m)"
+ },
+ "marseille_t1200_0900": {
+  "kind": "prepared",
+  "met_file": "citygen/download/marseille/FRA_PR_Marseille.Provence.AP.076500_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.455,
+  "canopy": 0.153,
+  "water": 0.0,
+  "label": "Marseille tile 1200,900 (IGN LiDAR HD + OSM, 1 m)"
+ },
+ "marseille_t1500_0000": {
+  "kind": "prepared",
+  "met_file": "citygen/download/marseille/FRA_PR_Marseille.Provence.AP.076500_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.517,
+  "canopy": 0.133,
+  "water": 0.0,
+  "label": "Marseille tile 1500,0 (IGN LiDAR HD + OSM, 1 m)"
+ },
+ "marseille_t1500_0300": {
+  "kind": "prepared",
+  "met_file": "citygen/download/marseille/FRA_PR_Marseille.Provence.AP.076500_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.373,
+  "canopy": 0.172,
+  "water": 0.0,
+  "label": "Marseille tile 1500,300 (IGN LiDAR HD + OSM, 1 m)"
+ },
+ "phoenix_t0000_0300": {
+  "kind": "prepared",
+  "met_file": "citygen/download/phoenix/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.27,
+  "canopy": 0.061,
+  "water": 0.0,
+  "label": "Phoenix tile 0,300 (USGS 3DEP LiDAR + OSM, 1 m)"
+ },
+ "phoenix_t0000_0600": {
+  "kind": "prepared",
+  "met_file": "citygen/download/phoenix/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.322,
+  "canopy": 0.098,
+  "water": 0.0,
+  "label": "Phoenix tile 0,600 (USGS 3DEP LiDAR + OSM, 1 m)"
+ },
+ "phoenix_t0000_1200": {
+  "kind": "prepared",
+  "met_file": "citygen/download/phoenix/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.256,
+  "canopy": 0.208,
+  "water": 0.0,
+  "label": "Phoenix tile 0,1200 (USGS 3DEP LiDAR + OSM, 1 m)"
+ },
+ "phoenix_t0300_0600": {
+  "kind": "prepared",
+  "met_file": "citygen/download/phoenix/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.307,
+  "canopy": 0.121,
+  "water": 0.0,
+  "label": "Phoenix tile 300,600 (USGS 3DEP LiDAR + OSM, 1 m)"
+ },
+ "phoenix_t0600_0300": {
+  "kind": "prepared",
+  "met_file": "citygen/download/phoenix/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMYx.2009-2023.epw",
+  "role": "test",
+  "building": 0.506,
+  "canopy": 0.07,
+  "water": 0.0,
+  "label": "Phoenix tile 600,300 (USGS 3DEP LiDAR + OSM, 1 m)"
+ },
+ "phoenix_t0600_0600": {
+  "kind": "prepared",
+  "met_file": "citygen/download/phoenix/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMYx.2009-2023.epw",
+  "role": "test",
+  "building": 0.356,
+  "canopy": 0.123,
+  "water": 0.0,
+  "label": "Phoenix tile 600,600 (USGS 3DEP LiDAR + OSM, 1 m)"
+ },
+ "phoenix_t0900_0300": {
+  "kind": "prepared",
+  "met_file": "citygen/download/phoenix/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.381,
+  "canopy": 0.208,
+  "water": 0.005,
+  "label": "Phoenix tile 900,300 (USGS 3DEP LiDAR + OSM, 1 m)"
+ },
+ "phoenix_t0900_0900": {
+  "kind": "prepared",
+  "met_file": "citygen/download/phoenix/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.32,
+  "canopy": 0.088,
+  "water": 0.0,
+  "label": "Phoenix tile 900,900 (USGS 3DEP LiDAR + OSM, 1 m)"
+ },
+ "phoenix_t0900_1200": {
+  "kind": "prepared",
+  "met_file": "citygen/download/phoenix/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.438,
+  "canopy": 0.082,
+  "water": 0.0,
+  "label": "Phoenix tile 900,1200 (USGS 3DEP LiDAR + OSM, 1 m)"
+ },
+ "phoenix_t1200_0300": {
+  "kind": "prepared",
+  "met_file": "citygen/download/phoenix/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMYx.2009-2023.epw",
+  "role": "train",
+  "building": 0.303,
+  "canopy": 0.112,
+  "water": 0.0,
+  "label": "Phoenix tile 1200,300 (USGS 3DEP LiDAR + OSM, 1 m)"
+ }
+}

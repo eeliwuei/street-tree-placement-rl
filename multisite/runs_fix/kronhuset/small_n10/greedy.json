@@ -1,0 +1,61 @@
+{
+ "site": "kronhuset",
+ "tree": "small",
+ "n_trees": 10,
+ "hours": [
+  9,
+  16
+ ],
+ "method": "greedy",
+ "n_candidates": 9451,
+ "area_A_cells": 26314,
+ "area_B_cells": 13944,
+ "full_evaluations": 0,
+ "cool_A": 0.19178876482413582,
+ "cool_B": 0.33447144721514005,
+ "objective": 43678.2,
+ "feasible_hillclimber_rule": true,
+ "positions": [
+  [
+   178,
+   183
+  ],
+  [
+   178,
+   189
+  ],
+  [
+   174,
+   196
+  ],
+  [
+   186,
+   171
+  ],
+  [
+   179,
+   195
+  ],
+  [
+   194,
+   154
+  ],
+  [
+   186,
+   177
+  ],
+  [
+   205,
+   119
+  ],
+  [
+   196,
+   148
+  ],
+  [
+   203,
+   126
+  ]
+ ],
+ "seconds": 14.11963176727295
+}

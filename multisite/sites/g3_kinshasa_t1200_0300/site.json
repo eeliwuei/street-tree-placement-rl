@@ -1,0 +1,139 @@
+{
+ "generator": "globalgen",
+ "city": "kinshasa",
+ "role": "test",
+ "heldout_city": true,
+ "epsg": 32733,
+ "window": [
+  534900,
+  9520800,
+  535200,
+  9521100
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.33732222222222225,
+ "canopy_fraction": 0.03331111111111111,
+ "water_fraction": 0.0,
+ "water_cells": 0,
+ "bridge_cells": 0,
+ "relief_m": 1.0140380859375,
+ "footprint_fraction": 0.3388888888888889,
+ "osm_footprint_fraction": 0.3388888888888889,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "ghsl": 0.0013,
+  "google": 0.9987
+ },
+ "real_height_share": 0,
+ "quality_flags": [
+  "buildings_mostly_without_real_height"
+ ],
+ "google_qc": {
+  "google_building_cells": 27632,
+  "google_far_from_footprints_ratio": 0.0774,
+  "google_building_without_footprint": 0.43,
+  "footprint_without_google_building": 0.4836,
+  "canopy_on_google_building": 0.0714
+ },
+ "koppen": "Aw",
+ "koppen_mode5km": "Aw",
+ "city_lat": -4.33,
+ "city_lon": 15.31,
+ "epw": "COD_KN_Kinshasa.N-Dolo.AP.642110_TMYx.2009-2023.epw",
+ "epw_station": {
+  "station": "COD_KN_Kinshasa.N-Dolo.AP.642110_TMYx.2009-2023.zip",
+  "station_lat": -4.317,
+  "station_lon": 15.317,
+  "distance_km": 1.6,
+  "url": "https://climate.onebuilding.org/WMO_Region_1_Africa/COD_Congo-Kinshasa/COD_KN_Kinshasa.N-Dolo.AP.642110_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/kinshasa_32733_533700_9520500_535200_9522000/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-04-20"
+  ],
+  "google_covered": true,
+  "default_height_m": 5.125,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0949,
+   "components": 672
+  },
+  "building_source_shares_window": {
+   "ghsl": 0.0047,
+   "google": 0.9897,
+   "ov_floors": 0.0053,
+   "ov_height": 0.0002
+  },
+  "worldcover_tiles": [
+   "S06E015"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S05_00_E015_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R10_C20"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/kinshasa_32733_533700_9520500_535200_9522000/noplant_mask8.npz",
+  "share": 0.6328,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence",
+ "uses_nc_data": false
+}

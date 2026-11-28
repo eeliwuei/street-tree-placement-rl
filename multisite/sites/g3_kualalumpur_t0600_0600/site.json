@@ -1,0 +1,139 @@
+{
+ "generator": "globalgen",
+ "city": "kualalumpur",
+ "role": "test",
+ "heldout_city": false,
+ "epsg": 32647,
+ "window": [
+  799500,
+  348300,
+  799800,
+  348600
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.36812222222222224,
+ "canopy_fraction": 0.19614444444444445,
+ "water_fraction": 0.08877777777777777,
+ "water_cells": 7990,
+ "bridge_cells": 0,
+ "relief_m": 3.7032508850097656,
+ "footprint_fraction": 0.36812222222222224,
+ "osm_footprint_fraction": 0.36812222222222224,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "google": 0.4836,
+  "ov_floors": 0.3151,
+  "ov_height": 0.2013
+ },
+ "real_height_share": 0.5164,
+ "quality_flags": [],
+ "google_qc": {
+  "google_building_cells": 24922,
+  "google_far_from_footprints_ratio": 0.0299,
+  "google_building_without_footprint": 0.2249,
+  "footprint_without_google_building": 0.417,
+  "canopy_on_google_building": 0.0744
+ },
+ "koppen": "Af",
+ "koppen_mode5km": "Af",
+ "city_lat": 3.1478,
+ "city_lon": 101.6953,
+ "epw": "MYS_KL_Petaling.Jaya.486480_TMYx.epw",
+ "epw_station": {
+  "station": "MYS_KL_Petaling.Jaya.486480_TMYx.zip",
+  "station_lat": 3.1,
+  "station_lon": 101.65,
+  "distance_km": 7.3,
+  "url": "https://climate.onebuilding.org/WMO_Region_5_Southwest_Pacific/MYS_Malaysia/KL_Kuala_Lumpur/MYS_KL_Petaling.Jaya.486480_TMYx.zip",
+  "period": "0-0"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/kualalumpur_32647_798900_347700_800400_349200/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-03-25"
+  ],
+  "google_covered": true,
+  "default_height_m": 11.125,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0791,
+   "components": 402
+  },
+  "building_source_shares_window": {
+   "gba": 0.0004,
+   "ghsl": 0.0023,
+   "google": 0.626,
+   "ov_floors": 0.1971,
+   "ov_height": 0.1742
+  },
+  "worldcover_tiles": [
+   "N03E099"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N03_00_E101_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C29"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/kualalumpur_32647_798900_347700_800400_349200/noplant_mask8.npz",
+  "share": 0.8424,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence",
+ "uses_nc_data": false
+}

@@ -1,0 +1,356 @@
+{
+ "city": "daressalaam",
+ "label": "Dar es Salaam (Kariakoo)",
+ "lat": -6.82,
+ "lon": 39.255,
+ "epsg": 32737,
+ "window": [
+  527400,
+  9245400,
+  528900,
+  9246900
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Aw",
+  "koppen_mode5km": "Aw",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "TZA_PW_Dar.es.Salaam-Nyerere.Intl.AP.638940_TMYx.2009-2023.zip",
+  "station_lat": -6.878,
+  "station_lon": 39.203,
+  "distance_km": 8.6,
+  "url": "https://climate.onebuilding.org/WMO_Region_1_Africa/TZA_Tanzania/TZA_PW_Dar.es.Salaam-Nyerere.Intl.AP.638940_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 0,
+   "y": 300,
+   "building": 0.019,
+   "water": 0.0,
+   "relief": 3.4,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g3_daressalaam_t0000_0600",
+   "role": "train",
+   "building": 0.469,
+   "canopy": 0.085,
+   "water": 0.0,
+   "relief": 6.1,
+   "real_height_share": 0.88,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 38488,
+    "google_far_from_footprints_ratio": 0.0022,
+    "google_building_without_footprint": 0.3581,
+    "footprint_without_google_building": 0.4204,
+    "canopy_on_google_building": 0.0851
+   }
+  },
+  {
+   "name": "g3_daressalaam_t0000_0900",
+   "role": "train",
+   "building": 0.439,
+   "canopy": 0.067,
+   "water": 0.0,
+   "relief": 3.6,
+   "real_height_share": 0.917,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 35432,
+    "google_far_from_footprints_ratio": 0.0103,
+    "google_building_without_footprint": 0.3561,
+    "footprint_without_google_building": 0.4338,
+    "canopy_on_google_building": 0.0657
+   }
+  },
+  {
+   "name": "g3_daressalaam_t0300_0000",
+   "role": "train",
+   "building": 0.404,
+   "canopy": 0.148,
+   "water": 0.0,
+   "relief": 10.1,
+   "real_height_share": 0.841,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 31978,
+    "google_far_from_footprints_ratio": 0.0035,
+    "google_building_without_footprint": 0.2519,
+    "footprint_without_google_building": 0.3685,
+    "canopy_on_google_building": 0.011
+   }
+  },
+  {
+   "name": "g3_daressalaam_t0300_0900",
+   "role": "train",
+   "building": 0.407,
+   "canopy": 0.084,
+   "water": 0.0,
+   "relief": 4.3,
+   "real_height_share": 0.96,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 34788,
+    "google_far_from_footprints_ratio": 0.005,
+    "google_building_without_footprint": 0.364,
+    "footprint_without_google_building": 0.4032,
+    "canopy_on_google_building": 0.0359
+   }
+  },
+  {
+   "name": "g3_daressalaam_t0300_1200",
+   "role": "test",
+   "building": 0.303,
+   "canopy": 0.35,
+   "water": 0.0,
+   "relief": 5.9,
+   "real_height_share": 0.87,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 24101,
+    "google_far_from_footprints_ratio": 0.001,
+    "google_building_without_footprint": 0.3397,
+    "footprint_without_google_building": 0.426,
+    "canopy_on_google_building": 0.0158
+   }
+  },
+  {
+   "name": "g3_daressalaam_t0600_0600",
+   "role": "test",
+   "building": 0.162,
+   "canopy": 0.285,
+   "water": 0.0,
+   "relief": 6.2,
+   "real_height_share": 0.803,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 11016,
+    "google_far_from_footprints_ratio": 0.0,
+    "google_building_without_footprint": 0.3028,
+    "footprint_without_google_building": 0.489,
+    "canopy_on_google_building": 0.0058
+   }
+  },
+  {
+   "name": "g3_daressalaam_t0600_0900",
+   "role": "train",
+   "building": 0.338,
+   "canopy": 0.109,
+   "water": 0.0,
+   "relief": 4.5,
+   "real_height_share": 0.936,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 27018,
+    "google_far_from_footprints_ratio": 0.0082,
+    "google_building_without_footprint": 0.3534,
+    "footprint_without_google_building": 0.4348,
+    "canopy_on_google_building": 0.0222
+   }
+  },
+  {
+   "name": "g3_daressalaam_t0900_0300",
+   "role": "train",
+   "building": 0.246,
+   "canopy": 0.181,
+   "water": 0.0,
+   "relief": 7.2,
+   "real_height_share": 0.761,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 17862,
+    "google_far_from_footprints_ratio": 0.0311,
+    "google_building_without_footprint": 0.2687,
+    "footprint_without_google_building": 0.4392,
+    "canopy_on_google_building": 0.0196
+   }
+  },
+  {
+   "name": "g3_daressalaam_t0900_0900",
+   "role": "train",
+   "building": 0.275,
+   "canopy": 0.15,
+   "water": 0.0,
+   "relief": 3.0,
+   "real_height_share": 0.847,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 20864,
+    "google_far_from_footprints_ratio": 0.0155,
+    "google_building_without_footprint": 0.3426,
+    "footprint_without_google_building": 0.4618,
+    "canopy_on_google_building": 0.0427
+   }
+  },
+  {
+   "name": "g3_daressalaam_t1200_0300",
+   "role": "train",
+   "building": 0.234,
+   "canopy": 0.287,
+   "water": 0.0,
+   "relief": 6.8,
+   "real_height_share": 0.848,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 12807,
+    "google_far_from_footprints_ratio": 0.0102,
+    "google_building_without_footprint": 0.4042,
+    "footprint_without_google_building": 0.6512,
+    "canopy_on_google_building": 0.0234
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/daressalaam_32737_527400_9245400_528900_9246900/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-06-17"
+  ],
+  "google_covered": true,
+  "default_height_m": 3.0,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0093,
+   "components": 75
+  },
+  "building_source_shares_window": {
+   "gba": 0.0061,
+   "ghsl": 0.0018,
+   "google": 0.1212,
+   "ov_floors": 0.8709
+  },
+  "worldcover_tiles": [
+   "S09E039"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S07_00_E039_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R10_C22"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "daressalaam",
+  "epsg": 32737,
+  "window": [
+   527400,
+   9245400,
+   528900,
+   9246900
+  ],
+  "overture": {
+   "n": 10297,
+   "bytes": 10381702
+  },
+  "gba": {
+   "n": 11190,
+   "bytes": 8648125
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/185c4_2023_06_30/tile_j3wgS2F4weQ.tif"
+   ],
+   "year": 2023,
+   "bytes": 12169321,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R10_C22"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "300112113"
+   ],
+   "dates": [],
+   "bytes": 6424497,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "3001121133"
+   ],
+   "dates": [
+    "2019-06-17"
+   ],
+   "bytes": 438792,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "S09E039"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_S07_00_E039_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 2,
+   "bytes": 19729575,
+   "subtypes": [
+    "human_made",
+    "ocean"
+   ],
+   "classes": [
+    "ocean",
+    "swimming_pool"
+   ],
+   "ocean_polygons": 1
+  },
+  "fetch_seconds": 53.7
+ }
+}

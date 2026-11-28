@@ -1,0 +1,376 @@
+{
+ "city": "karachi",
+ "label": "Karachi (Saddar)",
+ "lat": 24.87,
+ "lon": 67.03,
+ "epsg": 32642,
+ "window": [
+  300300,
+  2751300,
+  301800,
+  2752800
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "BWh",
+  "koppen_mode5km": "BWh",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "PAK_SD_Karachi-Manora.417820_TMYx.zip",
+  "station_lat": 24.8,
+  "station_lon": 66.983,
+  "distance_km": 9.1,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/PAK_Pakistan/SD_Sindh/PAK_SD_Karachi-Manora.417820_TMYx.zip",
+  "period": "0-0"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 0,
+   "y": 1200,
+   "building": 0.059,
+   "water": 0.06,
+   "relief": 0.9,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g3_karachi_t0000_0300",
+   "role": "train",
+   "building": 0.371,
+   "canopy": 0.109,
+   "water": 0.0,
+   "relief": 0.9,
+   "real_height_share": 0.057,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 25501,
+    "google_far_from_footprints_ratio": 0.0049,
+    "google_building_without_footprint": 0.1245,
+    "footprint_without_google_building": 0.4046,
+    "canopy_on_google_building": 0.0072
+   }
+  },
+  {
+   "name": "g3_karachi_t0000_0600",
+   "role": "train",
+   "building": 0.328,
+   "canopy": 0.111,
+   "water": 0.0,
+   "relief": 1.3,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 24107,
+    "google_far_from_footprints_ratio": 0.0137,
+    "google_building_without_footprint": 0.1647,
+    "footprint_without_google_building": 0.4115,
+    "canopy_on_google_building": 0.0035
+   }
+  },
+  {
+   "name": "g3_karachi_t0300_0000",
+   "role": "train",
+   "building": 0.257,
+   "canopy": 0.168,
+   "water": 0.0,
+   "relief": 1.6,
+   "real_height_share": 0.19,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 21489,
+    "google_far_from_footprints_ratio": 0.009,
+    "google_building_without_footprint": 0.157,
+    "footprint_without_google_building": 0.2344,
+    "canopy_on_google_building": 0.0026
+   }
+  },
+  {
+   "name": "g3_karachi_t0300_0900",
+   "role": "train",
+   "building": 0.359,
+   "canopy": 0.152,
+   "water": 0.0,
+   "relief": 3.2,
+   "real_height_share": 0.093,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 33074,
+    "google_far_from_footprints_ratio": 0.0461,
+    "google_building_without_footprint": 0.2474,
+    "footprint_without_google_building": 0.2841,
+    "canopy_on_google_building": 0.009
+   }
+  },
+  {
+   "name": "g3_karachi_t0300_1200",
+   "role": "test",
+   "building": 0.269,
+   "canopy": 0.055,
+   "water": 0.0,
+   "relief": 3.1,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 24492,
+    "google_far_from_footprints_ratio": 0.0076,
+    "google_building_without_footprint": 0.2472,
+    "footprint_without_google_building": 0.3431,
+    "canopy_on_google_building": 0.0006
+   }
+  },
+  {
+   "name": "g3_karachi_t0600_0600",
+   "role": "test",
+   "building": 0.126,
+   "canopy": 0.232,
+   "water": 0.0,
+   "relief": 4.1,
+   "real_height_share": 0.007,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 11756,
+    "google_far_from_footprints_ratio": 0.012,
+    "google_building_without_footprint": 0.2599,
+    "footprint_without_google_building": 0.2823,
+    "canopy_on_google_building": 0.0015
+   }
+  },
+  {
+   "name": "g3_karachi_t0600_0900",
+   "role": "train",
+   "building": 0.44,
+   "canopy": 0.101,
+   "water": 0.0,
+   "relief": 4.1,
+   "real_height_share": 0.025,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 37881,
+    "google_far_from_footprints_ratio": 0.0187,
+    "google_building_without_footprint": 0.1604,
+    "footprint_without_google_building": 0.2274,
+    "canopy_on_google_building": 0.0063
+   }
+  },
+  {
+   "name": "g3_karachi_t0900_0300",
+   "role": "train",
+   "building": 0.326,
+   "canopy": 0.069,
+   "water": 0.0,
+   "relief": 3.4,
+   "real_height_share": 0.432,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 34955,
+    "google_far_from_footprints_ratio": 0.077,
+    "google_building_without_footprint": 0.382,
+    "footprint_without_google_building": 0.2884,
+    "canopy_on_google_building": 0.0616
+   }
+  },
+  {
+   "name": "g3_karachi_t0900_0900",
+   "role": "train",
+   "building": 0.476,
+   "canopy": 0.035,
+   "water": 0.0,
+   "relief": 1.3,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 39438,
+    "google_far_from_footprints_ratio": 0.0088,
+    "google_building_without_footprint": 0.1198,
+    "footprint_without_google_building": 0.2021,
+    "canopy_on_google_building": 0.0267
+   }
+  },
+  {
+   "name": "g3_karachi_t1200_0300",
+   "role": "train",
+   "building": 0.354,
+   "canopy": 0.009,
+   "water": 0.0,
+   "relief": 2.1,
+   "real_height_share": 0.1,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "buildings_mostly_without_real_height",
+    "almost_no_canopy"
+   ],
+   "google_qc": {
+    "google_building_cells": 49516,
+    "google_far_from_footprints_ratio": 0.1929,
+    "google_building_without_footprint": 0.4956,
+    "footprint_without_google_building": 0.2316,
+    "canopy_on_google_building": 0.0215
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/karachi_32642_300300_2751300_301800_2752800/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2020-01-04"
+  ],
+  "google_covered": true,
+  "default_height_m": 6.4375,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0542,
+   "components": 310
+  },
+  "building_source_shares_window": {
+   "gba": 0.0106,
+   "ghsl": 0.0001,
+   "google": 0.9309,
+   "ov_floors": 0.0585
+  },
+  "worldcover_tiles": [
+   "N24E066"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N24_00_E067_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C25"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "karachi",
+  "epsg": 32642,
+  "window": [
+   300300,
+   2751300,
+   301800,
+   2752800
+  ],
+  "overture": {
+   "n": 6526,
+   "bytes": 8177449
+  },
+  "gba": {
+   "n": 7716,
+   "bytes": 7069827
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/3eb34_2023_06_30/tile_JleM2wxJ83k.tif"
+   ],
+   "year": 2023,
+   "bytes": 14355428,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C25"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "123033133"
+   ],
+   "dates": [],
+   "bytes": 4173712,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1230331330"
+   ],
+   "dates": [
+    "2020-01-04"
+   ],
+   "bytes": 456310,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N24E066"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N24_00_E067_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 2,
+   "bytes": 14864646,
+   "subtypes": [
+    "water"
+   ],
+   "classes": [
+    "water"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 53.7
+ }
+}

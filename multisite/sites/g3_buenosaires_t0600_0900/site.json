@@ -1,0 +1,146 @@
+{
+ "generator": "globalgen",
+ "city": "buenosaires",
+ "role": "test",
+ "heldout_city": true,
+ "epsg": 32721,
+ "window": [
+  371400,
+  6170700,
+  371700,
+  6171000
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.4251,
+ "canopy_fraction": 0.24665555555555554,
+ "water_fraction": 0.0,
+ "water_cells": 0,
+ "bridge_cells": 0,
+ "relief_m": 13.032577514648438,
+ "footprint_fraction": 0.4251,
+ "osm_footprint_fraction": 0.4251,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "gba": 0.0015,
+  "google": 0.687,
+  "google_fill": 0.2743,
+  "ov_floors": 0.0371
+ },
+ "real_height_share": 0.0371,
+ "quality_flags": [
+  "buildings_gap_filled_from_google_presence",
+  "buildings_mostly_without_real_height"
+ ],
+ "google_qc": {
+  "google_building_cells": 44641,
+  "google_far_from_footprints_ratio": 0.378,
+  "google_building_without_footprint": 0.3366,
+  "footprint_without_google_building": 0.2259,
+  "canopy_on_google_building": 0.1897,
+  "gap_filled_building_cells": 10495
+ },
+ "koppen": "Cfa",
+ "koppen_mode5km": "Cfa",
+ "city_lat": -34.6,
+ "city_lon": -58.4,
+ "epw": "ARG_BA_Buenos.Aires-Newbery.Intl.AP.875820_TMYx.2004-2018.epw",
+ "epw_station": {
+  "station": "ARG_BA_Buenos.Aires-Newbery.Intl.AP.875820_TMYx.2004-2018.zip",
+  "station_lat": -34.559,
+  "station_lon": -58.416,
+  "distance_km": 4.8,
+  "url": "https://climate.onebuilding.org/WMO_Region_3_South_America/ARG_Argentina/BA_Buenos_Aires/ARG_BA_Buenos.Aires-Newbery.Intl.AP.875820_TMYx.2004-2018.zip",
+  "period": "2004-2018"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/buenosaires_32721_370800_6169800_372300_6171300/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-08-06"
+  ],
+  "google_covered": true,
+  "default_height_m": 15.6875,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": true,
+   "ratio": 0.295,
+   "components": 1369,
+   "source": "google_presence",
+   "added_cells": 229300
+  },
+  "building_source_shares_window": {
+   "gba": 0.0025,
+   "ghsl": 0.0001,
+   "google": 0.6729,
+   "google_fill": 0.2278,
+   "ov_floors": 0.0967
+  },
+  "worldcover_tiles": [
+   "S36W060"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S35_00_W059_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R14_C13"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/buenosaires_32721_370800_6169800_372300_6171300/noplant_mask8.npz",
+  "share": 0.9557,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence; CC BY-NC 4.0 (GlobalBuildingAtlas data used)",
+ "uses_nc_data": true
+}

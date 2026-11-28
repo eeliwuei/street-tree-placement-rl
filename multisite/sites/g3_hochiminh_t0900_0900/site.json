@@ -1,0 +1,148 @@
+{
+ "generator": "globalgen",
+ "city": "hochiminh",
+ "role": "train",
+ "heldout_city": false,
+ "epsg": 32648,
+ "window": [
+  685500,
+  1192200,
+  685800,
+  1192500
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.2997111111111111,
+ "canopy_fraction": 0.4686777777777778,
+ "water_fraction": 0.0,
+ "water_cells": 0,
+ "bridge_cells": 0,
+ "relief_m": 3.7436656951904297,
+ "footprint_fraction": 0.30496666666666666,
+ "osm_footprint_fraction": 0.30496666666666666,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "gba": 0.0055,
+  "google": 0.6456,
+  "google_fill": 0.2119,
+  "ov_floors": 0.1369
+ },
+ "real_height_share": 0.1369,
+ "quality_flags": [
+  "buildings_gap_filled_from_google_presence",
+  "buildings_mostly_without_real_height"
+ ],
+ "google_qc": {
+  "google_building_cells": 21331,
+  "google_far_from_footprints_ratio": 0.2689,
+  "google_building_without_footprint": 0.2057,
+  "footprint_without_google_building": 0.3827,
+  "canopy_on_google_building": 0.0255,
+  "gap_filled_building_cells": 5817
+ },
+ "koppen": "Aw",
+ "koppen_mode5km": "Aw",
+ "city_lat": 10.78,
+ "city_lon": 106.695,
+ "epw": "VNM_SVN_Ho.Chi.Minh-Tan.Son.Nhat.Intl.AP.489000_TMYx.2009-2023.epw",
+ "epw_station": {
+  "station": "VNM_SVN_Ho.Chi.Minh-Tan.Son.Nhat.Intl.AP.489000_TMYx.2009-2023.zip",
+  "station_lat": 10.819,
+  "station_lon": 106.652,
+  "distance_km": 6.4,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/VNM_Vietnam/SVN_Southern/VNM_SVN_Ho.Chi.Minh-Tan.Son.Nhat.Intl.AP.489000_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/hochiminh_32648_684600_1191300_686100_1192800/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-02-27"
+  ],
+  "google_covered": true,
+  "default_height_m": 8.125,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": true,
+   "ratio": 0.2046,
+   "components": 644,
+   "source": "google_presence",
+   "added_cells": 123526
+  },
+  "building_source_shares_window": {
+   "default": 0.0001,
+   "gba": 0.003,
+   "ghsl": 0.0021,
+   "google": 0.7492,
+   "google_fill": 0.1699,
+   "ov_floors": 0.0518,
+   "ov_height": 0.0239
+  },
+  "worldcover_tiles": [
+   "N09E105"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N10_00_E106_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R8_C29"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/hochiminh_32648_684600_1191300_686100_1192800/noplant_mask8.npz",
+  "share": 0.9248,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence; CC BY-NC 4.0 (GlobalBuildingAtlas data used)",
+ "uses_nc_data": true
+}

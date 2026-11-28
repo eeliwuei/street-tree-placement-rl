@@ -1,0 +1,372 @@
+{
+ "city": "kualalumpur",
+ "label": "Kuala Lumpur (Bukit Bintang)",
+ "lat": 3.1478,
+ "lon": 101.6953,
+ "epsg": 32647,
+ "window": [
+  798900,
+  347700,
+  800400,
+  349200
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Af",
+  "koppen_mode5km": "Af",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "MYS_KL_Petaling.Jaya.486480_TMYx.zip",
+  "station_lat": 3.1,
+  "station_lon": 101.65,
+  "distance_km": 7.3,
+  "url": "https://climate.onebuilding.org/WMO_Region_5_Southwest_Pacific/MYS_Malaysia/KL_Kuala_Lumpur/MYS_KL_Petaling.Jaya.486480_TMYx.zip",
+  "period": "0-0"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 300,
+   "y": 900,
+   "building": 0.1,
+   "water": 0.058,
+   "relief": 9.4,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_kualalumpur_t0000_0300",
+   "role": "train",
+   "building": 0.183,
+   "canopy": 0.436,
+   "water": 0.0,
+   "relief": 14.7,
+   "real_height_share": 0.21,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 16945,
+    "google_far_from_footprints_ratio": 0.1147,
+    "google_building_without_footprint": 0.3508,
+    "footprint_without_google_building": 0.3368,
+    "canopy_on_google_building": 0.0228
+   }
+  },
+  {
+   "name": "g_kualalumpur_t0000_0600",
+   "role": "train",
+   "building": 0.187,
+   "canopy": 0.314,
+   "water": 0.0,
+   "relief": 20.9,
+   "real_height_share": 0.038,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 17610,
+    "google_far_from_footprints_ratio": 0.159,
+    "google_building_without_footprint": 0.3424,
+    "footprint_without_google_building": 0.3169,
+    "canopy_on_google_building": 0.0233
+   }
+  },
+  {
+   "name": "g_kualalumpur_t0000_1200",
+   "role": "train",
+   "building": 0.165,
+   "canopy": 0.123,
+   "water": 0.0,
+   "relief": 12.1,
+   "real_height_share": 0.009,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 14699,
+    "google_far_from_footprints_ratio": 0.1062,
+    "google_building_without_footprint": 0.3325,
+    "footprint_without_google_building": 0.3529,
+    "canopy_on_google_building": 0.019
+   }
+  },
+  {
+   "name": "g_kualalumpur_t0300_0600",
+   "role": "train",
+   "building": 0.169,
+   "canopy": 0.093,
+   "water": 0.018,
+   "relief": 13.9,
+   "real_height_share": 0.466,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 14412,
+    "google_far_from_footprints_ratio": 0.0825,
+    "google_building_without_footprint": 0.2978,
+    "footprint_without_google_building": 0.403,
+    "canopy_on_google_building": 0.0473
+   }
+  },
+  {
+   "name": "g_kualalumpur_t0300_1200",
+   "role": "test",
+   "building": 0.188,
+   "canopy": 0.184,
+   "water": 0.048,
+   "relief": 15.6,
+   "real_height_share": 0.232,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 20422,
+    "google_far_from_footprints_ratio": 0.3277,
+    "google_building_without_footprint": 0.375,
+    "footprint_without_google_building": 0.2449,
+    "canopy_on_google_building": 0.0432
+   }
+  },
+  {
+   "name": "g_kualalumpur_t0600_0600",
+   "role": "test",
+   "building": 0.368,
+   "canopy": 0.076,
+   "water": 0.089,
+   "relief": 3.7,
+   "real_height_share": 0.516,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 24922,
+    "google_far_from_footprints_ratio": 0.0299,
+    "google_building_without_footprint": 0.2249,
+    "footprint_without_google_building": 0.417,
+    "canopy_on_google_building": 0.0295
+   }
+  },
+  {
+   "name": "g_kualalumpur_t0600_0900",
+   "role": "train",
+   "building": 0.353,
+   "canopy": 0.108,
+   "water": 0.028,
+   "relief": 3.9,
+   "real_height_share": 0.232,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 29249,
+    "google_far_from_footprints_ratio": 0.0755,
+    "google_building_without_footprint": 0.2441,
+    "footprint_without_google_building": 0.3046,
+    "canopy_on_google_building": 0.0215
+   }
+  },
+  {
+   "name": "g_kualalumpur_t0900_0300",
+   "role": "train",
+   "building": 0.438,
+   "canopy": 0.076,
+   "water": 0.0,
+   "relief": 6.6,
+   "real_height_share": 0.498,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 33328,
+    "google_far_from_footprints_ratio": 0.0318,
+    "google_building_without_footprint": 0.1408,
+    "footprint_without_google_building": 0.2799,
+    "canopy_on_google_building": 0.0154
+   }
+  },
+  {
+   "name": "g_kualalumpur_t0900_0900",
+   "role": "train",
+   "building": 0.318,
+   "canopy": 0.144,
+   "water": 0.051,
+   "relief": 11.7,
+   "real_height_share": 0.26,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 24324,
+    "google_far_from_footprints_ratio": 0.0784,
+    "google_building_without_footprint": 0.293,
+    "footprint_without_google_building": 0.4087,
+    "canopy_on_google_building": 0.069
+   }
+  },
+  {
+   "name": "g_kualalumpur_t1200_0300",
+   "role": "train",
+   "building": 0.285,
+   "canopy": 0.233,
+   "water": 0.002,
+   "relief": 10.0,
+   "real_height_share": 0.37,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 21391,
+    "google_far_from_footprints_ratio": 0.0424,
+    "google_building_without_footprint": 0.2031,
+    "footprint_without_google_building": 0.3413,
+    "canopy_on_google_building": 0.0175
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-03-25"
+  ],
+  "google_covered": true,
+  "default_height_m": 11.125,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0791,
+   "components": 402
+  },
+  "building_source_shares_window": {
+   "gba": 0.0004,
+   "ghsl": 0.0023,
+   "google": 0.626,
+   "ov_floors": 0.1971,
+   "ov_height": 0.1742
+  },
+  "worldcover_tiles": [
+   "N03E099"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N03_00_E101_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C29"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "kualalumpur",
+  "epsg": 32647,
+  "window": [
+   798900,
+   347700,
+   800400,
+   349200
+  ],
+  "overture": {
+   "n": 1834,
+   "bytes": 4973957
+  },
+  "gba": {
+   "n": 1296,
+   "bytes": 6348813
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/31cc4_2023_06_30/tile_rzIOPVZmWiI.tif"
+   ],
+   "year": 2023,
+   "bytes": 12648126,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C29"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "132232022"
+   ],
+   "dates": [],
+   "bytes": 12896671,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1322320223"
+   ],
+   "dates": [
+    "2019-03-25"
+   ],
+   "bytes": 511971,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N03E099"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N03_00_E101_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 28,
+   "bytes": 16720895,
+   "subtypes": [
+    "human_made",
+    "physical",
+    "pond",
+    "river",
+    "water"
+   ],
+   "classes": [
+    "pond",
+    "river",
+    "strait",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 1
+  },
+  "fetch_seconds": 174.3
+ }
+}

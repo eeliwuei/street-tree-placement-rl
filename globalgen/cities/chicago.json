@@ -1,0 +1,272 @@
+{
+ "city": "chicago",
+ "label": "Chicago (West Loop / Near West Side)",
+ "lat": 41.88,
+ "lon": -87.66,
+ "epsg": 32616,
+ "window": [
+  444600,
+  4635900,
+  446100,
+  4637400
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Dfa",
+  "koppen_mode5km": "Dfa",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "USA_IL_Chicago-Meigs.Field-Northerly.Island.725346_TMYx.2009-2023.zip",
+  "station_lat": 41.856,
+  "station_lon": -87.609,
+  "distance_km": 5.0,
+  "url": "https://climate.onebuilding.org/WMO_Region_4_North_and_Central_America/USA_United_States_of_America/IL_Illinois/USA_IL_Chicago-Meigs.Field-Northerly.Island.725346_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g_chicago_t0000_0300",
+   "role": "train",
+   "building": 0.181,
+   "canopy": 0.2,
+   "water": 0.0,
+   "relief": 2.1,
+   "real_height_share": 0.983,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_chicago_t0000_0600",
+   "role": "train",
+   "building": 0.418,
+   "canopy": 0.11,
+   "water": 0.0,
+   "relief": 1.5,
+   "real_height_share": 0.999,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_chicago_t0000_1200",
+   "role": "train",
+   "building": 0.276,
+   "canopy": 0.147,
+   "water": 0.008,
+   "relief": 1.0,
+   "real_height_share": 0.96,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_chicago_t0300_0900",
+   "role": "train",
+   "building": 0.39,
+   "canopy": 0.118,
+   "water": 0.0,
+   "relief": 1.7,
+   "real_height_share": 0.992,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_chicago_t0600_0300",
+   "role": "test",
+   "building": 0.302,
+   "canopy": 0.079,
+   "water": 0.0,
+   "relief": 2.8,
+   "real_height_share": 0.999,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_chicago_t0600_0900",
+   "role": "test",
+   "building": 0.493,
+   "canopy": 0.102,
+   "water": 0.0,
+   "relief": 1.3,
+   "real_height_share": 0.952,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_chicago_t0900_0300",
+   "role": "train",
+   "building": 0.449,
+   "canopy": 0.046,
+   "water": 0.0,
+   "relief": 2.7,
+   "real_height_share": 0.999,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_chicago_t0900_0900",
+   "role": "train",
+   "building": 0.505,
+   "canopy": 0.069,
+   "water": 0.0,
+   "relief": 1.3,
+   "real_height_share": 1.0,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_chicago_t0900_1200",
+   "role": "train",
+   "building": 0.395,
+   "canopy": 0.035,
+   "water": 0.0,
+   "relief": 0.6,
+   "real_height_share": 1.0,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_chicago_t1200_0300",
+   "role": "train",
+   "building": 0.369,
+   "canopy": 0.064,
+   "water": 0.0,
+   "relief": 2.6,
+   "real_height_share": 1.0,
+   "flags": [],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2020-02-23"
+  ],
+  "google_covered": false,
+  "default_height_m": 10.9,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0262
+  },
+  "building_source_shares_window": {
+   "gba": 0.0206,
+   "ghsl": 0.0026,
+   "ov_floors": 0.0352,
+   "ov_height": 0.9416
+  },
+  "worldcover_tiles": [
+   "N39W090"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N41_00_W088_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C11"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "chicago",
+  "epsg": 32616,
+  "window": [
+   444600,
+   4635900,
+   446100,
+   4637400
+  ],
+  "overture": {
+   "n": 1494,
+   "bytes": 4457174
+  },
+  "gba": {
+   "n": 1496,
+   "bytes": 8336750
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C11"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "030222231"
+   ],
+   "dates": [],
+   "bytes": 5563051,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "0302222310"
+   ],
+   "dates": [
+    "2020-02-23"
+   ],
+   "bytes": 548270,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N39W090"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N41_00_W088_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 16,
+   "bytes": 17591251,
+   "subtypes": [
+    "human_made",
+    "lake",
+    "river"
+   ],
+   "classes": [
+    "lake",
+    "river",
+    "swimming_pool"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 49.7
+ }
+}

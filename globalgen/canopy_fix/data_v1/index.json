@@ -1,0 +1,617 @@
+{
+ "westpalmbeach": {
+  "split": "train",
+  "koppen": "Af",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.865299,
+  "canopy_frac": 0.18876451954757836,
+  "low_frac": 0.028516732366499903,
+  "struct_frac": 0.014013075249133537,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 13.6878795,
+   "gps_date_min": "2019-01-05",
+   "gps_date_max": "2019-01-18",
+   "download_bytes": 326501945,
+   "canopy_frac": 0.18876451954757836,
+   "bld_frac": 0.2648928289527666,
+   "struct_frac": 0.014013075249133537,
+   "valid_frac": 0.865299,
+   "seconds": 4
+  }
+ },
+ "sanjuan": {
+  "split": "val",
+  "koppen": "Am",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.9741535,
+  "canopy_frac": 0.22040853931130977,
+  "low_frac": 0.02753467497678754,
+  "struct_frac": 0.00576551847321803,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 5.74804975,
+   "gps_date_min": "2016-03-19",
+   "gps_date_max": "2016-03-19",
+   "download_bytes": 145230049,
+   "canopy_frac": 0.22040853931130977,
+   "bld_frac": 0.37564998739931643,
+   "struct_frac": 0.00576551847321803,
+   "valid_frac": 0.9741535,
+   "seconds": 6
+  }
+ },
+ "elpaso": {
+  "split": "train",
+  "koppen": "BWh",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.994009,
+  "canopy_frac": 0.023209799911268408,
+  "low_frac": 0.008518534540431727,
+  "struct_frac": 0.0036390515578832786,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 6.18077475,
+   "gps_date_min": "2014-12-02",
+   "gps_date_max": "2014-12-02",
+   "download_bytes": 191884870,
+   "canopy_frac": 0.023209799911268408,
+   "bld_frac": 0.22451884238472689,
+   "struct_frac": 0.0036390515578832786,
+   "valid_frac": 0.994009,
+   "seconds": 233
+  }
+ },
+ "albuquerque": {
+  "split": "val",
+  "koppen": "BSk",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.994009,
+  "canopy_frac": 0.0636792524011352,
+  "low_frac": 0.015057207731519534,
+  "struct_frac": 0.008285890771612733,
+  "truth_meta": {
+   "rule": "vegetation classes 3/4/5",
+   "points_per_m2": 3.08976475,
+   "gps_date_min": "2018-03-18",
+   "gps_date_max": "2018-03-18",
+   "download_bytes": 93892193,
+   "canopy_frac": 0.0636792524011352,
+   "bld_frac": 0.2287084422776856,
+   "struct_frac": 0.008285890771612733,
+   "valid_frac": 0.994009,
+   "seconds": 122
+  }
+ },
+ "seattle": {
+  "split": "train",
+  "koppen": "Csb",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.993795,
+  "canopy_frac": 0.22100206783089069,
+  "low_frac": 0.03447516842004639,
+  "struct_frac": 0.001762184353916049,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 13.503322,
+   "gps_date_min": "2021-04-14",
+   "gps_date_max": "2021-04-14",
+   "download_bytes": 345473626,
+   "canopy_frac": 0.22100206783089069,
+   "bld_frac": 0.38759024748564846,
+   "struct_frac": 0.001762184353916049,
+   "valid_frac": 0.993795,
+   "seconds": 361
+  }
+ },
+ "lyon": {
+  "split": "train",
+  "koppen": "Cfa",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ign",
+  "valid": 1.0,
+  "canopy_frac": 0.141145,
+  "low_frac": 0.02167775,
+  "struct_frac": null,
+  "truth_meta": {
+   "rule": "IGN LiDAR HD MNS/MNT 0.5 m -> 1 m mean; outside footprint nDSM >= 2 m = vegetation",
+   "source": "IGN LiDAR HD MNS / MNT, G\u00e9oplateforme WMS-Raster, 0.5 m",
+   "canopy_frac": 0.141145,
+   "bld_frac": 0.429761,
+   "struct_frac": 0.0,
+   "valid_frac": 1.0,
+   "seconds": 169
+  }
+ },
+ "toulouse": {
+  "split": "val",
+  "koppen": "Cfa",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ign",
+  "valid": 1.0,
+  "canopy_frac": 0.18893825,
+  "low_frac": 0.02747125,
+  "struct_frac": null,
+  "truth_meta": {
+   "rule": "IGN LiDAR HD MNS/MNT 0.5 m -> 1 m mean; outside footprint nDSM >= 2 m = vegetation",
+   "source": "IGN LiDAR HD MNS / MNT, G\u00e9oplateforme WMS-Raster, 0.5 m",
+   "canopy_frac": 0.18893825,
+   "bld_frac": 0.4409295,
+   "struct_frac": 0.0,
+   "valid_frac": 1.0,
+   "seconds": 179
+  }
+ },
+ "amsterdam": {
+  "split": "test",
+  "koppen": "Cfb",
+  "shape": [
+   1200,
+   1500
+  ],
+  "provider": "citygen",
+  "valid": 0.5,
+  "canopy_frac": 0.08890666666666666,
+  "low_frac": 0.03145777777777778,
+  "struct_frac": null,
+  "truth_meta": {
+   "rule": "citygen LiDAR sites (VALIDATION.md truth)",
+   "sites": [
+    "amsterdam_t0000_0000",
+    "amsterdam_t0000_0300",
+    "amsterdam_t0000_0900",
+    "amsterdam_t0300_0000",
+    "amsterdam_t0300_0300",
+    "amsterdam_t0300_0900",
+    "amsterdam_t0600_0600",
+    "amsterdam_t0900_0000",
+    "amsterdam_t0900_0600",
+    "amsterdam_t1200_0900"
+   ],
+   "canopy_frac": 0.08890666666666666,
+   "bld_frac": 0.4404088888888889,
+   "struct_frac": 0.0,
+   "valid_frac": 0.5,
+   "seconds": 0
+  }
+ },
+ "marseille": {
+  "split": "test",
+  "koppen": "Csa",
+  "shape": [
+   1200,
+   1800
+  ],
+  "provider": "citygen",
+  "valid": 0.4166666666666667,
+  "canopy_frac": 0.13465555555555556,
+  "low_frac": 0.03110777777777778,
+  "struct_frac": null,
+  "truth_meta": {
+   "rule": "citygen LiDAR sites (VALIDATION.md truth)",
+   "sites": [
+    "marseille_t0000_0000",
+    "marseille_t0300_0000",
+    "marseille_t0300_0300",
+    "marseille_t0600_0000",
+    "marseille_t0900_0300",
+    "marseille_t1200_0000",
+    "marseille_t1200_0600",
+    "marseille_t1200_0900",
+    "marseille_t1500_0000",
+    "marseille_t1500_0300"
+   ],
+   "canopy_frac": 0.13465555555555556,
+   "bld_frac": 0.49634666666666666,
+   "struct_frac": 0.0,
+   "valid_frac": 0.4166666666666667,
+   "seconds": 0
+  }
+ },
+ "phoenix": {
+  "split": "test",
+  "koppen": "BWh",
+  "shape": [
+   1500,
+   1500
+  ],
+  "provider": "citygen",
+  "valid": 0.4,
+  "canopy_frac": 0.11718555555555556,
+  "low_frac": 0.020895555555555556,
+  "struct_frac": null,
+  "truth_meta": {
+   "rule": "citygen LiDAR sites (VALIDATION.md truth)",
+   "sites": [
+    "phoenix_t0000_0300",
+    "phoenix_t0000_0600",
+    "phoenix_t0000_1200",
+    "phoenix_t0300_0600",
+    "phoenix_t0600_0300",
+    "phoenix_t0600_0600",
+    "phoenix_t0900_0300",
+    "phoenix_t0900_0900",
+    "phoenix_t0900_1200",
+    "phoenix_t1200_0300"
+   ],
+   "canopy_frac": 0.11718555555555556,
+   "bld_frac": 0.34604,
+   "struct_frac": 0.0,
+   "valid_frac": 0.4,
+   "seconds": 0
+  }
+ },
+ "honolulu": {
+  "split": "test",
+  "koppen": "As",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.9937445,
+  "canopy_frac": 0.2504403797958127,
+  "low_frac": 0.05228833970904996,
+  "struct_frac": 0.037170017041603755,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 43.18830975,
+   "gps_date_min": "2023-01-28",
+   "gps_date_max": "2023-03-18",
+   "download_bytes": 934119948,
+   "canopy_frac": 0.2504403797958127,
+   "bld_frac": 0.3163431344777254,
+   "struct_frac": 0.037170017041603755,
+   "valid_frac": 0.9937445,
+   "seconds": 495
+  }
+ },
+ "lasvegas": {
+  "split": "train",
+  "koppen": "BWh",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.9938365,
+  "canopy_frac": 0.09703482413857813,
+  "low_frac": 0.031621650040021675,
+  "struct_frac": 0.008573090241704747,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 17.15905125,
+   "gps_date_min": "2016-05-03",
+   "gps_date_max": "2016-05-03",
+   "download_bytes": 430536974,
+   "canopy_frac": 0.09703482413857813,
+   "bld_frac": 0.2618116762666696,
+   "struct_frac": 0.008573090241704747,
+   "valid_frac": 0.9938365,
+   "seconds": 613
+  }
+ },
+ "tucson": {
+  "split": "train",
+  "koppen": "BSh",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.99395175,
+  "canopy_frac": 0.17523310361896338,
+  "low_frac": 0.04190746683629261,
+  "struct_frac": 0.010674059379642926,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 18.19657125,
+   "gps_date_min": "2021-10-03",
+   "gps_date_max": "2021-10-03",
+   "download_bytes": 294038169,
+   "canopy_frac": 0.17523310361896338,
+   "bld_frac": 0.29217640594727057,
+   "struct_frac": 0.010674059379642926,
+   "valid_frac": 0.99395175,
+   "seconds": 663
+  }
+ },
+ "denver": {
+  "split": "train",
+  "koppen": "BSk",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.99386775,
+  "canopy_frac": 0.2983797391554359,
+  "low_frac": 0.03333416342365471,
+  "struct_frac": 0.0004620836122311042,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 6.1419245,
+   "gps_date_min": "2020-05-27",
+   "gps_date_max": "2020-05-27",
+   "download_bytes": 211790822,
+   "canopy_frac": 0.2983797391554359,
+   "bld_frac": 0.3253662270458016,
+   "struct_frac": 0.0004620836122311042,
+   "valid_frac": 0.99386775,
+   "seconds": 239
+  }
+ },
+ "losangeles": {
+  "split": "train",
+  "koppen": "Csa",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.993725,
+  "canopy_frac": 0.1288734307781328,
+  "low_frac": 0.02679564265767692,
+  "struct_frac": 0.0033142972150242774,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 10.85382175,
+   "gps_date_min": "2015-12-13",
+   "gps_date_max": "2016-02-19",
+   "download_bytes": 243071886,
+   "canopy_frac": 0.1288734307781328,
+   "bld_frac": 0.412631764321115,
+   "struct_frac": 0.0033142972150242774,
+   "valid_frac": 0.993725,
+   "seconds": 364
+  }
+ },
+ "portland": {
+  "split": "train",
+  "koppen": "Csb",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.99396325,
+  "canopy_frac": 0.22394615696304668,
+  "low_frac": 0.029448523373474825,
+  "struct_frac": 0.006287455798793366,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 17.91325375,
+   "gps_date_min": "2019-05-14",
+   "gps_date_max": "2019-08-20",
+   "download_bytes": 602754936,
+   "canopy_frac": 0.22394615696304668,
+   "bld_frac": 0.3573685948650516,
+   "struct_frac": 0.006287455798793366,
+   "valid_frac": 0.99396325,
+   "seconds": 243
+  }
+ },
+ "atlanta": {
+  "split": "train",
+  "koppen": "Cfa",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.99302825,
+  "canopy_frac": 0.26648486586358444,
+  "low_frac": 0.021559306092248636,
+  "struct_frac": 0.01633916255655365,
+  "truth_meta": {
+   "rule": "vegetation classes 3/4/5",
+   "points_per_m2": 3.999067,
+   "gps_date_min": "2019-04-22",
+   "gps_date_max": "2019-04-22",
+   "download_bytes": 98449029,
+   "canopy_frac": 0.26648486586358444,
+   "bld_frac": 0.3392788674441034,
+   "struct_frac": 0.01633916255655365,
+   "valid_frac": 0.99302825,
+   "seconds": 144
+  }
+ },
+ "houston": {
+  "split": "train",
+  "koppen": "Cfa",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.994009,
+  "canopy_frac": 0.2681746342336941,
+  "low_frac": 0.015571790597469439,
+  "struct_frac": 0.023091340219253548,
+  "truth_meta": {
+   "rule": "vegetation classes 3/4/5",
+   "points_per_m2": 24.64266375,
+   "gps_date_min": "2018-03-03",
+   "gps_date_max": "2018-03-21",
+   "download_bytes": 659006521,
+   "canopy_frac": 0.2681746342336941,
+   "bld_frac": 0.37262414123010956,
+   "struct_frac": 0.023091340219253548,
+   "valid_frac": 0.994009,
+   "seconds": 716
+  }
+ },
+ "neworleans": {
+  "split": "train",
+  "koppen": "Cfa",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.993836,
+  "canopy_frac": 0.14186445248511828,
+  "low_frac": 0.024653212401241253,
+  "struct_frac": 0.0034454879879577717,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 12.39638925,
+   "gps_date_min": "2021-11-16",
+   "gps_date_max": "2021-11-16",
+   "download_bytes": 361109047,
+   "canopy_frac": 0.14186445248511828,
+   "bld_frac": 0.3388061511154758,
+   "struct_frac": 0.0034454879879577717,
+   "valid_frac": 0.993836,
+   "seconds": 369
+  }
+ },
+ "washington": {
+  "split": "train",
+  "koppen": "Cfa",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.993873,
+  "canopy_frac": 0.06773249700917522,
+  "low_frac": 0.008629875245629975,
+  "struct_frac": 5.7854474364430866e-05,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 6.83812375,
+   "gps_date_min": "2014-04-24",
+   "gps_date_max": "2014-04-24",
+   "download_bytes": 221310287,
+   "canopy_frac": 0.06773249700917522,
+   "bld_frac": 0.35791871798509467,
+   "struct_frac": 5.7854474364430866e-05,
+   "valid_frac": 0.993873,
+   "seconds": 247
+  }
+ },
+ "auckland": {
+  "split": "train",
+  "koppen": "Cfb",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "linz",
+  "valid": 1.0,
+  "canopy_frac": 0.272562,
+  "low_frac": 0.0591565,
+  "struct_frac": null,
+  "truth_meta": {
+   "rule": "LINZ DSM/DEM 1 m (auckland-part-1_2024, Apr-Jun 2024); outside footprint nDSM >= 2 m = vegetation",
+   "source": "https://nz-elevation.s3-ap-southeast-2.amazonaws.com/auckland/auckland-part-1_2024/{kind}_1m/2193/",
+   "canopy_frac": 0.272562,
+   "bld_frac": 0.29907875,
+   "struct_frac": 0.0,
+   "valid_frac": 1.0,
+   "seconds": 127
+  }
+ },
+ "chicago": {
+  "split": "train",
+  "koppen": "Dfa",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.97756,
+  "canopy_frac": 0.24072793485821842,
+  "low_frac": 0.02533067024018986,
+  "struct_frac": 0.016592076189696797,
+  "truth_meta": {
+   "rule": "vegetation classes 3/4/5",
+   "points_per_m2": 36.64863725,
+   "gps_date_min": "2017-04-17",
+   "gps_date_max": "2017-05-26",
+   "download_bytes": 995289801,
+   "canopy_frac": 0.24072793485821842,
+   "bld_frac": 0.44745770080608865,
+   "struct_frac": 0.016592076189696797,
+   "valid_frac": 0.97756,
+   "seconds": 998
+  }
+ },
+ "minneapolis": {
+  "split": "train",
+  "koppen": "Dfa",
+  "shape": [
+   1200,
+   1200
+  ],
+  "provider": "ept",
+  "valid": 0.9897791666666667,
+  "canopy_frac": 0.22634257641645653,
+  "low_frac": 0.020616972641203636,
+  "struct_frac": 0.0008994711222059915,
+  "truth_meta": {
+   "rule": "multi-return ratio >= 0.3 (3x3), opened 3x3; + rough canopy (5x5 plane residual >= 0.4 m, > 2 m from footprints)",
+   "points_per_m2": 69.20440138888888,
+   "gps_date_min": "2022-05-16",
+   "gps_date_max": "2022-05-24",
+   "download_bytes": 535596262,
+   "canopy_frac": 0.22634257641645653,
+   "bld_frac": 0.2665156790024711,
+   "struct_frac": 0.0008994711222059915,
+   "valid_frac": 0.9897791666666667,
+   "seconds": 608
+  }
+ },
+ "boston": {
+  "split": "test",
+  "koppen": "Dfa",
+  "shape": [
+   2000,
+   2000
+  ],
+  "provider": "ept",
+  "valid": 0.98834825,
+  "canopy_frac": 0.16492921396886168,
+  "low_frac": 0.018586566020630885,
+  "struct_frac": 0.012421987897484514,
+  "truth_meta": {
+   "rule": "vegetation classes 3/4/5",
+   "points_per_m2": 17.063137,
+   "gps_date_min": "2021-03-20",
+   "gps_date_max": "2021-04-23",
+   "download_bytes": 384859962,
+   "canopy_frac": 0.16492921396886168,
+   "bld_frac": 0.3600142965801781,
+   "struct_frac": 0.012421987897484514,
+   "valid_frac": 0.98834825,
+   "seconds": 594
+  }
+ }
+}

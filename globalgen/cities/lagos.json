@@ -1,0 +1,380 @@
+{
+ "city": "lagos",
+ "label": "Lagos (Surulere / Yaba)",
+ "lat": 6.5,
+ "lon": 3.36,
+ "epsg": 32631,
+ "window": [
+  539100,
+  717600,
+  540600,
+  719100
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Aw",
+  "koppen_mode5km": "Aw",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "NGA_LA_Oshodi-Isolo.652020_TMYx.2009-2023.zip",
+  "station_lat": 6.5,
+  "station_lon": 3.383,
+  "distance_km": 2.5,
+  "url": "https://climate.onebuilding.org/WMO_Region_1_Africa/NGA_Nigeria/NGA_LA_Oshodi-Isolo.652020_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 1200,
+   "y": 600,
+   "building": 0.096,
+   "water": 0.0,
+   "relief": 3.1,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_lagos_t0000_0300",
+   "role": "train",
+   "building": 0.327,
+   "canopy": 0.054,
+   "water": 0.0,
+   "relief": 1.3,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 35268,
+    "google_far_from_footprints_ratio": 0.0448,
+    "google_building_without_footprint": 0.3589,
+    "footprint_without_google_building": 0.2641,
+    "canopy_on_google_building": 0.1892
+   }
+  },
+  {
+   "name": "g_lagos_t0000_0600",
+   "role": "train",
+   "building": 0.262,
+   "canopy": 0.064,
+   "water": 0.0,
+   "relief": 0.9,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 28309,
+    "google_far_from_footprints_ratio": 0.0741,
+    "google_building_without_footprint": 0.4017,
+    "footprint_without_google_building": 0.3276,
+    "canopy_on_google_building": 0.1515
+   }
+  },
+  {
+   "name": "g_lagos_t0000_1200",
+   "role": "train",
+   "building": 0.327,
+   "canopy": 0.094,
+   "water": 0.0,
+   "relief": 0.6,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 35690,
+    "google_far_from_footprints_ratio": 0.0768,
+    "google_building_without_footprint": 0.5083,
+    "footprint_without_google_building": 0.4392,
+    "canopy_on_google_building": 0.233
+   }
+  },
+  {
+   "name": "g_lagos_t0300_0600",
+   "role": "train",
+   "building": 0.329,
+   "canopy": 0.137,
+   "water": 0.0,
+   "relief": 1.0,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 40320,
+    "google_far_from_footprints_ratio": 0.0346,
+    "google_building_without_footprint": 0.4151,
+    "footprint_without_google_building": 0.2413,
+    "canopy_on_google_building": 0.3313
+   }
+  },
+  {
+   "name": "g_lagos_t0300_0900",
+   "role": "test",
+   "building": 0.324,
+   "canopy": 0.148,
+   "water": 0.0,
+   "relief": 0.9,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 32053,
+    "google_far_from_footprints_ratio": 0.0294,
+    "google_building_without_footprint": 0.4484,
+    "footprint_without_google_building": 0.4644,
+    "canopy_on_google_building": 0.2776
+   }
+  },
+  {
+   "name": "g_lagos_t0600_0300",
+   "role": "test",
+   "building": 0.368,
+   "canopy": 0.167,
+   "water": 0.0,
+   "relief": 0.8,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 45422,
+    "google_far_from_footprints_ratio": 0.0375,
+    "google_building_without_footprint": 0.4122,
+    "footprint_without_google_building": 0.2308,
+    "canopy_on_google_building": 0.417
+   }
+  },
+  {
+   "name": "g_lagos_t0600_0600",
+   "role": "train",
+   "building": 0.151,
+   "canopy": 0.124,
+   "water": 0.005,
+   "relief": 0.9,
+   "real_height_share": 0,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 22313,
+    "google_far_from_footprints_ratio": 0.4299,
+    "google_building_without_footprint": 0.5867,
+    "footprint_without_google_building": 0.3907,
+    "canopy_on_google_building": 0.2304
+   }
+  },
+  {
+   "name": "g_lagos_t0900_0000",
+   "role": "train",
+   "building": 0.285,
+   "canopy": 0.035,
+   "water": 0.0,
+   "relief": 1.8,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 31215,
+    "google_far_from_footprints_ratio": 0.0422,
+    "google_building_without_footprint": 0.3782,
+    "footprint_without_google_building": 0.2802,
+    "canopy_on_google_building": 0.2218
+   }
+  },
+  {
+   "name": "g_lagos_t0900_0600",
+   "role": "train",
+   "building": 0.127,
+   "canopy": 0.005,
+   "water": 0.0,
+   "relief": 1.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height",
+    "almost_no_canopy"
+   ],
+   "google_qc": {
+    "google_building_cells": 6420,
+    "google_far_from_footprints_ratio": 0.0249,
+    "google_building_without_footprint": 0.234,
+    "footprint_without_google_building": 0.6295,
+    "canopy_on_google_building": 0.0
+   }
+  },
+  {
+   "name": "g_lagos_t1200_0000",
+   "role": "train",
+   "building": 0.156,
+   "canopy": 0.144,
+   "water": 0.0,
+   "relief": 1.8,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 14484,
+    "google_far_from_footprints_ratio": 0.0118,
+    "google_building_without_footprint": 0.2816,
+    "footprint_without_google_building": 0.3773,
+    "canopy_on_google_building": 0.0124
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2020-02-03",
+   "2020-02-15"
+  ],
+  "google_covered": true,
+  "default_height_m": 4.0,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [
+   {
+    "id": 3830,
+    "area_m2": 33911.2
+   }
+  ],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0628,
+   "components": 495
+  },
+  "building_source_shares_window": {
+   "gba": 0.0056,
+   "ghsl": 0.0045,
+   "google": 0.9899
+  },
+  "worldcover_tiles": [
+   "N06E003"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N06_00_E003_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C19"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "lagos",
+  "epsg": 32631,
+  "window": [
+   539100,
+   717600,
+   540600,
+   719100
+  ],
+  "overture": {
+   "n": 7874,
+   "bytes": 4901345
+  },
+  "gba": {
+   "n": 8335,
+   "bytes": 8323894
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/103bc_2023_06_30/tile_qNSfrvnK9X8.tif",
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/103bc_2023_06_30/tile_shazo_x29JA.tif"
+   ],
+   "year": 2023,
+   "bytes": 13522832,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C19"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "122220320"
+   ],
+   "dates": [],
+   "bytes": 4274947,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1222203203"
+   ],
+   "dates": [
+    "2020-02-03",
+    "2020-02-15"
+   ],
+   "bytes": 345756,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N06E003"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N06_00_E003_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 2,
+   "bytes": 10939048,
+   "subtypes": [
+    "human_made",
+    "pond"
+   ],
+   "classes": [
+    "pond",
+    "swimming_pool"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 48.3
+ }
+}

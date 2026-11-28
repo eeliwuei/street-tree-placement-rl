@@ -1,0 +1,133 @@
+{
+ "generator": "globalgen",
+ "city": "almaty",
+ "role": "train",
+ "heldout_city": false,
+ "epsg": 32643,
+ "window": [
+  656100,
+  4790400,
+  656400,
+  4790700
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.22723333333333334,
+ "canopy_fraction": 0.5677666666666666,
+ "water_fraction": 0.0,
+ "water_cells": 0,
+ "bridge_cells": 0,
+ "relief_m": 10.40301513671875,
+ "footprint_fraction": 0.22723333333333334,
+ "osm_footprint_fraction": 0.22723333333333334,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "gba": 0.8669,
+  "ov_floors": 0.1331
+ },
+ "real_height_share": 0.1331,
+ "quality_flags": [
+  "buildings_mostly_without_real_height"
+ ],
+ "google_qc": {},
+ "koppen": "Dfa",
+ "koppen_mode5km": "Dfa",
+ "city_lat": 43.25,
+ "city_lon": 76.93,
+ "epw": "KAZ_ALA_Almaty.368700_TMYx.2009-2023.epw",
+ "epw_station": {
+  "station": "KAZ_ALA_Almaty.368700_TMYx.2009-2023.zip",
+  "station_lat": 43.2394,
+  "station_lon": 76.9328,
+  "distance_km": 1.2,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/KAZ_Kazakhstan/ALA_Almaty_City/KAZ_ALA_Almaty.368700_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/almaty_32643_655800_4789500_657300_4791000/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-06-24"
+  ],
+  "google_covered": false,
+  "default_height_m": 9.0,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0164
+  },
+  "building_source_shares_window": {
+   "gba": 0.5651,
+   "ghsl": 0.0092,
+   "ov_floors": 0.4152,
+   "ov_height": 0.0104
+  },
+  "worldcover_tiles": [
+   "N42E075"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N43_00_E076_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R4_C25"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/almaty_32643_655800_4789500_657300_4791000/noplant_mask8.npz",
+  "share": 0.9095,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence; CC BY-NC 4.0 (GlobalBuildingAtlas data used)",
+ "uses_nc_data": true
+}

@@ -1,0 +1,61 @@
+{
+ "site": "jarntorget",
+ "tree": "large",
+ "n_trees": 10,
+ "hours": [
+  9,
+  16
+ ],
+ "method": "greedy",
+ "n_candidates": 1481,
+ "area_A_cells": 53733,
+ "area_B_cells": 1888,
+ "full_evaluations": 0,
+ "cool_A": 0.422526827382884,
+ "cool_B": 5.182382731403046,
+ "objective": 138482.6,
+ "feasible_hillclimber_rule": true,
+ "positions": [
+  [
+   166,
+   178
+  ],
+  [
+   151,
+   172
+  ],
+  [
+   149,
+   184
+  ],
+  [
+   154,
+   161
+  ],
+  [
+   176,
+   173
+  ],
+  [
+   159,
+   148
+  ],
+  [
+   178,
+   162
+  ],
+  [
+   147,
+   194
+  ],
+  [
+   174,
+   185
+  ],
+  [
+   158,
+   182
+  ]
+ ],
+ "seconds": 15.395630598068237
+}

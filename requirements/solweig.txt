@@ -1,0 +1,12 @@
+# Physics environment (TREE_RL_PY_SOLWEIG): SOLWEIG runs, export of the conditions, training rewards
+# (policy/phys_worker.py), search baselines, rule scoring, simulation checks and the SOLWEIG runs of the field check
+# (satellite/scripts/p3/p3_insitu*.py).
+# Run with SOLWEIG_NO_GPU=1 MS_LEAF_ON=1 MS_TREE_GROUND=0 (see README).
+solweig==0.1.0b103
+numpy
+scipy
+rasterio
+pyproj
+shapely>=2
+pandas              # only the field check (p3_insitu.py, p3_insitu_spill.py)
+matplotlib          # only multisite/sanity_checks.py figures

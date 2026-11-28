@@ -1,0 +1,32 @@
+{
+ "generator": "citygen",
+ "city": "amsterdam",
+ "role": "train",
+ "epsg": 28992,
+ "window": [
+  119700,
+  487200,
+  120000,
+  487500
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.31783333333333336,
+ "canopy_fraction": 0.11851111111111111,
+ "water_fraction": 0.09507777777777777,
+ "water_cells": 8557,
+ "bridge_cells": 568,
+ "relief_m": 3.471208333969116,
+ "osm_footprint_fraction": 0.2883,
+ "dtm_nodata_fraction_before_fill": 0.4125333333333333,
+ "lidar": "AHN (Actueel Hoogtebestand Nederland), PDOK WCS, 0.5 m",
+ "lidar_licence": "CC0 1.0 (PDOK / Rijkswaterstaat)",
+ "footprints": "OpenStreetMap via Overpass API (ODbL 1.0)",
+ "epw": "NLD_NH_Amsterdam-Schipol.AP.062400_TMYx.2009-2023.epw",
+ "rule": "0.5 m -> 1 m by 2x2 mean; DTM gaps filled (IDW); nDSM = DSM - DTM; inside OSM footprint = building (DSM kept); outside and nDSM >= 2 m = vegetation (CDSM = nDSM, DSM = DTM); OSM bridges = ground; elsewhere DSM = DTM",
+ "edge_m": 1,
+ "veg_min_cells": 4,
+ "bridge_halfwidth_m": 5.0
+}

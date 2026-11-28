@@ -1,0 +1,369 @@
+{
+ "city": "kolkata",
+ "label": "Kolkata (central)",
+ "lat": 22.5726,
+ "lon": 88.3639,
+ "epsg": 32645,
+ "window": [
+  639600,
+  2496000,
+  641100,
+  2497500
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Aw",
+  "koppen_mode5km": "Aw",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "IND_WB_Calcutta.Alipore-Behala.Flying.Club-Behala.AP.428070_TMYx.2009-2023.zip",
+  "station_lat": 22.533,
+  "station_lon": 88.333,
+  "distance_km": 5.4,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/IND_India/WB_West_Bengal/IND_WB_Calcutta.Alipore-Behala.Flying.Club-Behala.AP.428070_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g_kolkata_t0000_0300",
+   "role": "train",
+   "building": 0.399,
+   "canopy": 0.123,
+   "water": 0.0,
+   "relief": 0.7,
+   "real_height_share": 0.021,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 49133,
+    "google_far_from_footprints_ratio": 0.1361,
+    "google_building_without_footprint": 0.4596,
+    "footprint_without_google_building": 0.2648,
+    "canopy_on_google_building": 0.284
+   }
+  },
+  {
+   "name": "g_kolkata_t0000_0600",
+   "role": "train",
+   "building": 0.392,
+   "canopy": 0.139,
+   "water": 0.0,
+   "relief": 0.9,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 38685,
+    "google_far_from_footprints_ratio": 0.0641,
+    "google_building_without_footprint": 0.3801,
+    "footprint_without_google_building": 0.3277,
+    "canopy_on_google_building": 0.0888
+   }
+  },
+  {
+   "name": "g_kolkata_t0000_1200",
+   "role": "train",
+   "building": 0.442,
+   "canopy": 0.057,
+   "water": 0.0,
+   "relief": 2.5,
+   "real_height_share": 0.027,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 46655,
+    "google_far_from_footprints_ratio": 0.0495,
+    "google_building_without_footprint": 0.3749,
+    "footprint_without_google_building": 0.2858,
+    "canopy_on_google_building": 0.2876
+   }
+  },
+  {
+   "name": "g_kolkata_t0300_0900",
+   "role": "train",
+   "building": 0.378,
+   "canopy": 0.225,
+   "water": 0.038,
+   "relief": 1.5,
+   "real_height_share": 0.006,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 36024,
+    "google_far_from_footprints_ratio": 0.0364,
+    "google_building_without_footprint": 0.2842,
+    "footprint_without_google_building": 0.242,
+    "canopy_on_google_building": 0.0706
+   }
+  },
+  {
+   "name": "g_kolkata_t0600_0300",
+   "role": "test",
+   "building": 0.373,
+   "canopy": 0.242,
+   "water": 0.0,
+   "relief": 1.4,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 47027,
+    "google_far_from_footprints_ratio": 0.1494,
+    "google_building_without_footprint": 0.5087,
+    "footprint_without_google_building": 0.3155,
+    "canopy_on_google_building": 0.3676
+   }
+  },
+  {
+   "name": "g_kolkata_t0600_0900",
+   "role": "test",
+   "building": 0.362,
+   "canopy": 0.15,
+   "water": 0.077,
+   "relief": 0.7,
+   "real_height_share": 0.0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 40716,
+    "google_far_from_footprints_ratio": 0.1133,
+    "google_building_without_footprint": 0.4708,
+    "footprint_without_google_building": 0.3436,
+    "canopy_on_google_building": 0.2982
+   }
+  },
+  {
+   "name": "g_kolkata_t0900_0300",
+   "role": "train",
+   "building": 0.473,
+   "canopy": 0.133,
+   "water": 0.0,
+   "relief": 1.2,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 60527,
+    "google_far_from_footprints_ratio": 0.122,
+    "google_building_without_footprint": 0.4524,
+    "footprint_without_google_building": 0.2307,
+    "canopy_on_google_building": 0.5472
+   }
+  },
+  {
+   "name": "g_kolkata_t0900_0900",
+   "role": "train",
+   "building": 0.345,
+   "canopy": 0.219,
+   "water": 0.0,
+   "relief": 0.9,
+   "real_height_share": 0,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 40688,
+    "google_far_from_footprints_ratio": 0.1136,
+    "google_building_without_footprint": 0.502,
+    "footprint_without_google_building": 0.3571,
+    "canopy_on_google_building": 0.2633
+   }
+  },
+  {
+   "name": "g_kolkata_t0900_1200",
+   "role": "train",
+   "building": 0.36,
+   "canopy": 0.21,
+   "water": 0.0,
+   "relief": 0.8,
+   "real_height_share": 0,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 49336,
+    "google_far_from_footprints_ratio": 0.1655,
+    "google_building_without_footprint": 0.5276,
+    "footprint_without_google_building": 0.2854,
+    "canopy_on_google_building": 0.4119
+   }
+  },
+  {
+   "name": "g_kolkata_t1200_0300",
+   "role": "train",
+   "building": 0.372,
+   "canopy": 0.196,
+   "water": 0.0,
+   "relief": 1.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 33176,
+    "google_far_from_footprints_ratio": 0.0865,
+    "google_building_without_footprint": 0.3694,
+    "footprint_without_google_building": 0.3836,
+    "canopy_on_google_building": 0.167
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2020-05-12"
+  ],
+  "google_covered": true,
+  "default_height_m": 5.75,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.1426,
+   "components": 1189
+  },
+  "building_source_shares_window": {
+   "gba": 0.0018,
+   "ghsl": 0.0017,
+   "google": 0.9889,
+   "ov_floors": 0.0076
+  },
+  "worldcover_tiles": [
+   "N21E087"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N22_00_E088_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C27"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "kolkata",
+  "epsg": 32645,
+  "window": [
+   639600,
+   2496000,
+   641100,
+   2497500
+  ],
+  "overture": {
+   "n": 7850,
+   "bytes": 8162746
+  },
+  "gba": {
+   "n": 9945,
+   "bytes": 8974003
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/3a024_2023_06_30/tile_Rzy3kb7_Y2U.tif"
+   ],
+   "year": 2023,
+   "bytes": 18306311,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C27"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "123133323"
+   ],
+   "dates": [],
+   "bytes": 11434780,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1231333231"
+   ],
+   "dates": [
+    "2020-05-12"
+   ],
+   "bytes": 662394,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N21E087"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N22_00_E088_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 6,
+   "bytes": 22657986,
+   "subtypes": [
+    "canal",
+    "human_made",
+    "physical",
+    "pond",
+    "river"
+   ],
+   "classes": [
+    "bay",
+    "canal",
+    "pond",
+    "river",
+    "swimming_pool"
+   ],
+   "ocean_polygons": 1
+  },
+  "fetch_seconds": 63.2
+ }
+}

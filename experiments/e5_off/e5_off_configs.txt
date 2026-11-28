@@ -1,0 +1,8 @@
+athens small
+g3_baghdad_t0600_0300 large
+g3_buenosaires_t0000_0300 small
+g3_istanbul_t0600_0900 large
+g3_kinshasa_t0000_0900 small
+g3_lima_t0600_0900 large
+g3_manila_t0600_0600 small
+g3_nairobi_t0600_0300 large

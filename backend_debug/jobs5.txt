@@ -1,0 +1,6 @@
+bilbao_w2 g_tile256 --tile-size 256
+bilbao_w2 c_tile256 --tile-size 256 CPU
+bilbao_w1 gpu_a
+bilbao_w1 cpu_a CPU
+bilbao_w1 g_mincan4 --min-canopy 4
+bilbao_w1 c_mincan4 --min-canopy 4 CPU

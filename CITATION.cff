@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Learned street tree placement for radiant cooling across cities"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Wei
+    affiliation: DeepFarm Inc.
+repository-code: "https://github.com/eeliwuei/street-tree-placement-rl"
+license: GPL-3.0-only
+keywords:
+  - street trees
+  - mean radiant temperature
+  - SOLWEIG
+  - TreePlanter
+  - reinforcement learning
+  - urban heat
+preferred-citation:
+  type: article
+  title: "Transferring learned street tree placement for radiant cooling to unseen cities in four climate groups"
+  authors:
+    - family-names: Liu
+      given-names: Wei
+      affiliation: DeepFarm Inc.
+  journal: "Sustainable Cities and Society"
+  status: submitted
+  year: 2026

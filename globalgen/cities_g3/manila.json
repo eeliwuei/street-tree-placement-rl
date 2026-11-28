@@ -1,0 +1,381 @@
+{
+ "city": "manila",
+ "label": "Manila (Sampaloc)",
+ "lat": 14.605,
+ "lon": 121.0,
+ "epsg": 32651,
+ "window": [
+  283800,
+  1614900,
+  285300,
+  1616400
+ ],
+ "seed": 42,
+ "heldout_city": true,
+ "koppen": {
+  "koppen": "Am",
+  "koppen_mode5km": "Am",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "PHL_NCR_Manila.984250_TMYx.2009-2023.zip",
+  "station_lat": 14.583,
+  "station_lon": 120.983,
+  "distance_km": 3.1,
+  "url": "https://climate.onebuilding.org/WMO_Region_5_Southwest_Pacific/PHL_Philippines/NCR_National_Capital_Region/PHL_NCR_Manila.984250_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 1200,
+   "y": 900,
+   "building": 0.649,
+   "water": 0.0,
+   "relief": 3.1,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g3_manila_t0000_0300",
+   "role": "test",
+   "building": 0.492,
+   "canopy": 0.129,
+   "water": 0.0,
+   "relief": 1.2,
+   "real_height_share": 0.513,
+   "flags": [
+    "canopy_on_probable_roofs"
+   ],
+   "google_qc": {
+    "google_building_cells": 49837,
+    "google_far_from_footprints_ratio": 0.0363,
+    "google_building_without_footprint": 0.3341,
+    "footprint_without_google_building": 0.2688,
+    "canopy_on_google_building": 0.2908
+   }
+  },
+  {
+   "name": "g3_manila_t0000_0600",
+   "role": "test",
+   "building": 0.498,
+   "canopy": 0.174,
+   "water": 0.0,
+   "relief": 1.2,
+   "real_height_share": 0.709,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 45531,
+    "google_far_from_footprints_ratio": 0.0124,
+    "google_building_without_footprint": 0.2289,
+    "footprint_without_google_building": 0.2177,
+    "canopy_on_google_building": 0.169
+   }
+  },
+  {
+   "name": "g3_manila_t0000_1200",
+   "role": "test",
+   "building": 0.471,
+   "canopy": 0.181,
+   "water": 0.0,
+   "relief": 0.6,
+   "real_height_share": 0.111,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 38556,
+    "google_far_from_footprints_ratio": 0.0114,
+    "google_building_without_footprint": 0.2299,
+    "footprint_without_google_building": 0.3152,
+    "canopy_on_google_building": 0.1499
+   }
+  },
+  {
+   "name": "g3_manila_t0300_0600",
+   "role": "test",
+   "building": 0.475,
+   "canopy": 0.196,
+   "water": 0.0,
+   "relief": 0.7,
+   "real_height_share": 0.364,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 44977,
+    "google_far_from_footprints_ratio": 0.0124,
+    "google_building_without_footprint": 0.254,
+    "footprint_without_google_building": 0.2185,
+    "canopy_on_google_building": 0.1903
+   }
+  },
+  {
+   "name": "g3_manila_t0300_0900",
+   "role": "test",
+   "building": 0.534,
+   "canopy": 0.183,
+   "water": 0.0,
+   "relief": 0.7,
+   "real_height_share": 0.025,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 51261,
+    "google_far_from_footprints_ratio": 0.0122,
+    "google_building_without_footprint": 0.2578,
+    "footprint_without_google_building": 0.2202,
+    "canopy_on_google_building": 0.2055
+   }
+  },
+  {
+   "name": "g3_manila_t0600_0300",
+   "role": "test",
+   "building": 0.579,
+   "canopy": 0.145,
+   "water": 0.0,
+   "relief": 1.1,
+   "real_height_share": 0.09,
+   "flags": [
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 52708,
+    "google_far_from_footprints_ratio": 0.0027,
+    "google_building_without_footprint": 0.2439,
+    "footprint_without_google_building": 0.2413,
+    "canopy_on_google_building": 0.2096
+   }
+  },
+  {
+   "name": "g3_manila_t0600_0600",
+   "role": "test",
+   "building": 0.521,
+   "canopy": 0.176,
+   "water": 0.0,
+   "relief": 0.9,
+   "real_height_share": 0.209,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 50201,
+    "google_far_from_footprints_ratio": 0.0116,
+    "google_building_without_footprint": 0.2434,
+    "footprint_without_google_building": 0.1989,
+    "canopy_on_google_building": 0.1684
+   }
+  },
+  {
+   "name": "g3_manila_t0900_0000",
+   "role": "test",
+   "building": 0.448,
+   "canopy": 0.233,
+   "water": 0.0,
+   "relief": 0.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 45614,
+    "google_far_from_footprints_ratio": 0.0172,
+    "google_building_without_footprint": 0.279,
+    "footprint_without_google_building": 0.1979,
+    "canopy_on_google_building": 0.1385
+   }
+  },
+  {
+   "name": "g3_manila_t0900_0600",
+   "role": "test",
+   "building": 0.455,
+   "canopy": 0.233,
+   "water": 0.0,
+   "relief": 1.6,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 44521,
+    "google_far_from_footprints_ratio": 0.0477,
+    "google_building_without_footprint": 0.2823,
+    "footprint_without_google_building": 0.2287,
+    "canopy_on_google_building": 0.1668
+   }
+  },
+  {
+   "name": "g3_manila_t1200_0000",
+   "role": "test",
+   "building": 0.504,
+   "canopy": 0.208,
+   "water": 0.0,
+   "relief": 0.5,
+   "real_height_share": 0.035,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 48467,
+    "google_far_from_footprints_ratio": 0.0428,
+    "google_building_without_footprint": 0.2773,
+    "footprint_without_google_building": 0.2451,
+    "canopy_on_google_building": 0.1308
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/manila_32651_283800_1614900_285300_1616400/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-04-02"
+  ],
+  "google_covered": true,
+  "default_height_m": 6.25,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0208,
+   "components": 277
+  },
+  "building_source_shares_window": {
+   "gba": 0.0019,
+   "ghsl": 0.0002,
+   "google": 0.8504,
+   "ov_floors": 0.1454,
+   "ov_height": 0.0021
+  },
+  "worldcover_tiles": [
+   "N12E120"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N14_00_E120_00_DEM",
+   "Copernicus_DSM_COG_10_N14_00_E121_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R8_C30"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "manila",
+  "epsg": 32651,
+  "window": [
+   283800,
+   1614900,
+   285300,
+   1616400
+  ],
+  "overture": {
+   "n": 9933,
+   "bytes": 13003640
+  },
+  "gba": {
+   "n": 10060,
+   "bytes": 10203374
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/3397c_2023_06_30/tile_IQqvgG9RLG4.tif"
+   ],
+   "year": 2023,
+   "bytes": 18737010,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R8_C30"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "132303120",
+    "132303122"
+   ],
+   "dates": [],
+   "bytes": 16262887,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1323031202",
+    "1323031220"
+   ],
+   "dates": [
+    "2019-04-02"
+   ],
+   "bytes": 439848,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N12E120"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N14_00_E120_00_DEM",
+    "Copernicus_DSM_COG_10_N14_00_E121_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 4,
+   "bytes": 6766120,
+   "subtypes": [
+    "human_made",
+    "river"
+   ],
+   "classes": [
+    "river",
+    "swimming_pool"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 70.7
+ }
+}

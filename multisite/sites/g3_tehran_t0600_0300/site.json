@@ -1,0 +1,132 @@
+{
+ "generator": "globalgen",
+ "city": "tehran",
+ "role": "test",
+ "heldout_city": false,
+ "epsg": 32639,
+ "window": [
+  537000,
+  3950400,
+  537300,
+  3950700
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.3476666666666667,
+ "canopy_fraction": 0.09573333333333334,
+ "water_fraction": 0.010333333333333333,
+ "water_cells": 930,
+ "bridge_cells": 0,
+ "relief_m": 9.90576171875,
+ "footprint_fraction": 0.3476666666666667,
+ "osm_footprint_fraction": 0.3476666666666667,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "gba": 1.0
+ },
+ "real_height_share": 0,
+ "quality_flags": [
+  "buildings_mostly_without_real_height"
+ ],
+ "google_qc": {},
+ "koppen": "BSk",
+ "koppen_mode5km": "BSk",
+ "city_lat": 35.7,
+ "city_lon": 51.41,
+ "epw": "IRN_TE_Tehran-Mehrabad.Intl.AP.407540_TMYx.2009-2023.epw",
+ "epw_station": {
+  "station": "IRN_TE_Tehran-Mehrabad.Intl.AP.407540_TMYx.2009-2023.zip",
+  "station_lat": 35.689,
+  "station_lon": 51.313,
+  "distance_km": 8.8,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/IRN_Iran/TE_Tehran/IRN_TE_Tehran-Mehrabad.Intl.AP.407540_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/tehran_32639_536400_3950100_537900_3951600/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-09-06"
+  ],
+  "google_covered": false,
+  "default_height_m": 8.669134140014648,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.1371
+  },
+  "building_source_shares_window": {
+   "gba": 0.8918,
+   "ghsl": 0.0162,
+   "ov_floors": 0.0553,
+   "ov_height": 0.0367
+  },
+  "worldcover_tiles": [
+   "N33E051"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N35_00_E051_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C23"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/tehran_32639_536400_3950100_537900_3951600/noplant_mask8.npz",
+  "share": 0.6401,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence; CC BY-NC 4.0 (GlobalBuildingAtlas data used)",
+ "uses_nc_data": true
+}

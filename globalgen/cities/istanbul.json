@@ -1,0 +1,293 @@
+{
+ "city": "istanbul",
+ "label": "Istanbul (Fatih)",
+ "lat": 41.015,
+ "lon": 28.945,
+ "epsg": 32635,
+ "window": [
+  662700,
+  4541400,
+  664200,
+  4542900
+ ],
+ "seed": 42,
+ "heldout_city": true,
+ "koppen": {
+  "koppen": "Csa",
+  "koppen_mode5km": "Csa",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "TUR_IB_Istanbul-Ataturk.AP.170600_TMYx.2004-2018.zip",
+  "station_lat": 40.977,
+  "station_lon": 28.821,
+  "distance_km": 11.2,
+  "url": "https://climate.onebuilding.org/WMO_Region_6_Europe/TUR_Turkiye/IB_Istanbul/TUR_IB_Istanbul-Ataturk.AP.170600_TMYx.2004-2018.zip",
+  "period": "2004-2018"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g_istanbul_t0000_0300",
+   "role": "test",
+   "building": 0.397,
+   "canopy": 0.147,
+   "water": 0.0,
+   "relief": 10.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_istanbul_t0000_0600",
+   "role": "test",
+   "building": 0.347,
+   "canopy": 0.169,
+   "water": 0.0,
+   "relief": 22.3,
+   "real_height_share": 0.027,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_istanbul_t0000_1200",
+   "role": "test",
+   "building": 0.208,
+   "canopy": 0.201,
+   "water": 0.0,
+   "relief": 7.6,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_istanbul_t0300_0900",
+   "role": "test",
+   "building": 0.228,
+   "canopy": 0.148,
+   "water": 0.0,
+   "relief": 8.9,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_istanbul_t0600_0300",
+   "role": "test",
+   "building": 0.385,
+   "canopy": 0.132,
+   "water": 0.0,
+   "relief": 20.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_istanbul_t0600_0900",
+   "role": "test",
+   "building": 0.469,
+   "canopy": 0.068,
+   "water": 0.0,
+   "relief": 18.9,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_istanbul_t0900_0300",
+   "role": "test",
+   "building": 0.278,
+   "canopy": 0.142,
+   "water": 0.0,
+   "relief": 11.4,
+   "real_height_share": 0.006,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_istanbul_t0900_0900",
+   "role": "test",
+   "building": 0.528,
+   "canopy": 0.066,
+   "water": 0.0,
+   "relief": 26.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_istanbul_t0900_1200",
+   "role": "test",
+   "building": 0.425,
+   "canopy": 0.042,
+   "water": 0.0,
+   "relief": 17.8,
+   "real_height_share": 0.005,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_istanbul_t1200_0300",
+   "role": "test",
+   "building": 0.404,
+   "canopy": 0.06,
+   "water": 0.0,
+   "relief": 10.6,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-09-03"
+  ],
+  "google_covered": false,
+  "default_height_m": 11.147961616516113,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0401
+  },
+  "building_source_shares_window": {
+   "gba": 0.9799,
+   "ghsl": 0.0081,
+   "ov_floors": 0.0119,
+   "ov_height": 0.0002
+  },
+  "worldcover_tiles": [
+   "N39E027"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N41_00_E028_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C21"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "istanbul",
+  "epsg": 32635,
+  "window": [
+   662700,
+   4541400,
+   664200,
+   4542900
+  ],
+  "overture": {
+   "n": 5527,
+   "bytes": 8626979
+  },
+  "gba": {
+   "n": 5627,
+   "bytes": 6098366
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C21"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "120323223"
+   ],
+   "dates": [],
+   "bytes": 12588413,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1203232232"
+   ],
+   "dates": [
+    "2019-09-03"
+   ],
+   "bytes": 398403,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N39E027"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N41_00_E028_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 5,
+   "bytes": 45624926,
+   "subtypes": [
+    "ocean",
+    "physical",
+    "water"
+   ],
+   "classes": [
+    "bay",
+    "ocean",
+    "sea",
+    "water"
+   ],
+   "ocean_polygons": 4
+  },
+  "fetch_seconds": 56.6
+ }
+}

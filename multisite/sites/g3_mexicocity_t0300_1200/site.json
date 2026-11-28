@@ -1,0 +1,144 @@
+{
+ "generator": "globalgen",
+ "city": "mexicocity",
+ "role": "train",
+ "heldout_city": false,
+ "epsg": 32614,
+ "window": [
+  483900,
+  2148900,
+  484200,
+  2149200
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.3854666666666667,
+ "canopy_fraction": 0.25685555555555556,
+ "water_fraction": 0.0,
+ "water_cells": 0,
+ "bridge_cells": 0,
+ "relief_m": 0.8984375,
+ "footprint_fraction": 0.3859222222222222,
+ "osm_footprint_fraction": 0.3859222222222222,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "gba": 0.0015,
+  "ghsl": 0.001,
+  "google": 0.7247,
+  "ov_floors": 0.1043,
+  "ov_height": 0.1685
+ },
+ "real_height_share": 0.2728,
+ "quality_flags": [
+  "buildings_mostly_without_real_height"
+ ],
+ "google_qc": {
+  "google_building_cells": 29895,
+  "google_far_from_footprints_ratio": 0.0297,
+  "google_building_without_footprint": 0.1235,
+  "footprint_without_google_building": 0.2456,
+  "canopy_on_google_building": 0.0173
+ },
+ "koppen": "Cwb",
+ "koppen_mode5km": "Cwb",
+ "city_lat": 19.43,
+ "city_lon": -99.15,
+ "epw": "MEX_CMX_Cuidad.Mexico-Mexico.City.Intl.AP-Juarez.Intl.AP.766793_TMYx.2004-2018.epw",
+ "epw_station": {
+  "station": "MEX_CMX_Cuidad.Mexico-Mexico.City.Intl.AP-Juarez.Intl.AP.766793_TMYx.2004-2018.zip",
+  "station_lat": 19.433,
+  "station_lon": -99.133,
+  "distance_km": 1.8,
+  "url": "https://climate.onebuilding.org/WMO_Region_4_North_and_Central_America/MEX_Mexico/CMX_Cuidad_de_Mexico/MEX_CMX_Cuidad.Mexico-Mexico.City.Intl.AP-Juarez.Intl.AP.766793_TMYx.2004-2018.zip",
+  "period": "2004-2018"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/mexicocity_32614_483600_2147700_485100_2149200/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2020-04-10",
+   "2020-04-14"
+  ],
+  "google_covered": true,
+  "default_height_m": 8.125,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0447,
+   "components": 142
+  },
+  "building_source_shares_window": {
+   "gba": 0.002,
+   "ghsl": 0.0002,
+   "google": 0.9059,
+   "ov_floors": 0.0714,
+   "ov_height": 0.0205
+  },
+  "worldcover_tiles": [
+   "N18W102"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N19_00_W100_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C9"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/mexicocity_32614_483600_2147700_485100_2149200/noplant_mask8.npz",
+  "share": 0.8233,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence; CC BY-NC 4.0 (GlobalBuildingAtlas data used)",
+ "uses_nc_data": true
+}

@@ -1,0 +1,134 @@
+{
+ "generator": "globalgen",
+ "city": "shanghai",
+ "role": "train",
+ "heldout_city": false,
+ "epsg": 32651,
+ "window": [
+  353400,
+  3456300,
+  353700,
+  3456600
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.29465555555555556,
+ "canopy_fraction": 0.14424444444444445,
+ "water_fraction": 0.0,
+ "water_cells": 0,
+ "bridge_cells": 0,
+ "relief_m": 1.14990234375,
+ "footprint_fraction": 0.29465555555555556,
+ "osm_footprint_fraction": 0.29465555555555556,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "gba": 0.9062,
+  "ghsl": 0.005,
+  "ov_height": 0.0888
+ },
+ "real_height_share": 0.0888,
+ "quality_flags": [
+  "buildings_mostly_without_real_height"
+ ],
+ "google_qc": {},
+ "koppen": "Cfa",
+ "koppen_mode5km": "Cfa",
+ "city_lat": 31.23,
+ "city_lon": 121.46,
+ "epw": "CHN_SH_Shanghai-Hongqiao.Intl.AP.583670_TMYx.2009-2023.epw",
+ "epw_station": {
+  "station": "CHN_SH_Shanghai-Hongqiao.Intl.AP.583670_TMYx.2009-2023.zip",
+  "station_lat": 31.198,
+  "station_lon": 121.336,
+  "distance_km": 12.3,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/CHN_China/SH_Shanghai/CHN_SH_Shanghai-Hongqiao.Intl.AP.583670_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/shanghai_32651_352500_3455400_354000_3456900/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-11-09"
+  ],
+  "google_covered": false,
+  "default_height_m": 11.05320930480957,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0445
+  },
+  "building_source_shares_window": {
+   "gba": 0.9567,
+   "ghsl": 0.0034,
+   "ov_floors": 0.0232,
+   "ov_height": 0.0167
+  },
+  "worldcover_tiles": [
+   "N30E120"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N31_00_E121_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C30"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/shanghai_32651_352500_3455400_354000_3456900/noplant_mask8.npz",
+  "share": 0.6687,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence; CC BY-NC 4.0 (GlobalBuildingAtlas data used)",
+ "uses_nc_data": true
+}

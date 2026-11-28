@@ -1,0 +1,411 @@
+{
+ "city": "madrid",
+ "label": "Madrid (Centro)",
+ "lat": 40.42,
+ "lon": -3.7,
+ "epsg": 32630,
+ "window": [
+  439800,
+  4473900,
+  441300,
+  4475400
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "BSk",
+  "koppen_mode5km": "BSk",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "ESP_MD_Madrid.WS.082200_TMYx.2009-2023.zip",
+  "station_lat": 40.4517,
+  "station_lon": -3.7242,
+  "distance_km": 4.1,
+  "url": "https://climate.onebuilding.org/WMO_Region_6_Europe/ESP_Spain/MD_Madrid/ESP_MD_Madrid.WS.082200_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 12,
+ "rejected": [
+  {
+   "x": 0,
+   "y": 300,
+   "building": 0.623,
+   "water": 0.0,
+   "relief": 11.3,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 0,
+   "y": 900,
+   "building": 0.626,
+   "water": 0.0,
+   "relief": 11.0,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 0,
+   "y": 1200,
+   "building": 0.631,
+   "water": 0.0,
+   "relief": 8.8,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 300,
+   "y": 0,
+   "building": 0.679,
+   "water": 0.0,
+   "relief": 7.2,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 300,
+   "y": 900,
+   "building": 0.716,
+   "water": 0.0,
+   "relief": 9.4,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 300,
+   "y": 1200,
+   "building": 0.668,
+   "water": 0.0,
+   "relief": 9.2,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 600,
+   "y": 0,
+   "building": 0.696,
+   "water": 0.0,
+   "relief": 3.0,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 600,
+   "y": 300,
+   "building": 0.638,
+   "water": 0.0,
+   "relief": 7.9,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 600,
+   "y": 600,
+   "building": 0.612,
+   "water": 0.0,
+   "relief": 6.1,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 600,
+   "y": 900,
+   "building": 0.707,
+   "water": 0.0,
+   "relief": 3.8,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 900,
+   "y": 0,
+   "building": 0.637,
+   "water": 0.0,
+   "relief": 15.4,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 900,
+   "y": 600,
+   "building": 0.639,
+   "water": 0.0,
+   "relief": 13.6,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 900,
+   "y": 900,
+   "building": 0.675,
+   "water": 0.0,
+   "relief": 8.3,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_madrid_t0000_0000",
+   "role": "train",
+   "building": 0.541,
+   "canopy": 0.004,
+   "water": 0.0,
+   "relief": 13.3,
+   "real_height_share": 0.433,
+   "flags": [
+    "buildings_mostly_without_real_height",
+    "almost_no_canopy"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_madrid_t0000_0600",
+   "role": "train",
+   "building": 0.587,
+   "canopy": 0.004,
+   "water": 0.0,
+   "relief": 13.8,
+   "real_height_share": 0.152,
+   "flags": [
+    "buildings_mostly_without_real_height",
+    "almost_no_canopy"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_madrid_t0300_0300",
+   "role": "train",
+   "building": 0.534,
+   "canopy": 0.024,
+   "water": 0.002,
+   "relief": 12.3,
+   "real_height_share": 0.294,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_madrid_t0300_0600",
+   "role": "train",
+   "building": 0.565,
+   "canopy": 0.004,
+   "water": 0.0,
+   "relief": 12.3,
+   "real_height_share": 0.285,
+   "flags": [
+    "buildings_mostly_without_real_height",
+    "almost_no_canopy"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_madrid_t0600_1200",
+   "role": "test",
+   "building": 0.587,
+   "canopy": 0.01,
+   "water": 0.001,
+   "relief": 5.2,
+   "real_height_share": 0.558,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_madrid_t0900_1200",
+   "role": "test",
+   "building": 0.592,
+   "canopy": 0.035,
+   "water": 0.0,
+   "relief": 3.3,
+   "real_height_share": 0.149,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_madrid_t1200_0000",
+   "role": "train",
+   "building": 0.278,
+   "canopy": 0.287,
+   "water": 0.01,
+   "relief": 11.3,
+   "real_height_share": 0.477,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_madrid_t1200_0300",
+   "role": "train",
+   "building": 0.344,
+   "canopy": 0.295,
+   "water": 0.002,
+   "relief": 8.7,
+   "real_height_share": 0.789,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_madrid_t1200_0600",
+   "role": "train",
+   "building": 0.269,
+   "canopy": 0.186,
+   "water": 0.011,
+   "relief": 10.9,
+   "real_height_share": 0.541,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_madrid_t1200_0900",
+   "role": "train",
+   "building": 0.581,
+   "canopy": 0.062,
+   "water": 0.0,
+   "relief": 10.7,
+   "real_height_share": 0.373,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2020-02-20"
+  ],
+  "google_covered": false,
+  "default_height_m": 15.405656814575195,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0006
+  },
+  "building_source_shares_window": {
+   "gba": 0.7589,
+   "ghsl": 0.004,
+   "ov_floors": 0.1385,
+   "ov_height": 0.0987
+  },
+  "worldcover_tiles": [
+   "N39W006"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N40_00_W004_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C18"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "madrid",
+  "epsg": 32630,
+  "window": [
+   439800,
+   4473900,
+   441300,
+   4475400
+  ],
+  "overture": {
+   "n": 4045,
+   "bytes": 5660967
+  },
+  "gba": {
+   "n": 3980,
+   "bytes": 12043014
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C18"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "033111012"
+   ],
+   "dates": [],
+   "bytes": 12976076,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "0331110121"
+   ],
+   "dates": [
+    "2020-02-20"
+   ],
+   "bytes": 268747,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N39W006"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N40_00_W004_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 45,
+   "bytes": 7941067,
+   "subtypes": [
+    "human_made",
+    "pond",
+    "reservoir",
+    "river",
+    "water"
+   ],
+   "classes": [
+    "basin",
+    "pond",
+    "river",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 44.8
+ }
+}

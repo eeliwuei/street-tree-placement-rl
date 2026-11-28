@@ -1,0 +1,303 @@
+{
+ "city": "hongkong",
+ "label": "Hong Kong (Mong Kok / Yau Ma Tei)",
+ "lat": 22.31,
+ "lon": 114.17,
+ "epsg": 32650,
+ "window": [
+  207600,
+  2469000,
+  209100,
+  2470500
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Cwa",
+  "koppen_mode5km": "Cwa",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "HKG_KOW_Hong.Kong.Obs.450050_TMYx.zip",
+  "station_lat": 22.30194,
+  "station_lon": 114.1742,
+  "distance_km": 1.0,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/HKG_Hong_Kong/HKG_KOW_Hong.Kong.Obs.450050_TMYx.zip",
+  "period": "0-0"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 0,
+   "y": 300,
+   "building": 0.618,
+   "water": 0.0,
+   "relief": 12.5,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g3_hongkong_t0000_0600",
+   "role": "train",
+   "building": 0.252,
+   "canopy": 0.159,
+   "water": 0.0,
+   "relief": 5.0,
+   "real_height_share": 0.728,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_hongkong_t0000_0900",
+   "role": "train",
+   "building": 0.154,
+   "canopy": 0.178,
+   "water": 0.0,
+   "relief": 3.5,
+   "real_height_share": 0.605,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_hongkong_t0300_0000",
+   "role": "train",
+   "building": 0.489,
+   "canopy": 0.084,
+   "water": 0.0,
+   "relief": 7.0,
+   "real_height_share": 0.779,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_hongkong_t0300_0900",
+   "role": "train",
+   "building": 0.337,
+   "canopy": 0.093,
+   "water": 0.0,
+   "relief": 6.3,
+   "real_height_share": 0.094,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_hongkong_t0300_1200",
+   "role": "test",
+   "building": 0.216,
+   "canopy": 0.341,
+   "water": 0.0,
+   "relief": 5.9,
+   "real_height_share": 0.649,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_hongkong_t0600_0600",
+   "role": "test",
+   "building": 0.322,
+   "canopy": 0.143,
+   "water": 0.0,
+   "relief": 12.9,
+   "real_height_share": 0.641,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_hongkong_t0600_0900",
+   "role": "train",
+   "building": 0.378,
+   "canopy": 0.107,
+   "water": 0.0,
+   "relief": 16.1,
+   "real_height_share": 0.408,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_hongkong_t0900_0300",
+   "role": "train",
+   "building": 0.415,
+   "canopy": 0.093,
+   "water": 0.003,
+   "relief": 3.1,
+   "real_height_share": 0.374,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_hongkong_t0900_0900",
+   "role": "train",
+   "building": 0.169,
+   "canopy": 0.549,
+   "water": 0.0,
+   "relief": 18.2,
+   "real_height_share": 0.05,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_hongkong_t1200_0300",
+   "role": "train",
+   "building": 0.18,
+   "canopy": 0.398,
+   "water": 0.009,
+   "relief": 4.9,
+   "real_height_share": 0.164,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/hongkong_32650_207600_2469000_209100_2470500/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2018-10-04"
+  ],
+  "google_covered": false,
+  "default_height_m": 31.19996738433838,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0225
+  },
+  "building_source_shares_window": {
+   "gba": 0.4621,
+   "ghsl": 0.0456,
+   "ov_floors": 0.3906,
+   "ov_height": 0.1018
+  },
+  "worldcover_tiles": [
+   "N21E114"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N22_00_E114_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C29"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "hongkong",
+  "epsg": 32650,
+  "window": [
+   207600,
+   2469000,
+   209100,
+   2470500
+  ],
+  "overture": {
+   "n": 2315,
+   "bytes": 12834182
+  },
+  "gba": {
+   "n": 2282,
+   "bytes": 6627373
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C29"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "132122232"
+   ],
+   "dates": [],
+   "bytes": 3782334,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1321222320"
+   ],
+   "dates": [
+    "2018-10-04"
+   ],
+   "bytes": 404746,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N21E114"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N22_00_E114_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 23,
+   "bytes": 9620503,
+   "subtypes": [
+    "human_made",
+    "ocean",
+    "physical"
+   ],
+   "classes": [
+    "bay",
+    "ocean",
+    "swimming_pool"
+   ],
+   "ocean_polygons": 3
+  },
+  "fetch_seconds": 50.0
+ }
+}

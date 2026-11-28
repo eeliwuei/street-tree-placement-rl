@@ -1,0 +1,306 @@
+{
+ "city": "tokyo",
+ "label": "Tokyo (Kanda)",
+ "lat": 35.69,
+ "lon": 139.77,
+ "epsg": 32654,
+ "window": [
+  387900,
+  3949500,
+  389400,
+  3951000
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Cfa",
+  "koppen_mode5km": "Cfa",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "JPN_TK_Tokyo-Chiyoda.476620_TMYx.2009-2023.zip",
+  "station_lat": 35.6917,
+  "station_lon": 139.7511,
+  "distance_km": 1.7,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/JPN_Japan/TK_Tokyo/JPN_TK_Tokyo-Chiyoda.476620_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g3_tokyo_t0000_0300",
+   "role": "train",
+   "building": 0.336,
+   "canopy": 0.155,
+   "water": 0.029,
+   "relief": 8.8,
+   "real_height_share": 0.946,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_tokyo_t0000_0600",
+   "role": "train",
+   "building": 0.324,
+   "canopy": 0.137,
+   "water": 0.123,
+   "relief": 7.7,
+   "real_height_share": 0.434,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_tokyo_t0000_1200",
+   "role": "train",
+   "building": 0.413,
+   "canopy": 0.083,
+   "water": 0.0,
+   "relief": 3.4,
+   "real_height_share": 0.242,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_tokyo_t0300_0900",
+   "role": "train",
+   "building": 0.44,
+   "canopy": 0.101,
+   "water": 0.0,
+   "relief": 2.1,
+   "real_height_share": 0.115,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_tokyo_t0600_0300",
+   "role": "test",
+   "building": 0.206,
+   "canopy": 0.256,
+   "water": 0.162,
+   "relief": 6.8,
+   "real_height_share": 0.559,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_tokyo_t0600_0900",
+   "role": "test",
+   "building": 0.458,
+   "canopy": 0.088,
+   "water": 0.0,
+   "relief": 0.7,
+   "real_height_share": 0.117,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_tokyo_t0900_0300",
+   "role": "train",
+   "building": 0.541,
+   "canopy": 0.151,
+   "water": 0.0,
+   "relief": 5.7,
+   "real_height_share": 0.603,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_tokyo_t0900_0900",
+   "role": "train",
+   "building": 0.361,
+   "canopy": 0.115,
+   "water": 0.0,
+   "relief": 2.5,
+   "real_height_share": 0.132,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_tokyo_t0900_1200",
+   "role": "train",
+   "building": 0.384,
+   "canopy": 0.102,
+   "water": 0.0,
+   "relief": 2.7,
+   "real_height_share": 0.189,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_tokyo_t1200_0300",
+   "role": "train",
+   "building": 0.454,
+   "canopy": 0.148,
+   "water": 0.0,
+   "relief": 4.2,
+   "real_height_share": 0.289,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/tokyo_32654_387900_3949500_389400_3951000/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2020-02-06"
+  ],
+  "google_covered": false,
+  "default_height_m": 14.223479270935059,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0223
+  },
+  "building_source_shares_window": {
+   "gba": 0.6139,
+   "ghsl": 0.0163,
+   "ov_floors": 0.1919,
+   "ov_height": 0.1779
+  },
+  "worldcover_tiles": [
+   "N33E138"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N35_00_E139_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C31"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "tokyo",
+  "epsg": 32654,
+  "window": [
+   387900,
+   3949500,
+   389400,
+   3951000
+  ],
+  "overture": {
+   "n": 4690,
+   "bytes": 7889775
+  },
+  "gba": {
+   "n": 4722,
+   "bytes": 6087450
+  },
+  "google": {
+   "covered": false,
+   "reason": "no manifest for EPSG:32654 2023"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C31"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "133002112"
+   ],
+   "dates": [],
+   "bytes": 8494094,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1330021123"
+   ],
+   "dates": [
+    "2020-02-06"
+   ],
+   "bytes": 221123,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N33E138"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N35_00_E139_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 16,
+   "bytes": 20546852,
+   "subtypes": [
+    "canal",
+    "human_made",
+    "ocean",
+    "physical",
+    "pond",
+    "river",
+    "water"
+   ],
+   "classes": [
+    "bay",
+    "moat",
+    "ocean",
+    "pond",
+    "river",
+    "sea",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 3
+  },
+  "fetch_seconds": 48.7
+ }
+}

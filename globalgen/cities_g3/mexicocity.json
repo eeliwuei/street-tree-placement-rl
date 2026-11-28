@@ -1,0 +1,411 @@
+{
+ "city": "mexicocity",
+ "label": "Mexico City (Cuauhtémoc)",
+ "lat": 19.43,
+ "lon": -99.15,
+ "epsg": 32614,
+ "window": [
+  483600,
+  2147700,
+  485100,
+  2149200
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Cwb",
+  "koppen_mode5km": "Cwb",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "MEX_CMX_Cuidad.Mexico-Mexico.City.Intl.AP-Juarez.Intl.AP.766793_TMYx.2004-2018.zip",
+  "station_lat": 19.433,
+  "station_lon": -99.133,
+  "distance_km": 1.8,
+  "url": "https://climate.onebuilding.org/WMO_Region_4_North_and_Central_America/MEX_Mexico/CMX_Cuidad_de_Mexico/MEX_CMX_Cuidad.Mexico-Mexico.City.Intl.AP-Juarez.Intl.AP.766793_TMYx.2004-2018.zip",
+  "period": "2004-2018"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 21,
+ "rejected": [
+  {
+   "x": 900,
+   "y": 600,
+   "building": 0.615,
+   "water": 0.0,
+   "relief": 1.5,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 900,
+   "y": 900,
+   "building": 0.651,
+   "water": 0.0,
+   "relief": 1.7,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 1200,
+   "y": 900,
+   "building": 0.654,
+   "water": 0.0,
+   "relief": 2.6,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 1200,
+   "y": 1200,
+   "building": 0.068,
+   "water": 0.007,
+   "relief": 1.9,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g3_mexicocity_t0000_0300",
+   "role": "train",
+   "building": 0.55,
+   "canopy": 0.219,
+   "water": 0.0,
+   "relief": 1.0,
+   "real_height_share": 0.288,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 45464,
+    "google_far_from_footprints_ratio": 0.0154,
+    "google_building_without_footprint": 0.1147,
+    "footprint_without_google_building": 0.1926,
+    "canopy_on_google_building": 0.0325
+   }
+  },
+  {
+   "name": "g3_mexicocity_t0000_1200",
+   "role": "train",
+   "building": 0.337,
+   "canopy": 0.201,
+   "water": 0.002,
+   "relief": 1.5,
+   "real_height_share": 0.112,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 26485,
+    "google_far_from_footprints_ratio": 0.0235,
+    "google_building_without_footprint": 0.0771,
+    "footprint_without_google_building": 0.222,
+    "canopy_on_google_building": 0.0046
+   }
+  },
+  {
+   "name": "g3_mexicocity_t0300_0300",
+   "role": "train",
+   "building": 0.517,
+   "canopy": 0.155,
+   "water": 0.0,
+   "relief": 1.0,
+   "real_height_share": 0.016,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 41840,
+    "google_far_from_footprints_ratio": 0.0064,
+    "google_building_without_footprint": 0.095,
+    "footprint_without_google_building": 0.1932,
+    "canopy_on_google_building": 0.0172
+   }
+  },
+  {
+   "name": "g3_mexicocity_t0300_1200",
+   "role": "train",
+   "building": 0.385,
+   "canopy": 0.257,
+   "water": 0.0,
+   "relief": 0.9,
+   "real_height_share": 0.273,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 29895,
+    "google_far_from_footprints_ratio": 0.0297,
+    "google_building_without_footprint": 0.1235,
+    "footprint_without_google_building": 0.2456,
+    "canopy_on_google_building": 0.0173
+   }
+  },
+  {
+   "name": "g3_mexicocity_t0600_0000",
+   "role": "test",
+   "building": 0.476,
+   "canopy": 0.126,
+   "water": 0.0,
+   "relief": 1.5,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 33045,
+    "google_far_from_footprints_ratio": 0.0439,
+    "google_building_without_footprint": 0.1068,
+    "footprint_without_google_building": 0.3429,
+    "canopy_on_google_building": 0.0267
+   }
+  },
+  {
+   "name": "g3_mexicocity_t0600_0900",
+   "role": "test",
+   "building": 0.55,
+   "canopy": 0.067,
+   "water": 0.0,
+   "relief": 1.5,
+   "real_height_share": 0.001,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 45138,
+    "google_far_from_footprints_ratio": 0.0,
+    "google_building_without_footprint": 0.0779,
+    "footprint_without_google_building": 0.1783,
+    "canopy_on_google_building": 0.0348
+   }
+  },
+  {
+   "name": "g3_mexicocity_t0600_1200",
+   "role": "train",
+   "building": 0.36,
+   "canopy": 0.149,
+   "water": 0.003,
+   "relief": 2.4,
+   "real_height_share": 0.257,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 26679,
+    "google_far_from_footprints_ratio": 0.007,
+    "google_building_without_footprint": 0.0632,
+    "footprint_without_google_building": 0.248,
+    "canopy_on_google_building": 0.0087
+   }
+  },
+  {
+   "name": "g3_mexicocity_t0900_0000",
+   "role": "train",
+   "building": 0.371,
+   "canopy": 0.275,
+   "water": 0.0,
+   "relief": 0.7,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 35105,
+    "google_far_from_footprints_ratio": 0.1472,
+    "google_building_without_footprint": 0.1932,
+    "footprint_without_google_building": 0.1715,
+    "canopy_on_google_building": 0.0706
+   }
+  },
+  {
+   "name": "g3_mexicocity_t0900_1200",
+   "role": "train",
+   "building": 0.24,
+   "canopy": 0.408,
+   "water": 0.003,
+   "relief": 3.4,
+   "real_height_share": 0.18,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 15020,
+    "google_far_from_footprints_ratio": 0.006,
+    "google_building_without_footprint": 0.0609,
+    "footprint_without_google_building": 0.3693,
+    "canopy_on_google_building": 0.0008
+   }
+  },
+  {
+   "name": "g3_mexicocity_t1200_0600",
+   "role": "train",
+   "building": 0.518,
+   "canopy": 0.095,
+   "water": 0.0,
+   "relief": 1.5,
+   "real_height_share": 0.036,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 50203,
+    "google_far_from_footprints_ratio": 0.0892,
+    "google_building_without_footprint": 0.1472,
+    "footprint_without_google_building": 0.1013,
+    "canopy_on_google_building": 0.078
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/mexicocity_32614_483600_2147700_485100_2149200/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2020-04-10",
+   "2020-04-14"
+  ],
+  "google_covered": true,
+  "default_height_m": 8.125,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0447,
+   "components": 142
+  },
+  "building_source_shares_window": {
+   "gba": 0.002,
+   "ghsl": 0.0002,
+   "google": 0.9059,
+   "ov_floors": 0.0714,
+   "ov_height": 0.0205
+  },
+  "worldcover_tiles": [
+   "N18W102"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N19_00_W100_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C9"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "mexicocity",
+  "epsg": 32614,
+  "window": [
+   483600,
+   2147700,
+   485100,
+   2149200
+  ],
+  "overture": {
+   "n": 2600,
+   "bytes": 4150281
+  },
+  "gba": {
+   "n": 3001,
+   "bytes": 6578634
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/85cdc_2023_06_30/tile_Z8REkbc4ecg.tif",
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/85ce4_2023_06_30/tile_f98L-SCl_CE.tif",
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/85d1c_2023_06_30/tile_BJWHs9YCOZk.tif",
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/85d24_2023_06_30/tile_XGs8FC4pbU8.tif"
+   ],
+   "year": 2023,
+   "bytes": 13972823,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C9"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "023310032"
+   ],
+   "dates": [],
+   "bytes": 8220346,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "0233100323"
+   ],
+   "dates": [
+    "2020-04-10",
+    "2020-04-14"
+   ],
+   "bytes": 405666,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N18W102"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N19_00_W100_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 30,
+   "bytes": 4448313,
+   "subtypes": [
+    "human_made",
+    "pond",
+    "water"
+   ],
+   "classes": [
+    "pond",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 57.4
+ }
+}

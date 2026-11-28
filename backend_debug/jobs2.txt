@@ -1,0 +1,19 @@
+bilbao_w2 g_flat --flat-dem
+bilbao_w2 c_flat --flat-dem CPU
+bilbao_w2 g_shadowcpu --shadow-gpu 0
+bilbao_w2 g_anisocpu --aniso-gpu 0
+bilbao_w2 g_gvfcpu --gvf-gpu 0 --gvfpre-gpu 0
+bilbao_w2 g_onlyshadow --aniso-gpu 0 --gvf-gpu 0 --gvfpre-gpu 0
+bilbao_w2 g_f64 --f64
+bilbao_w2 c_f64 --f64 CPU
+bilbao_w2 g_iso --iso
+bilbao_w2 c_iso --iso CPU
+bilbao_w2 g_svfcpu --svf-from runs/bilbao_w2/cpu_a.npz
+bilbao_w2 c_svfgpu --svf-from runs/bilbao_w2/gpu_a.npz CPU
+kronhuset g_flat --flat-dem
+kronhuset c_flat --flat-dem CPU
+kronhuset g_shadowcpu --shadow-gpu 0
+kronhuset g_onlyshadow --aniso-gpu 0 --gvf-gpu 0 --gvfpre-gpu 0
+kronhuset g_nolc --no-lc
+kronhuset c_nolc --no-lc CPU
+kronhuset g_svfcpu --svf-from runs/kronhuset/cpu_a.npz

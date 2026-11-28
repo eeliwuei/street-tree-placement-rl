@@ -1,0 +1,322 @@
+{
+ "city": "dubai",
+ "label": "Dubai (Karama)",
+ "lat": 25.228,
+ "lon": 55.285,
+ "epsg": 32640,
+ "window": [
+  326400,
+  2790600,
+  327900,
+  2792100
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "BWh",
+  "koppen_mode5km": "BWh",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "ARE_DU_Dubai.Intl.AP.411940_TMYx.2009-2023.zip",
+  "station_lat": 25.255,
+  "station_lon": 55.364,
+  "distance_km": 8.5,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/ARE_United_Arab_Emirates/ARE_DU_Dubai.Intl.AP.411940_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 21,
+ "rejected": [
+  {
+   "x": 300,
+   "y": 600,
+   "building": 0.1,
+   "water": 0.0,
+   "relief": 1.7,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 600,
+   "y": 900,
+   "building": 0.081,
+   "water": 0.0,
+   "relief": 0.6,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 900,
+   "y": 0,
+   "building": 0.774,
+   "water": 0.0,
+   "relief": 2.9,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 900,
+   "y": 300,
+   "building": 0.673,
+   "water": 0.0,
+   "relief": 2.5,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_dubai_t0000_0300",
+   "role": "train",
+   "building": 0.163,
+   "canopy": 0.007,
+   "water": 0.0,
+   "relief": 0.7,
+   "real_height_share": 0.836,
+   "flags": [
+    "almost_no_canopy"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_dubai_t0000_1200",
+   "role": "train",
+   "building": 0.343,
+   "canopy": 0.007,
+   "water": 0.0,
+   "relief": 1.4,
+   "real_height_share": 0.187,
+   "flags": [
+    "buildings_mostly_without_real_height",
+    "almost_no_canopy"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_dubai_t0300_0300",
+   "role": "train",
+   "building": 0.197,
+   "canopy": 0.021,
+   "water": 0.0,
+   "relief": 1.0,
+   "real_height_share": 0.764,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_dubai_t0600_0000",
+   "role": "train",
+   "building": 0.118,
+   "canopy": 0.041,
+   "water": 0.0,
+   "relief": 2.0,
+   "real_height_share": 0.745,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_dubai_t0600_0300",
+   "role": "test",
+   "building": 0.286,
+   "canopy": 0.012,
+   "water": 0.001,
+   "relief": 2.6,
+   "real_height_share": 0.816,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_dubai_t0900_0600",
+   "role": "test",
+   "building": 0.128,
+   "canopy": 0.033,
+   "water": 0.0,
+   "relief": 1.3,
+   "real_height_share": 0.749,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_dubai_t0900_0900",
+   "role": "train",
+   "building": 0.264,
+   "canopy": 0.044,
+   "water": 0.0,
+   "relief": 1.3,
+   "real_height_share": 0.551,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_dubai_t0900_1200",
+   "role": "train",
+   "building": 0.354,
+   "canopy": 0.042,
+   "water": 0.0,
+   "relief": 0.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_dubai_t1200_0300",
+   "role": "train",
+   "building": 0.537,
+   "canopy": 0.006,
+   "water": 0.0,
+   "relief": 2.0,
+   "real_height_share": 0.981,
+   "flags": [
+    "almost_no_canopy"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_dubai_t1200_1200",
+   "role": "train",
+   "building": 0.203,
+   "canopy": 0.043,
+   "water": 0.0,
+   "relief": 0.4,
+   "real_height_share": 0.336,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2020-02-09"
+  ],
+  "google_covered": false,
+  "default_height_m": 7.007989883422852,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0533
+  },
+  "building_source_shares_window": {
+   "gba": 0.4021,
+   "ghsl": 0.034,
+   "ov_floors": 0.1097,
+   "ov_height": 0.4543
+  },
+  "worldcover_tiles": [
+   "N24E054"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N25_00_E055_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C24"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "dubai",
+  "epsg": 32640,
+  "window": [
+   326400,
+   2790600,
+   327900,
+   2792100
+  ],
+  "overture": {
+   "n": 1642,
+   "bytes": 9917105
+  },
+  "gba": {
+   "n": 884,
+   "bytes": 5238582
+  },
+  "google": {
+   "covered": false,
+   "reason": "no manifest for EPSG:32640 2023"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C24"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "123023130"
+   ],
+   "dates": [],
+   "bytes": 2550937,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1230231303"
+   ],
+   "dates": [
+    "2020-02-09"
+   ],
+   "bytes": 235134,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N24E054"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N25_00_E055_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 5,
+   "bytes": 25589492,
+   "subtypes": [
+    "canal",
+    "human_made",
+    "ocean",
+    "physical"
+   ],
+   "classes": [
+    "bay",
+    "canal",
+    "ocean",
+    "swimming_pool"
+   ],
+   "ocean_polygons": 2
+  },
+  "fetch_seconds": 50.3
+ }
+}

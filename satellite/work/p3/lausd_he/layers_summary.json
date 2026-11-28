@@ -1,0 +1,12 @@
+{
+ "city": "lausd_he",
+ "valid_in_box": 1.0,
+ "canopy": 0.227007,
+ "building": 0.271489,
+ "water": 0.0,
+ "lowveg": 0.063429,
+ "imperv": 0.438075,
+ "chm_mean": 7.674505710601807,
+ "bh_mean": 4.909726619720459,
+ "n_crowns": 4067
+}

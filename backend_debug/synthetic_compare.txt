@@ -1,0 +1,106 @@
+TDSM after preprocessing (NaN = trunk undefined):
+  treeA: CDSM 13.00  TDSM 6.999999523162842
+  treeB: CDSM 17.00  TDSM 7.999999523162842
+  bush3: CDSM 8.00  TDSM nan
+  bush2: CDSM 7.00  TDSM nan
+  low3f: CDSM 8.00  TDSM 5.999999523162842
+per hour (sun alt > 10 deg), IoU of SOLWEIG shadow (value < 0.5) inside a 60 m box around each object vs analytic
+  bush/low objects: 'trunk=0' convention = crown down to the ground (UMEP bush), 'trunk' = analytic with the given trunk
+06h alt 13.9 az  69.3
+    bldg[exp 401/401] gpu: 390px iou 0.97/0.97 cpu: 390px iou 0.97/0.97
+    treeA[exp 180/239] gpu: 172px iou 0.96/0.72 cpu: 172px iou 0.96/0.72
+    treeB[exp 208/311] gpu: 191px iou 0.92/0.61 cpu: 191px iou 0.92/0.61
+    bush3[exp 89/111] gpu:   0px iou 0.00/0.00 cpu: 114px iou 0.74/0.89
+    bush2[exp 45/56] gpu:   0px iou 0.00/0.00 cpu:  53px iou 0.78/0.95
+    low3f[exp 84/111] gpu:  86px iou 0.85/0.66 cpu:  86px iou 0.85/0.66
+07h alt 21.6 az  81.3
+    bldg[exp 319/319] gpu: 315px iou 0.99/0.99 cpu: 315px iou 0.99/0.99
+    treeA[exp 136/172] gpu: 134px iou 0.89/0.71 cpu: 134px iou 0.89/0.71
+    treeB[exp 230/303] gpu: 227px iou 0.99/0.75 cpu: 227px iou 0.99/0.75
+    bush3[exp 66/79] gpu:   0px iou 0.00/0.00 cpu:  85px iou 0.76/0.91
+    bush2[exp 34/39] gpu:   0px iou 0.00/0.00 cpu:  43px iou 0.75/0.86
+    low3f[exp 61/79] gpu:  65px iou 0.85/0.67 cpu:  65px iou 0.85/0.67
+08h alt 29.5 az  93.9
+    bldg[exp 209/209] gpu: 197px iou 0.94/0.94 cpu: 197px iou 0.94/0.94
+    treeA[exp 100/128] gpu: 106px iou 0.93/0.73 cpu: 106px iou 0.93/0.73
+    treeB[exp 194/239] gpu: 184px iou 0.95/0.77 cpu: 193px iou 0.91/0.74
+    bush3[exp 57/64] gpu:   0px iou 0.00/0.00 cpu:  71px iou 0.80/0.90
+    bush2[exp 23/28] gpu:   0px iou 0.00/0.00 cpu:  33px iou 0.70/0.85
+    low3f[exp 50/64] gpu:  57px iou 0.88/0.70 cpu:  57px iou 0.88/0.70
+09h alt 37.4 az 107.5
+    bldg[exp 176/176] gpu: 172px iou 0.98/0.98 cpu: 172px iou 0.98/0.98
+    treeA[exp 80/102] gpu:  78px iou 0.97/0.76 cpu:  78px iou 0.97/0.76
+    treeB[exp 154/190] gpu: 140px iou 0.91/0.74 cpu: 150px iou 0.97/0.79
+    bush3[exp 52/58] gpu:   0px iou 0.00/0.00 cpu:  57px iou 0.88/0.98
+    bush2[exp 21/26] gpu:   0px iou 0.00/0.00 cpu:  28px iou 0.69/0.86
+    low3f[exp 52/58] gpu:  43px iou 0.83/0.74 cpu:  43px iou 0.83/0.74
+10h alt 44.6 az 123.2
+    bldg[exp 154/154] gpu: 138px iou 0.90/0.90 cpu: 138px iou 0.90/0.90
+    treeA[exp 72/87] gpu:  70px iou 0.87/0.73 cpu:  70px iou 0.87/0.73
+    treeB[exp 126/157] gpu: 118px iou 0.94/0.75 cpu: 126px iou 0.91/0.74
+    bush3[exp 51/56] gpu:   0px iou 0.00/0.00 cpu:  52px iou 0.84/0.93
+    bush2[exp 24/24] gpu:   0px iou 0.00/0.00 cpu:  23px iou 0.96/0.96
+    low3f[exp 46/56] gpu:  44px iou 0.96/0.79 cpu:  44px iou 0.96/0.79
+11h alt 50.5 az 141.8
+    bldg[exp 121/121] gpu: 116px iou 0.96/0.96 cpu: 116px iou 0.96/0.96
+    treeA[exp 66/76] gpu:  62px iou 0.73/0.64 cpu:  62px iou 0.73/0.64
+    treeB[exp 113/137] gpu: 101px iou 0.89/0.74 cpu: 109px iou 0.96/0.80
+    bush3[exp 46/51] gpu:   0px iou 0.00/0.00 cpu:  47px iou 0.82/0.92
+    bush2[exp 21/21] gpu:   0px iou 0.00/0.00 cpu:  23px iou 0.69/0.69
+    low3f[exp 41/51] gpu:  38px iou 0.93/0.75 cpu:  38px iou 0.93/0.75
+12h alt 54.2 az 163.8
+    bldg[exp 99/99] gpu:  86px iou 0.87/0.87 cpu:  86px iou 0.87/0.87
+    treeA[exp 68/74] gpu:  58px iou 0.85/0.78 cpu:  58px iou 0.85/0.78
+    treeB[exp 104/123] gpu:  94px iou 0.90/0.76 cpu: 104px iou 0.82/0.71
+    bush3[exp 41/47] gpu:   0px iou 0.00/0.00 cpu:  50px iou 0.75/0.87
+    bush2[exp 18/18] gpu:   0px iou 0.00/0.00 cpu:  23px iou 0.78/0.78
+    low3f[exp 41/47] gpu:  44px iou 0.85/0.75 cpu:  44px iou 0.85/0.75
+13h alt 54.8 az 187.7
+    bldg[exp 88/88] gpu:  76px iou 0.86/0.86 cpu:  76px iou 0.86/0.86
+    treeA[exp 65/72] gpu:  57px iou 0.88/0.79 cpu:  57px iou 0.88/0.79
+    treeB[exp 104/122] gpu:  95px iou 0.91/0.78 cpu: 104px iou 0.84/0.73
+    bush3[exp 36/43] gpu:   0px iou 0.00/0.00 cpu:  50px iou 0.72/0.86
+    bush2[exp 18/18] gpu:   0px iou 0.00/0.00 cpu:  23px iou 0.78/0.78
+    low3f[exp 36/43] gpu:  43px iou 0.84/0.72 cpu:  43px iou 0.84/0.72
+14h alt 52.2 az 210.6
+    bldg[exp 120/120] gpu: 106px iou 0.88/0.88 cpu: 106px iou 0.88/0.88
+    treeA[exp 60/70] gpu:  61px iou 0.78/0.68 cpu:  61px iou 0.78/0.68
+    treeB[exp 112/132] gpu:  97px iou 0.87/0.73 cpu: 105px iou 0.84/0.72
+    bush3[exp 41/46] gpu:   0px iou 0.00/0.00 cpu:  52px iou 0.72/0.81
+    bush2[exp 21/21] gpu:   0px iou 0.00/0.00 cpu:  23px iou 0.83/0.83
+    low3f[exp 41/46] gpu:  44px iou 0.73/0.67 cpu:  44px iou 0.73/0.67
+15h alt 47.0 az 230.5
+    bldg[exp 143/143] gpu: 137px iou 0.96/0.96 cpu: 137px iou 0.96/0.96
+    treeA[exp 76/86] gpu:  62px iou 0.82/0.72 cpu:  62px iou 0.82/0.72
+    treeB[exp 125/149] gpu: 104px iou 0.83/0.70 cpu: 112px iou 0.90/0.75
+    bush3[exp 46/51] gpu:   0px iou 0.00/0.00 cpu:  53px iou 0.77/0.86
+    bush2[exp 21/21] gpu:   0px iou 0.00/0.00 cpu:  23px iou 0.69/0.69
+    low3f[exp 41/51] gpu:  44px iou 0.85/0.70 cpu:  44px iou 0.85/0.70
+16h alt 40.1 az 247.1
+    bldg[exp 176/176] gpu: 150px iou 0.85/0.85 cpu: 150px iou 0.85/0.85
+    treeA[exp 82/98] gpu:  73px iou 0.89/0.74 cpu:  73px iou 0.89/0.74
+    treeB[exp 149/177] gpu: 130px iou 0.87/0.73 cpu: 140px iou 0.86/0.73
+    bush3[exp 47/52] gpu:   0px iou 0.00/0.00 cpu:  58px iou 0.75/0.83
+    bush2[exp 21/24] gpu:   0px iou 0.00/0.00 cpu:  28px iou 0.69/0.79
+    low3f[exp 47/52] gpu:  44px iou 0.65/0.60 cpu:  44px iou 0.65/0.60
+17h alt 32.4 az 261.4
+    bldg[exp 198/198] gpu: 185px iou 0.93/0.93 cpu: 185px iou 0.93/0.93
+    treeA[exp 97/115] gpu:  92px iou 0.82/0.70 cpu:  92px iou 0.82/0.70
+    treeB[exp 177/223] gpu: 166px iou 0.94/0.74 cpu: 175px iou 0.99/0.78
+    bush3[exp 58/65] gpu:   0px iou 0.00/0.00 cpu:  64px iou 0.88/0.98
+    bush2[exp 23/28] gpu:   0px iou 0.00/0.00 cpu:  33px iou 0.70/0.85
+    low3f[exp 52/65] gpu:  50px iou 0.96/0.77 cpu:  50px iou 0.96/0.77
+18h alt 24.5 az 274.3
+    bldg[exp 264/264] gpu: 251px iou 0.95/0.95 cpu: 251px iou 0.95/0.95
+    treeA[exp 128/156] gpu: 120px iou 0.94/0.77 cpu: 120px iou 0.94/0.77
+    treeB[exp 225/284] gpu: 219px iou 0.97/0.77 cpu: 223px iou 0.96/0.76
+    bush3[exp 64/78] gpu:   0px iou 0.00/0.00 cpu:  79px iou 0.74/0.91
+    bush2[exp 28/33] gpu:   0px iou 0.00/0.00 cpu:  38px iou 0.74/0.87
+    low3f[exp 64/78] gpu:  58px iou 0.79/0.66 cpu:  58px iou 0.79/0.66
+19h alt 16.6 az 286.4
+    bldg[exp 357/357] gpu: 349px iou 0.98/0.98 cpu: 349px iou 0.98/0.98
+    treeA[exp 176/220] gpu: 163px iou 0.93/0.74 cpu: 163px iou 0.93/0.74
+    treeB[exp 206/299] gpu: 200px iou 0.97/0.67 cpu: 200px iou 0.97/0.67
+    bush3[exp 87/102] gpu:   0px iou 0.00/0.00 cpu:  99px iou 0.84/0.97
+    bush2[exp 37/45] gpu:   0px iou 0.00/0.00 cpu:  48px iou 0.70/0.86
+    low3f[exp 80/102] gpu: 154px iou 0.44/0.38 cpu: 164px iou 0.41/0.36

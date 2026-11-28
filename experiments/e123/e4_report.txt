@@ -1,0 +1,33 @@
+configs 332 V0 ref0 max dev 0.0
+
+=== V0: best so far / greedy start under this physics (ref0) ===
+  all          evals~  0.0/  0.0  greedy start 1.0000  policy start 1.0531  diff +5.31 pp [+4.77,+5.93]  policy start better 0.95
+  all          evals~ 16.0/ 16.0  greedy start 1.0093  policy start 1.0553  diff +4.60 pp [+4.12,+5.13]  policy start better 0.95
+  all          evals~ 32.0/ 32.0  greedy start 1.0173  policy start 1.0573  diff +4.01 pp [+3.55,+4.46]  policy start better 0.93
+  all          evals~ 48.0/ 48.0  greedy start 1.0240  policy start 1.0589  diff +3.49 pp [+3.11,+3.90]  policy start better 0.93
+  all          evals~ 64.0/ 64.0  greedy start 1.0294  policy start 1.0603  diff +3.09 pp [+2.76,+3.45]  policy start better 0.92
+  all          evals~ 80.0/ 80.0  greedy start 1.0341  policy start 1.0616  diff +2.75 pp [+2.43,+3.07]  policy start better 0.92
+  all          evals~ 96.0/ 96.0  greedy start 1.0380  policy start 1.0626  diff +2.46 pp [+2.20,+2.75]  policy start better 0.92
+  small        evals~  0.0/  0.0  greedy start 1.0000  policy start 1.0623  diff +6.23 pp [+5.55,+6.94]  policy start better 0.95
+  small        evals~ 96.0/ 96.0  greedy start 1.0459  policy start 1.0749  diff +2.90 pp [+2.56,+3.28]  policy start better 0.93
+  large        evals~  0.0/  0.0  greedy start 1.0000  policy start 1.0439  diff +4.39 pp [+3.83,+5.03]  policy start better 0.95
+  large        evals~ 96.0/ 96.0  greedy start 1.0301  policy start 1.0503  diff +2.02 pp [+1.76,+2.29]  policy start better 0.92
+  full_heldout evals~  0.0/  0.0  greedy start 1.0000  policy start 1.0546  diff +5.46 pp [+4.51,+6.47]  policy start better 0.94
+  full_heldout evals~ 96.0/ 96.0  greedy start 1.0375  policy start 1.0630  diff +2.55 pp [+2.12,+3.01]  policy start better 0.91
+  greedy start reaches the policy start (0 evals) within 96 evals: 71/332; median evals to catch up 48.0
+
+=== ISO: best so far / greedy start under this physics (ref0) ===
+  all          evals~  0.0/  0.0  greedy start 1.0000  policy start 1.0339  diff +3.39 pp [+2.63,+4.19]  policy start better 0.82
+  all          evals~ 16.0/ 16.0  greedy start 1.0094  policy start 1.0378  diff +2.84 pp [+2.09,+3.56]  policy start better 0.81
+  all          evals~ 32.0/ 32.0  greedy start 1.0174  policy start 1.0414  diff +2.41 pp [+1.81,+3.02]  policy start better 0.81
+  all          evals~ 48.0/ 48.0  greedy start 1.0244  policy start 1.0446  diff +2.01 pp [+1.42,+2.56]  policy start better 0.79
+  all          evals~ 64.0/ 64.0  greedy start 1.0301  policy start 1.0471  diff +1.70 pp [+1.18,+2.20]  policy start better 0.78
+  all          evals~ 80.0/ 80.0  greedy start 1.0352  policy start 1.0498  diff +1.46 pp [+1.00,+1.91]  policy start better 0.77
+  all          evals~ 96.0/ 96.0  greedy start 1.0395  policy start 1.0520  diff +1.25 pp [+0.80,+1.66]  policy start better 0.75
+  small        evals~  0.0/  0.0  greedy start 1.0000  policy start 1.0443  diff +4.43 pp [+3.28,+5.45]  policy start better 0.84
+  small        evals~ 96.0/ 96.0  greedy start 1.0511  policy start 1.0666  diff +1.56 pp [+0.94,+2.18]  policy start better 0.76
+  large        evals~  0.0/  0.0  greedy start 1.0000  policy start 1.0235  diff +2.35 pp [+1.67,+2.95]  policy start better 0.79
+  large        evals~ 96.0/ 96.0  greedy start 1.0279  policy start 1.0373  diff +0.94 pp [+0.61,+1.26]  policy start better 0.75
+  full_heldout evals~  0.0/  0.0  greedy start 1.0000  policy start 1.0372  diff +3.72 pp [+2.68,+4.79]  policy start better 0.81
+  full_heldout evals~ 96.0/ 96.0  greedy start 1.0361  policy start 1.0508  diff +1.48 pp [+0.93,+2.03]  policy start better 0.73
+  greedy start reaches the policy start (0 evals) within 96 evals: 167/332; median evals to catch up 32.0

@@ -1,0 +1,15 @@
+{
+ "window_epsg25830": [
+  500950,
+  4794900,
+  501250,
+  4795200
+ ],
+ "resampling": "BDSM, CDSM nearest (2.5 m -> 1 m); DEM bilinear (5 m -> 1 m); DSM = DEM + BDSM",
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.5693444444444444,
+ "canopy_fraction": 0.022333333333333334
+}

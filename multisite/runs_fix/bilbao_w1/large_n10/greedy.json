@@ -1,0 +1,61 @@
+{
+ "site": "bilbao_w1",
+ "tree": "large",
+ "n_trees": 10,
+ "hours": [
+  9,
+  16
+ ],
+ "method": "greedy",
+ "n_candidates": 28137,
+ "area_A_cells": 57969,
+ "area_B_cells": 39365,
+ "full_evaluations": 0,
+ "cool_A": 0.4480710687671947,
+ "cool_B": 0.6409582525511722,
+ "objective": 157874.40000000002,
+ "feasible_hillclimber_rule": true,
+ "positions": [
+  [
+   134,
+   135
+  ],
+  [
+   99,
+   154
+  ],
+  [
+   142,
+   139
+  ],
+  [
+   105,
+   166
+  ],
+  [
+   126,
+   141
+  ],
+  [
+   130,
+   121
+  ],
+  [
+   135,
+   155
+  ],
+  [
+   111,
+   177
+  ],
+  [
+   146,
+   153
+  ],
+  [
+   182,
+   97
+  ]
+ ],
+ "seconds": 20.48262071609497
+}

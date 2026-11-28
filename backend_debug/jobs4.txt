@@ -1,0 +1,4 @@
+bilbao_w2 g_tfloor12 --min-canopy 1.3 --trunk-floor 1.2
+bilbao_w2 c_tfloor12 --min-canopy 1.3 --trunk-floor 1.2 CPU
+bilbao_w2 g_mincan13 --min-canopy 1.3
+bilbao_w2 c_mincan13 --min-canopy 1.3 CPU

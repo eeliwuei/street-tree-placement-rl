@@ -1,0 +1,304 @@
+{
+ "city": "miami",
+ "label": "Miami (Little Havana)",
+ "lat": 25.77,
+ "lon": -80.2,
+ "epsg": 32617,
+ "window": [
+  579600,
+  2849700,
+  581100,
+  2851200
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Am",
+  "koppen_mode5km": "Am",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "USA_FL_Virginia.Key.997355_TMYx.2004-2018.zip",
+  "station_lat": 25.74021,
+  "station_lon": -80.1536,
+  "distance_km": 5.7,
+  "url": "https://climate.onebuilding.org/WMO_Region_4_North_and_Central_America/USA_United_States_of_America/FL_Florida/USA_FL_Virginia.Key.997355_TMYx.2004-2018.zip",
+  "period": "2004-2018"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 22,
+ "rejected": [
+  {
+   "x": 300,
+   "y": 1200,
+   "building": 0.075,
+   "water": 0.238,
+   "relief": 3.2,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 600,
+   "y": 600,
+   "building": 0.166,
+   "water": 0.262,
+   "relief": 1.4,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 1200,
+   "y": 600,
+   "building": 0.216,
+   "water": 0.238,
+   "relief": 6.1,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_miami_t0000_0300",
+   "role": "train",
+   "building": 0.29,
+   "canopy": 0.117,
+   "water": 0.0,
+   "relief": 0.6,
+   "real_height_share": 0.847,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_miami_t0000_0600",
+   "role": "train",
+   "building": 0.263,
+   "canopy": 0.136,
+   "water": 0.0,
+   "relief": 0.8,
+   "real_height_share": 0.951,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_miami_t0000_1200",
+   "role": "train",
+   "building": 0.231,
+   "canopy": 0.173,
+   "water": 0.107,
+   "relief": 1.2,
+   "real_height_share": 0.944,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_miami_t0300_0600",
+   "role": "train",
+   "building": 0.257,
+   "canopy": 0.174,
+   "water": 0.001,
+   "relief": 1.4,
+   "real_height_share": 0.992,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_miami_t0600_0000",
+   "role": "test",
+   "building": 0.268,
+   "canopy": 0.129,
+   "water": 0.0,
+   "relief": 1.4,
+   "real_height_share": 0.202,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_miami_t0600_0300",
+   "role": "test",
+   "building": 0.133,
+   "canopy": 0.14,
+   "water": 0.002,
+   "relief": 3.1,
+   "real_height_share": 0.937,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_miami_t0900_0000",
+   "role": "train",
+   "building": 0.368,
+   "canopy": 0.13,
+   "water": 0.0,
+   "relief": 1.9,
+   "real_height_share": 0.564,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_miami_t0900_0600",
+   "role": "train",
+   "building": 0.161,
+   "canopy": 0.073,
+   "water": 0.172,
+   "relief": 2.5,
+   "real_height_share": 0.966,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_miami_t0900_0900",
+   "role": "train",
+   "building": 0.2,
+   "canopy": 0.08,
+   "water": 0.0,
+   "relief": 3.6,
+   "real_height_share": 0.805,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_miami_t1200_0000",
+   "role": "train",
+   "building": 0.456,
+   "canopy": 0.083,
+   "water": 0.0,
+   "relief": 3.3,
+   "real_height_share": 0.704,
+   "flags": [],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-01-14"
+  ],
+  "google_covered": false,
+  "default_height_m": 9.5,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0243
+  },
+  "building_source_shares_window": {
+   "gba": 0.2318,
+   "ghsl": 0.0261,
+   "ov_floors": 0.0621,
+   "ov_height": 0.68
+  },
+  "worldcover_tiles": [
+   "N24W081"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N25_00_W081_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C11"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "miami",
+  "epsg": 32617,
+  "window": [
+   579600,
+   2849700,
+   581100,
+   2851200
+  ],
+  "overture": {
+   "n": 1214,
+   "bytes": 8071265
+  },
+  "gba": {
+   "n": 1231,
+   "bytes": 5976992
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C11"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "032023121"
+   ],
+   "dates": [],
+   "bytes": 5007595,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "0320231211"
+   ],
+   "dates": [
+    "2019-01-14"
+   ],
+   "bytes": 481933,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N24W081"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N25_00_W081_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 12,
+   "bytes": 12484663,
+   "subtypes": [
+    "human_made",
+    "ocean",
+    "river",
+    "water"
+   ],
+   "classes": [
+    "ocean",
+    "river",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 1
+  },
+  "fetch_seconds": 46.5
+ }
+}

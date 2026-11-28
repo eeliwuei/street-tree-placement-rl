@@ -1,0 +1,393 @@
+{
+ "city": "ahmedabad",
+ "label": "Ahmedabad (old city)",
+ "lat": 23.025,
+ "lon": 72.595,
+ "epsg": 32643,
+ "window": [
+  252900,
+  2547600,
+  254400,
+  2549100
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "BSh",
+  "koppen_mode5km": "BSh",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "IND_GJ_Ahmedabad.Intl.AP.426470_TMYx.2009-2023.zip",
+  "station_lat": 23.0766,
+  "station_lon": 72.6276,
+  "distance_km": 6.6,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/IND_India/GJ_Gujarat/IND_GJ_Ahmedabad.Intl.AP.426470_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 300,
+   "y": 600,
+   "building": 0.62,
+   "water": 0.0,
+   "relief": 1.0,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_ahmedabad_t0000_0300",
+   "role": "train",
+   "building": 0.527,
+   "canopy": 0.056,
+   "water": 0.0,
+   "relief": 2.2,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 55372,
+    "google_far_from_footprints_ratio": 0.2574,
+    "google_building_without_footprint": 0.3524,
+    "footprint_without_google_building": 0.2471,
+    "canopy_on_google_building": 0.4258,
+    "gap_filled_building_cells": 9750
+   }
+  },
+  {
+   "name": "g_ahmedabad_t0000_0600",
+   "role": "train",
+   "building": 0.51,
+   "canopy": 0.064,
+   "water": 0.0,
+   "relief": 2.2,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 53861,
+    "google_far_from_footprints_ratio": 0.1377,
+    "google_building_without_footprint": 0.3544,
+    "footprint_without_google_building": 0.247,
+    "canopy_on_google_building": 0.2376,
+    "gap_filled_building_cells": 5590
+   }
+  },
+  {
+   "name": "g_ahmedabad_t0000_1200",
+   "role": "train",
+   "building": 0.517,
+   "canopy": 0.059,
+   "water": 0.0,
+   "relief": 2.3,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 50807,
+    "google_far_from_footprints_ratio": 0.7082,
+    "google_building_without_footprint": 0.2351,
+    "footprint_without_google_building": 0.1735,
+    "canopy_on_google_building": 0.1473,
+    "gap_filled_building_cells": 19493
+   }
+  },
+  {
+   "name": "g_ahmedabad_t0300_0900",
+   "role": "train",
+   "building": 0.512,
+   "canopy": 0.047,
+   "water": 0.0,
+   "relief": 0.7,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 52234,
+    "google_far_from_footprints_ratio": 0.1685,
+    "google_building_without_footprint": 0.3588,
+    "footprint_without_google_building": 0.2728,
+    "canopy_on_google_building": 0.2957,
+    "gap_filled_building_cells": 6642
+   }
+  },
+  {
+   "name": "g_ahmedabad_t0300_1200",
+   "role": "test",
+   "building": 0.525,
+   "canopy": 0.078,
+   "water": 0.0,
+   "relief": 2.1,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 52763,
+    "google_far_from_footprints_ratio": 0.1948,
+    "google_building_without_footprint": 0.3566,
+    "footprint_without_google_building": 0.2824,
+    "canopy_on_google_building": 0.3458,
+    "gap_filled_building_cells": 7712
+   }
+  },
+  {
+   "name": "g_ahmedabad_t0600_0600",
+   "role": "test",
+   "building": 0.524,
+   "canopy": 0.076,
+   "water": 0.0,
+   "relief": 2.2,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 48463,
+    "google_far_from_footprints_ratio": 0.2771,
+    "google_building_without_footprint": 0.2878,
+    "footprint_without_google_building": 0.2704,
+    "canopy_on_google_building": 0.1881,
+    "gap_filled_building_cells": 10264
+   }
+  },
+  {
+   "name": "g_ahmedabad_t0600_0900",
+   "role": "train",
+   "building": 0.52,
+   "canopy": 0.057,
+   "water": 0.0,
+   "relief": 1.5,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "canopy_on_probable_roofs",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 59166,
+    "google_far_from_footprints_ratio": 0.1996,
+    "google_building_without_footprint": 0.3596,
+    "footprint_without_google_building": 0.1916,
+    "canopy_on_google_building": 0.3502,
+    "gap_filled_building_cells": 7800
+   }
+  },
+  {
+   "name": "g_ahmedabad_t0900_0300",
+   "role": "train",
+   "building": 0.258,
+   "canopy": 0.184,
+   "water": 0.0,
+   "relief": 3.1,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 23702,
+    "google_far_from_footprints_ratio": 0.3267,
+    "google_building_without_footprint": 0.2548,
+    "footprint_without_google_building": 0.2906,
+    "canopy_on_google_building": 0.0309,
+    "gap_filled_building_cells": 6131
+   }
+  },
+  {
+   "name": "g_ahmedabad_t0900_0900",
+   "role": "train",
+   "building": 0.493,
+   "canopy": 0.076,
+   "water": 0.0,
+   "relief": 3.3,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 47422,
+    "google_far_from_footprints_ratio": 0.765,
+    "google_building_without_footprint": 0.2142,
+    "footprint_without_google_building": 0.1654,
+    "canopy_on_google_building": 0.0843,
+    "gap_filled_building_cells": 19351
+   }
+  },
+  {
+   "name": "g_ahmedabad_t1200_0300",
+   "role": "train",
+   "building": 0.135,
+   "canopy": 0.09,
+   "water": 0.0,
+   "relief": 1.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 9213,
+    "google_far_from_footprints_ratio": 0.4352,
+    "google_building_without_footprint": 0.2079,
+    "footprint_without_google_building": 0.465,
+    "canopy_on_google_building": 0.0359,
+    "gap_filled_building_cells": 4136
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2020-03-12",
+   "2020-03-17"
+  ],
+  "google_covered": true,
+  "default_height_m": 6.75,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": true,
+   "ratio": 0.3245,
+   "components": 1194,
+   "source": "google_presence",
+   "added_cells": 233376
+  },
+  "building_source_shares_window": {
+   "gba": 0.0054,
+   "ghsl": 0.0005,
+   "google": 0.7491,
+   "google_fill": 0.245
+  },
+  "worldcover_tiles": [
+   "N21E072"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N23_00_E072_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C25"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "ahmedabad",
+  "epsg": 32643,
+  "window": [
+   252900,
+   2547600,
+   254400,
+   2549100
+  ],
+  "overture": {
+   "n": 9395,
+   "bytes": 4481554
+  },
+  "gba": {
+   "n": 19032,
+   "bytes": 9532843
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/395ec_2023_06_30/tile_Ycaec9i7AbY.tif",
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/395ec_2023_06_30/tile_hkq7zZNNvH8.tif"
+   ],
+   "year": 2023,
+   "bytes": 17276641,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R7_C25"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "123122331"
+   ],
+   "dates": [],
+   "bytes": 11529933,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1231223310"
+   ],
+   "dates": [
+    "2020-03-12",
+    "2020-03-17"
+   ],
+   "bytes": 701553,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N21E072"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N23_00_E072_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 1,
+   "bytes": 10872053,
+   "subtypes": [
+    "river"
+   ],
+   "classes": [
+    "river"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 52.7
+ }
+}

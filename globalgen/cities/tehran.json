@@ -1,0 +1,294 @@
+{
+ "city": "tehran",
+ "label": "Tehran (central)",
+ "lat": 35.7,
+ "lon": 51.41,
+ "epsg": 32639,
+ "window": [
+  536400,
+  3950100,
+  537900,
+  3951600
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "BSk",
+  "koppen_mode5km": "BSk",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "IRN_TE_Tehran-Mehrabad.Intl.AP.407540_TMYx.2009-2023.zip",
+  "station_lat": 35.689,
+  "station_lon": 51.313,
+  "distance_km": 8.8,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/IRN_Iran/TE_Tehran/IRN_TE_Tehran-Mehrabad.Intl.AP.407540_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g_tehran_t0000_0300",
+   "role": "train",
+   "building": 0.278,
+   "canopy": 0.082,
+   "water": 0.0,
+   "relief": 9.7,
+   "real_height_share": 0.059,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_tehran_t0000_0600",
+   "role": "train",
+   "building": 0.286,
+   "canopy": 0.097,
+   "water": 0.0,
+   "relief": 12.1,
+   "real_height_share": 0.263,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_tehran_t0000_1200",
+   "role": "train",
+   "building": 0.318,
+   "canopy": 0.106,
+   "water": 0.0,
+   "relief": 9.9,
+   "real_height_share": 0.207,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_tehran_t0300_0900",
+   "role": "train",
+   "building": 0.372,
+   "canopy": 0.105,
+   "water": 0.0,
+   "relief": 12.8,
+   "real_height_share": 0.112,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_tehran_t0600_0300",
+   "role": "test",
+   "building": 0.348,
+   "canopy": 0.129,
+   "water": 0.01,
+   "relief": 9.9,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_tehran_t0600_0900",
+   "role": "test",
+   "building": 0.231,
+   "canopy": 0.254,
+   "water": 0.003,
+   "relief": 11.3,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_tehran_t0900_0300",
+   "role": "train",
+   "building": 0.127,
+   "canopy": 0.524,
+   "water": 0.045,
+   "relief": 6.7,
+   "real_height_share": 0.125,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_tehran_t0900_0900",
+   "role": "train",
+   "building": 0.425,
+   "canopy": 0.062,
+   "water": 0.0,
+   "relief": 7.8,
+   "real_height_share": 0.06,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_tehran_t0900_1200",
+   "role": "train",
+   "building": 0.331,
+   "canopy": 0.091,
+   "water": 0.0,
+   "relief": 7.5,
+   "real_height_share": 0.019,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_tehran_t1200_0300",
+   "role": "train",
+   "building": 0.157,
+   "canopy": 0.485,
+   "water": 0.004,
+   "relief": 8.4,
+   "real_height_share": 0.056,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-09-06"
+  ],
+  "google_covered": false,
+  "default_height_m": 8.669134140014648,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.1371
+  },
+  "building_source_shares_window": {
+   "gba": 0.8918,
+   "ghsl": 0.0162,
+   "ov_floors": 0.0553,
+   "ov_height": 0.0367
+  },
+  "worldcover_tiles": [
+   "N33E051"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N35_00_E051_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C23"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "tehran",
+  "epsg": 32639,
+  "window": [
+   536400,
+   3950100,
+   537900,
+   3951600
+  ],
+  "overture": {
+   "n": 1910,
+   "bytes": 17665522
+  },
+  "gba": {
+   "n": 2038,
+   "bytes": 3937654
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C23"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "123003003"
+   ],
+   "dates": [],
+   "bytes": 3363726,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1230030032"
+   ],
+   "dates": [
+    "2019-09-06"
+   ],
+   "bytes": 449884,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N33E051"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N35_00_E051_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 19,
+   "bytes": 12001322,
+   "subtypes": [
+    "human_made",
+    "pond",
+    "reservoir",
+    "water"
+   ],
+   "classes": [
+    "basin",
+    "pond",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 38.3
+ }
+}

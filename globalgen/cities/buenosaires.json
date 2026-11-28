@@ -1,0 +1,380 @@
+{
+ "city": "buenosaires",
+ "label": "Buenos Aires (Balvanera)",
+ "lat": -34.6,
+ "lon": -58.4,
+ "epsg": 32721,
+ "window": [
+  370800,
+  6169800,
+  372300,
+  6171300
+ ],
+ "seed": 42,
+ "heldout_city": true,
+ "koppen": {
+  "koppen": "Cfa",
+  "koppen_mode5km": "Cfa",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "ARG_BA_Buenos.Aires-Newbery.Intl.AP.875820_TMYx.2004-2018.zip",
+  "station_lat": -34.559,
+  "station_lon": -58.416,
+  "distance_km": 4.8,
+  "url": "https://climate.onebuilding.org/WMO_Region_3_South_America/ARG_Argentina/BA_Buenos_Aires/ARG_BA_Buenos.Aires-Newbery.Intl.AP.875820_TMYx.2004-2018.zip",
+  "period": "2004-2018"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g_buenosaires_t0000_0300",
+   "role": "test",
+   "building": 0.469,
+   "canopy": 0.026,
+   "water": 0.0,
+   "relief": 2.8,
+   "real_height_share": 0.012,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 47555,
+    "google_far_from_footprints_ratio": 0.1487,
+    "google_building_without_footprint": 0.313,
+    "footprint_without_google_building": 0.227,
+    "canopy_on_google_building": 0.0915,
+    "gap_filled_building_cells": 5471
+   }
+  },
+  {
+   "name": "g_buenosaires_t0000_0600",
+   "role": "test",
+   "building": 0.385,
+   "canopy": 0.049,
+   "water": 0.0,
+   "relief": 2.3,
+   "real_height_share": 0.085,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 37687,
+    "google_far_from_footprints_ratio": 0.2251,
+    "google_building_without_footprint": 0.3127,
+    "footprint_without_google_building": 0.2548,
+    "canopy_on_google_building": 0.0475,
+    "gap_filled_building_cells": 6388
+   }
+  },
+  {
+   "name": "g_buenosaires_t0000_1200",
+   "role": "test",
+   "building": 0.412,
+   "canopy": 0.034,
+   "water": 0.0,
+   "relief": 9.5,
+   "real_height_share": 0.079,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 41711,
+    "google_far_from_footprints_ratio": 0.4591,
+    "google_building_without_footprint": 0.2855,
+    "footprint_without_google_building": 0.1958,
+    "canopy_on_google_building": 0.0741,
+    "gap_filled_building_cells": 11660
+   }
+  },
+  {
+   "name": "g_buenosaires_t0300_0900",
+   "role": "test",
+   "building": 0.409,
+   "canopy": 0.066,
+   "water": 0.0,
+   "relief": 5.8,
+   "real_height_share": 0.055,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 40380,
+    "google_far_from_footprints_ratio": 0.7972,
+    "google_building_without_footprint": 0.245,
+    "footprint_without_google_building": 0.172,
+    "canopy_on_google_building": 0.0548,
+    "gap_filled_building_cells": 16334
+   }
+  },
+  {
+   "name": "g_buenosaires_t0600_0300",
+   "role": "test",
+   "building": 0.515,
+   "canopy": 0.029,
+   "water": 0.0,
+   "relief": 2.9,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 57276,
+    "google_far_from_footprints_ratio": 0.2487,
+    "google_building_without_footprint": 0.3051,
+    "footprint_without_google_building": 0.1413,
+    "canopy_on_google_building": 0.0944,
+    "gap_filled_building_cells": 9232
+   }
+  },
+  {
+   "name": "g_buenosaires_t0600_0900",
+   "role": "test",
+   "building": 0.425,
+   "canopy": 0.071,
+   "water": 0.0,
+   "relief": 13.0,
+   "real_height_share": 0.037,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 44641,
+    "google_far_from_footprints_ratio": 0.378,
+    "google_building_without_footprint": 0.3366,
+    "footprint_without_google_building": 0.2259,
+    "canopy_on_google_building": 0.079,
+    "gap_filled_building_cells": 10495
+   }
+  },
+  {
+   "name": "g_buenosaires_t0900_0300",
+   "role": "test",
+   "building": 0.516,
+   "canopy": 0.055,
+   "water": 0.0,
+   "relief": 5.8,
+   "real_height_share": 0.129,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 54112,
+    "google_far_from_footprints_ratio": 0.2716,
+    "google_building_without_footprint": 0.2856,
+    "footprint_without_google_building": 0.1671,
+    "canopy_on_google_building": 0.0983,
+    "gap_filled_building_cells": 9912
+   }
+  },
+  {
+   "name": "g_buenosaires_t0900_0900",
+   "role": "test",
+   "building": 0.45,
+   "canopy": 0.05,
+   "water": 0.0,
+   "relief": 7.8,
+   "real_height_share": 0.145,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 44009,
+    "google_far_from_footprints_ratio": 0.2973,
+    "google_building_without_footprint": 0.2997,
+    "footprint_without_google_building": 0.2397,
+    "canopy_on_google_building": 0.0586,
+    "gap_filled_building_cells": 9290
+   }
+  },
+  {
+   "name": "g_buenosaires_t0900_1200",
+   "role": "test",
+   "building": 0.43,
+   "canopy": 0.045,
+   "water": 0.0,
+   "relief": 6.1,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 42022,
+    "google_far_from_footprints_ratio": 0.2896,
+    "google_building_without_footprint": 0.3604,
+    "footprint_without_google_building": 0.3083,
+    "canopy_on_google_building": 0.1329,
+    "gap_filled_building_cells": 8727
+   }
+  },
+  {
+   "name": "g_buenosaires_t1200_0300",
+   "role": "test",
+   "building": 0.541,
+   "canopy": 0.044,
+   "water": 0.0,
+   "relief": 5.0,
+   "real_height_share": 0.117,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 53182,
+    "google_far_from_footprints_ratio": 0.2344,
+    "google_building_without_footprint": 0.2436,
+    "footprint_without_google_building": 0.1744,
+    "canopy_on_google_building": 0.0556,
+    "gap_filled_building_cells": 9251
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-08-06"
+  ],
+  "google_covered": true,
+  "default_height_m": 15.6875,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": true,
+   "ratio": 0.295,
+   "components": 1369,
+   "source": "google_presence",
+   "added_cells": 229300
+  },
+  "building_source_shares_window": {
+   "gba": 0.0025,
+   "ghsl": 0.0001,
+   "google": 0.6729,
+   "google_fill": 0.2278,
+   "ov_floors": 0.0967
+  },
+  "worldcover_tiles": [
+   "S36W060"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S35_00_W059_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R14_C13"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "buenosaires",
+  "epsg": 32721,
+  "window": [
+   370800,
+   6169800,
+   372300,
+   6171300
+  ],
+  "overture": {
+   "n": 7046,
+   "bytes": 18749565
+  },
+  "gba": {
+   "n": 8941,
+   "bytes": 10649796
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/95a34_2023_06_30/tile_ILqAHpqaOfQ.tif",
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/95bcc_2023_06_30/tile_RKrNd_f92oE.tif"
+   ],
+   "year": 2023,
+   "bytes": 27389567,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R14_C13"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "210321300"
+   ],
+   "dates": [],
+   "bytes": 12612297,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "2103213001",
+    "2103213003"
+   ],
+   "dates": [
+    "2019-08-06"
+   ],
+   "bytes": 454778,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "S36W060"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_S35_00_W059_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 2,
+   "bytes": 33148165,
+   "subtypes": [
+    "ocean",
+    "river"
+   ],
+   "classes": [
+    "ocean",
+    "river"
+   ],
+   "ocean_polygons": 1
+  },
+  "fetch_seconds": 91.0
+ }
+}

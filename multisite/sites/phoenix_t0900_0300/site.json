@@ -1,0 +1,43 @@
+{
+ "generator": "citygen",
+ "city": "phoenix",
+ "role": "train",
+ "epsg": 32612,
+ "window": [
+  400500,
+  3701700,
+  400800,
+  3702000
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.38133333333333336,
+ "canopy_fraction": 0.20844444444444443,
+ "water_fraction": 0.005211111111111111,
+ "water_cells": 469,
+ "bridge_cells": 0,
+ "relief_m": 4.27960205078125,
+ "osm_footprint_fraction": 0.3523,
+ "dtm_nodata_fraction_before_fill": 0.2967888888888889,
+ "lidar": "USGS 3DEP LiDAR point cloud (EPT, AWS Open Data usgs-lidar-public), gridded to 1 m",
+ "lidar_licence": "Public domain (USGS 3DEP, U.S. Government work; AWS Open Data bucket usgs-lidar-public, no account)",
+ "footprints": "OpenStreetMap via Overpass API (ODbL 1.0)",
+ "epw": "USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMYx.2009-2023.epw",
+ "rule": "points reprojected EPSG:3857 -> site EPSG; noise (7, 18) and wire classes (13-16) dropped; DSM = max of first returns per 1 m cell (isolated 1-cell spikes > 3 m above all 8 neighbours lowered to the neighbour max; empty cells IDW-filled); DTM = mean of ground (class 2) points per 1 m cell, gaps filled (IDW); nDSM = DSM - DTM; vegetation test: LiDAR vegetation classes 3/4/5 if the project has them, else multi-return share >= multi_ratio if it has return numbers, else (this project) share of ground-class points among all points in a 3x3 window >= gnd_ratio (laser reaches the ground through canopy, not through roofs / carports); the test mask is 3x3-opened (removes wires, wall edges) and holes < 30 cells are filled; building = OSM footprint (+ 1 m edge ring with nDSM >= 2 m) plus LiDAR-only structures (failing the vegetation test, nDSM >= 2.5 m, outside OSM footprints, 3x3 opened, >= min_struct cells: buildings missing in OSM, carports, shade roofs; DSM kept); outside buildings cells > max_tree_h, or > 15 m within 3 m of a > 15 m building, are building (facades), not vegetation; nDSM >= 2 m AND vegetation test = vegetation (CDSM = nDSM, DSM = DTM; patches < veg_min_cells dropped); OSM bridges and LiDAR bridge deck (17) = ground; elsewhere DSM = DTM",
+ "edge_m": 1,
+ "veg_min_cells": 4,
+ "bridge_halfwidth_m": 5.0,
+ "lidar_project": "AZ_MaricopaPinal_1_2020",
+ "lidar_dates": [
+  "2020-11-20",
+  "2020-11-25"
+ ],
+ "points_per_m2": 25.62526666666667,
+ "dsm_nodata_fraction_before_fill": 0.0033666666666666667,
+ "lidar_only_structure_cells": 2334,
+ "vegetation_filter": "ground-point share (class 2 / all, 3x3) >= 0.05, opened 3x3, holes < 30 cells filled",
+ "min_struct_cells": 30,
+ "max_tree_h": 30.0
+}

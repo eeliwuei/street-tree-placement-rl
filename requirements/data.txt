@@ -1,0 +1,17 @@
+# Data environments: open-data blocks (TREE_RL_PY_GLOBAL), LiDAR gridding (TREE_RL_PY_LIDAR) and the
+# canopy correction (TREE_RL_PY_CANOPY). Versions are those of the global data build (globalgen/README.md).
+numpy==2.5.5
+scipy==1.18.1
+rasterio==1.5.2
+pyproj==3.8.0
+shapely==2.2.0
+pyarrow==26.0.1     # anonymous S3 parquet reads (Overture, GlobalBuildingAtlas)
+matplotlib==3.11.2  # quick-look figures
+# LiDAR point clouds (USGS 3DEP EPT): citygen Phoenix, globalgen/canopy_fix/truth.py
+laspy[lazrs]
+# canopy correction
+torch
+torchvision         # ResNet-34 ImageNet weights
+segmentation-models-pytorch
+xgboost
+# physics checks and the open-data versus LiDAR test run multisite/site_problem.py: use requirements/solweig.txt

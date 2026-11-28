@@ -1,0 +1,9 @@
+{
+ "members": [
+  "unet_v2",
+  "xgb"
+ ],
+ "height_from": "unet_v2",
+ "prob_t": 0.3,
+ "val_iou": 0.49833683037881277
+}

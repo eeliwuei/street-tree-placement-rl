@@ -1,0 +1,367 @@
+{
+ "city": "bogota",
+ "label": "Bogotá (Teusaquillo / Chapinero)",
+ "lat": 4.63,
+ "lon": -74.07,
+ "epsg": 32618,
+ "window": [
+  602400,
+  511200,
+  603900,
+  512700
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Cfb",
+  "koppen_mode5km": "Cfb",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "COL_CUN_Bogota-Eldorado.Intl.AP.802220_TMYx.2009-2023.zip",
+  "station_lat": 4.702,
+  "station_lon": -74.147,
+  "distance_km": 11.7,
+  "url": "https://climate.onebuilding.org/WMO_Region_3_South_America/COL_Colombia/CUN_Cundinamarca/COL_CUN_Bogota-Eldorado.Intl.AP.802220_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 24,
+ "rejected": [
+  {
+   "x": 900,
+   "y": 1200,
+   "building": 0.618,
+   "water": 0.0,
+   "relief": 10.7,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g3_bogota_t0000_0300",
+   "role": "train",
+   "building": 0.399,
+   "canopy": 0.241,
+   "water": 0.0,
+   "relief": 6.0,
+   "real_height_share": 0.216,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 39930,
+    "google_far_from_footprints_ratio": 0.0631,
+    "google_building_without_footprint": 0.3263,
+    "footprint_without_google_building": 0.2529,
+    "canopy_on_google_building": 0.0874
+   }
+  },
+  {
+   "name": "g3_bogota_t0000_0600",
+   "role": "train",
+   "building": 0.413,
+   "canopy": 0.2,
+   "water": 0.0,
+   "relief": 4.9,
+   "real_height_share": 0.139,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 43825,
+    "google_far_from_footprints_ratio": 0.0706,
+    "google_building_without_footprint": 0.3354,
+    "footprint_without_google_building": 0.2204,
+    "canopy_on_google_building": 0.0986
+   }
+  },
+  {
+   "name": "g3_bogota_t0000_1200",
+   "role": "train",
+   "building": 0.434,
+   "canopy": 0.134,
+   "water": 0.0,
+   "relief": 3.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 40307,
+    "google_far_from_footprints_ratio": 0.0324,
+    "google_building_without_footprint": 0.2701,
+    "footprint_without_google_building": 0.2617,
+    "canopy_on_google_building": 0.0651
+   }
+  },
+  {
+   "name": "g3_bogota_t0300_0600",
+   "role": "train",
+   "building": 0.4,
+   "canopy": 0.209,
+   "water": 0.0,
+   "relief": 6.2,
+   "real_height_share": 0.409,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 35902,
+    "google_far_from_footprints_ratio": 0.0427,
+    "google_building_without_footprint": 0.2471,
+    "footprint_without_google_building": 0.2498,
+    "canopy_on_google_building": 0.039
+   }
+  },
+  {
+   "name": "g3_bogota_t0300_0900",
+   "role": "test",
+   "building": 0.459,
+   "canopy": 0.09,
+   "water": 0.0,
+   "relief": 6.1,
+   "real_height_share": 0.278,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 45458,
+    "google_far_from_footprints_ratio": 0.0458,
+    "google_building_without_footprint": 0.2579,
+    "footprint_without_google_building": 0.1851,
+    "canopy_on_google_building": 0.0789
+   }
+  },
+  {
+   "name": "g3_bogota_t0600_0300",
+   "role": "test",
+   "building": 0.504,
+   "canopy": 0.234,
+   "water": 0.0,
+   "relief": 9.5,
+   "real_height_share": 0.204,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 39775,
+    "google_far_from_footprints_ratio": 0.0497,
+    "google_building_without_footprint": 0.2333,
+    "footprint_without_google_building": 0.3273,
+    "canopy_on_google_building": 0.0562
+   }
+  },
+  {
+   "name": "g3_bogota_t0600_0600",
+   "role": "train",
+   "building": 0.428,
+   "canopy": 0.204,
+   "water": 0.0,
+   "relief": 8.5,
+   "real_height_share": 0.556,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 35828,
+    "google_far_from_footprints_ratio": 0.044,
+    "google_building_without_footprint": 0.2474,
+    "footprint_without_google_building": 0.3014,
+    "canopy_on_google_building": 0.0438
+   }
+  },
+  {
+   "name": "g3_bogota_t0900_0000",
+   "role": "train",
+   "building": 0.314,
+   "canopy": 0.213,
+   "water": 0.0,
+   "relief": 12.3,
+   "real_height_share": 0.181,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 27893,
+    "google_far_from_footprints_ratio": 0.1361,
+    "google_building_without_footprint": 0.3978,
+    "footprint_without_google_building": 0.4071,
+    "canopy_on_google_building": 0.065
+   }
+  },
+  {
+   "name": "g3_bogota_t0900_0600",
+   "role": "train",
+   "building": 0.455,
+   "canopy": 0.097,
+   "water": 0.0,
+   "relief": 15.4,
+   "real_height_share": 0.194,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 22367,
+    "google_far_from_footprints_ratio": 0.0262,
+    "google_building_without_footprint": 0.1715,
+    "footprint_without_google_building": 0.5489,
+    "canopy_on_google_building": 0.0306
+   }
+  },
+  {
+   "name": "g3_bogota_t1200_0300",
+   "role": "train",
+   "building": 0.444,
+   "canopy": 0.176,
+   "water": 0.0,
+   "relief": 22.3,
+   "real_height_share": 0.663,
+   "flags": [],
+   "google_qc": {
+    "google_building_cells": 29322,
+    "google_far_from_footprints_ratio": 0.0351,
+    "google_building_without_footprint": 0.1975,
+    "footprint_without_google_building": 0.4234,
+    "canopy_on_google_building": 0.0465
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/bogota_32618_602400_511200_603900_512700/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2016-01-19"
+  ],
+  "google_covered": true,
+  "default_height_m": 7.989799499511719,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0514,
+   "components": 524
+  },
+  "building_source_shares_window": {
+   "gba": 0.0042,
+   "ghsl": 0.0008,
+   "google": 0.7573,
+   "ov_floors": 0.1895,
+   "ov_height": 0.0482
+  },
+  "worldcover_tiles": [
+   "N03W075"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N04_00_W075_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C11"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "bogota",
+  "epsg": 32618,
+  "window": [
+   602400,
+   511200,
+   603900,
+   512700
+  ],
+  "overture": {
+   "n": 9656,
+   "bytes": 6409944
+  },
+  "gba": {
+   "n": 7095,
+   "bytes": 5851196
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/8e3fc_2023_06_30/tile_7dDXXyrrE0Y.tif"
+   ],
+   "year": 2023,
+   "bytes": 15287556,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R9_C11"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "032232112"
+   ],
+   "dates": [],
+   "bytes": 12790304,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "0322321121"
+   ],
+   "dates": [
+    "2016-01-19"
+   ],
+   "bytes": 446168,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N03W075"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N04_00_W075_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 0,
+   "bytes": 9894909,
+   "subtypes": [],
+   "classes": [],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 57.3
+ }
+}

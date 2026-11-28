@@ -1,0 +1,297 @@
+{
+ "city": "london",
+ "label": "London (Clerkenwell / Islington)",
+ "lat": 51.525,
+ "lon": -0.1,
+ "epsg": 32630,
+ "window": [
+  700500,
+  5711400,
+  702000,
+  5712900
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Cfb",
+  "koppen_mode5km": "Cfb",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "GBR_ENG_London.Wea.Ctr-St.James.Park.037700_TMYx.2004-2018.zip",
+  "station_lat": 51.5,
+  "station_lon": -0.117,
+  "distance_km": 3.0,
+  "url": "https://climate.onebuilding.org/WMO_Region_6_Europe/GBR_United_Kingdom/ENG_England/GBR_ENG_London.Wea.Ctr-St.James.Park.037700_TMYx.2004-2018.zip",
+  "period": "2004-2018"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 23,
+ "rejected": [
+  {
+   "x": 0,
+   "y": 0,
+   "building": 0.605,
+   "water": 0.0,
+   "relief": 12.1,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 300,
+   "y": 0,
+   "building": 0.633,
+   "water": 0.0,
+   "relief": 5.1,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_london_t0000_0600",
+   "role": "train",
+   "building": 0.363,
+   "canopy": 0.16,
+   "water": 0.0,
+   "relief": 3.9,
+   "real_height_share": 0.658,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_london_t0000_0900",
+   "role": "train",
+   "building": 0.309,
+   "canopy": 0.203,
+   "water": 0.0,
+   "relief": 7.2,
+   "real_height_share": 0.992,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_london_t0300_0300",
+   "role": "train",
+   "building": 0.557,
+   "canopy": 0.059,
+   "water": 0.0,
+   "relief": 3.4,
+   "real_height_share": 0.557,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_london_t0300_1200",
+   "role": "train",
+   "building": 0.366,
+   "canopy": 0.124,
+   "water": 0.0,
+   "relief": 8.3,
+   "real_height_share": 0.547,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_london_t0600_0600",
+   "role": "test",
+   "building": 0.491,
+   "canopy": 0.051,
+   "water": 0.0,
+   "relief": 1.5,
+   "real_height_share": 0.328,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_london_t0600_0900",
+   "role": "test",
+   "building": 0.305,
+   "canopy": 0.203,
+   "water": 0.0,
+   "relief": 2.7,
+   "real_height_share": 0.439,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_london_t0900_0300",
+   "role": "train",
+   "building": 0.468,
+   "canopy": 0.071,
+   "water": 0.0,
+   "relief": 3.8,
+   "real_height_share": 0.908,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_london_t0900_0900",
+   "role": "train",
+   "building": 0.359,
+   "canopy": 0.159,
+   "water": 0.0,
+   "relief": 2.1,
+   "real_height_share": 0.798,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_london_t0900_1200",
+   "role": "train",
+   "building": 0.385,
+   "canopy": 0.059,
+   "water": 0.01,
+   "relief": 1.3,
+   "real_height_share": 0.641,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_london_t1200_0300",
+   "role": "train",
+   "building": 0.468,
+   "canopy": 0.014,
+   "water": 0.0,
+   "relief": 10.5,
+   "real_height_share": 0.588,
+   "flags": [],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-09-15"
+  ],
+  "google_covered": false,
+  "default_height_m": 12.0,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0053
+  },
+  "building_source_shares_window": {
+   "gba": 0.3633,
+   "ghsl": 0.0027,
+   "ov_floors": 0.3302,
+   "ov_height": 0.3037
+  },
+  "worldcover_tiles": [
+   "N51W003"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N51_00_W001_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R3_C19"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "london",
+  "epsg": 32630,
+  "window": [
+   700500,
+   5711400,
+   702000,
+   5712900
+  ],
+  "overture": {
+   "n": 3505,
+   "bytes": 4734623
+  },
+  "gba": {
+   "n": 3274,
+   "bytes": 20004625
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R3_C19"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "031313131"
+   ],
+   "dates": [],
+   "bytes": 13894670,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "0313131311"
+   ],
+   "dates": [
+    "2019-09-15"
+   ],
+   "bytes": 592535,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N51W003"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N51_00_W001_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 10,
+   "bytes": 19130697,
+   "subtypes": [
+    "canal",
+    "physical",
+    "pond",
+    "water"
+   ],
+   "classes": [
+    "canal",
+    "pond",
+    "sea",
+    "water"
+   ],
+   "ocean_polygons": 1
+  },
+  "fetch_seconds": 43.0
+ }
+}

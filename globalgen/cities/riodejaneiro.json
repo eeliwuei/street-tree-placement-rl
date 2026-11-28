@@ -1,0 +1,435 @@
+{
+ "city": "riodejaneiro",
+ "label": "Rio de Janeiro (Tijuca)",
+ "lat": -22.925,
+ "lon": -43.23,
+ "epsg": 32723,
+ "window": [
+  680700,
+  7462800,
+  682200,
+  7464300
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Am",
+  "koppen_mode5km": "Am",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "BRA_RJ_Rio.de.Janeiro-Santos.Dumont.AP.837550_TMYx.2009-2023.zip",
+  "station_lat": -22.91,
+  "station_lon": -43.163,
+  "distance_km": 7.1,
+  "url": "https://climate.onebuilding.org/WMO_Region_3_South_America/BRA_Brazil/RJ_Rio_de_Janeiro/BRA_RJ_Rio.de.Janeiro-Santos.Dumont.AP.837550_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 17,
+ "rejected": [
+  {
+   "x": 300,
+   "y": 0,
+   "building": 0.323,
+   "water": 0.003,
+   "relief": 57.1,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 600,
+   "y": 0,
+   "building": 0.074,
+   "water": 0.0,
+   "relief": 114.3,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 600,
+   "y": 300,
+   "building": 0.329,
+   "water": 0.0,
+   "relief": 55.7,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 900,
+   "y": 0,
+   "building": 0.121,
+   "water": 0.0,
+   "relief": 125.6,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 900,
+   "y": 300,
+   "building": 0.315,
+   "water": 0.0,
+   "relief": 96.7,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 1200,
+   "y": 0,
+   "building": 0.05,
+   "water": 0.0,
+   "relief": 149.0,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 1200,
+   "y": 300,
+   "building": 0.191,
+   "water": 0.0,
+   "relief": 151.6,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 1200,
+   "y": 600,
+   "building": 0.314,
+   "water": 0.0,
+   "relief": 70.7,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_riodejaneiro_t0000_0000",
+   "role": "train",
+   "building": 0.287,
+   "canopy": 0.266,
+   "water": 0.0,
+   "relief": 22.5,
+   "real_height_share": 0.149,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 25744,
+    "google_far_from_footprints_ratio": 0.1036,
+    "google_building_without_footprint": 0.3605,
+    "footprint_without_google_building": 0.3634,
+    "canopy_on_google_building": 0.0439
+   }
+  },
+  {
+   "name": "g_riodejaneiro_t0000_0300",
+   "role": "train",
+   "building": 0.398,
+   "canopy": 0.067,
+   "water": 0.001,
+   "relief": 15.1,
+   "real_height_share": 0.017,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 40361,
+    "google_far_from_footprints_ratio": 0.0857,
+    "google_building_without_footprint": 0.3975,
+    "footprint_without_google_building": 0.3216,
+    "canopy_on_google_building": 0.1747
+   }
+  },
+  {
+   "name": "g_riodejaneiro_t0000_0900",
+   "role": "train",
+   "building": 0.363,
+   "canopy": 0.079,
+   "water": 0.0,
+   "relief": 2.5,
+   "real_height_share": 0.096,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 30418,
+    "google_far_from_footprints_ratio": 0.0671,
+    "google_building_without_footprint": 0.3009,
+    "footprint_without_google_building": 0.3519,
+    "canopy_on_google_building": 0.1269
+   }
+  },
+  {
+   "name": "g_riodejaneiro_t0000_1200",
+   "role": "train",
+   "building": 0.421,
+   "canopy": 0.045,
+   "water": 0.001,
+   "relief": 4.9,
+   "real_height_share": 0.201,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 35932,
+    "google_far_from_footprints_ratio": 0.0966,
+    "google_building_without_footprint": 0.3547,
+    "footprint_without_google_building": 0.3894,
+    "canopy_on_google_building": 0.1782
+   }
+  },
+  {
+   "name": "g_riodejaneiro_t0300_0300",
+   "role": "test",
+   "building": 0.362,
+   "canopy": 0.122,
+   "water": 0.002,
+   "relief": 23.9,
+   "real_height_share": 0.036,
+   "flags": [
+    "many_buildings_missing_in_footprints",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 40891,
+    "google_far_from_footprints_ratio": 0.1592,
+    "google_building_without_footprint": 0.4201,
+    "footprint_without_google_building": 0.2967,
+    "canopy_on_google_building": 0.1903
+   }
+  },
+  {
+   "name": "g_riodejaneiro_t0300_0600",
+   "role": "test",
+   "building": 0.345,
+   "canopy": 0.13,
+   "water": 0.003,
+   "relief": 5.8,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 34877,
+    "google_far_from_footprints_ratio": 0.0647,
+    "google_building_without_footprint": 0.3803,
+    "footprint_without_google_building": 0.3331,
+    "canopy_on_google_building": 0.1231
+   }
+  },
+  {
+   "name": "g_riodejaneiro_t0600_0600",
+   "role": "train",
+   "building": 0.392,
+   "canopy": 0.114,
+   "water": 0.0,
+   "relief": 11.9,
+   "real_height_share": 0.006,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 38639,
+    "google_far_from_footprints_ratio": 0.0976,
+    "google_building_without_footprint": 0.4334,
+    "footprint_without_google_building": 0.3799,
+    "canopy_on_google_building": 0.1656
+   }
+  },
+  {
+   "name": "g_riodejaneiro_t0600_0900",
+   "role": "train",
+   "building": 0.373,
+   "canopy": 0.109,
+   "water": 0.0,
+   "relief": 5.6,
+   "real_height_share": 0.0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 37801,
+    "google_far_from_footprints_ratio": 0.1132,
+    "google_building_without_footprint": 0.3841,
+    "footprint_without_google_building": 0.3077,
+    "canopy_on_google_building": 0.1683
+   }
+  },
+  {
+   "name": "g_riodejaneiro_t0600_1200",
+   "role": "train",
+   "building": 0.345,
+   "canopy": 0.161,
+   "water": 0.001,
+   "relief": 6.9,
+   "real_height_share": 0.05,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 35928,
+    "google_far_from_footprints_ratio": 0.1195,
+    "google_building_without_footprint": 0.3895,
+    "footprint_without_google_building": 0.2958,
+    "canopy_on_google_building": 0.0888
+   }
+  },
+  {
+   "name": "g_riodejaneiro_t1200_1200",
+   "role": "train",
+   "building": 0.299,
+   "canopy": 0.2,
+   "water": 0.0,
+   "relief": 4.9,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 32506,
+    "google_far_from_footprints_ratio": 0.1236,
+    "google_building_without_footprint": 0.4116,
+    "footprint_without_google_building": 0.3025,
+    "canopy_on_google_building": 0.1091
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2019-09-16"
+  ],
+  "google_covered": true,
+  "default_height_m": 7.5,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0909,
+   "components": 579
+  },
+  "building_source_shares_window": {
+   "gba": 0.0028,
+   "ghsl": 0.0002,
+   "google": 0.9634,
+   "ov_floors": 0.0335,
+   "ov_height": 0.0001
+  },
+  "worldcover_tiles": [
+   "S24W045"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S23_00_W044_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R12_C14"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "riodejaneiro",
+  "epsg": 32723,
+  "window": [
+   680700,
+   7462800,
+   682200,
+   7464300
+  ],
+  "overture": {
+   "n": 4717,
+   "bytes": 13425678
+  },
+  "gba": {
+   "n": 6579,
+   "bytes": 5328244
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/00994_2023_06_30/tile_yziYTAhBWIs.tif",
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/009bc_2023_06_30/tile_r4m8haMKLZA.tif"
+   ],
+   "year": 2023,
+   "bytes": 30290504,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R12_C14"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "211200012"
+   ],
+   "dates": [],
+   "bytes": 15006602,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "2112000123"
+   ],
+   "dates": [
+    "2019-09-16"
+   ],
+   "bytes": 571663,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "S24W045"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_S23_00_W044_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 20,
+   "bytes": 29164845,
+   "subtypes": [
+    "human_made",
+    "ocean",
+    "physical",
+    "pond"
+   ],
+   "classes": [
+    "bay",
+    "ocean",
+    "pond",
+    "swimming_pool"
+   ],
+   "ocean_polygons": 2
+  },
+  "fetch_seconds": 69.2
+ }
+}

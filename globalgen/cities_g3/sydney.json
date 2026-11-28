@@ -1,0 +1,289 @@
+{
+ "city": "sydney",
+ "label": "Sydney (Surry Hills / Redfern)",
+ "lat": -33.89,
+ "lon": 151.205,
+ "epsg": 32756,
+ "window": [
+  333300,
+  6247800,
+  334800,
+  6249300
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "Cfa",
+  "koppen_mode5km": "Cfa",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "AUS_NSW_Sydney.Obs-Observatory.Hill.947680_TMYx.2009-2023.zip",
+  "station_lat": -33.8608,
+  "station_lon": 151.205,
+  "distance_km": 3.2,
+  "url": "https://climate.onebuilding.org/WMO_Region_5_Southwest_Pacific/AUS_Australia/NSW_New_South_Wales/AUS_NSW_Sydney.Obs-Observatory.Hill.947680_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g3_sydney_t0000_0300",
+   "role": "train",
+   "building": 0.301,
+   "canopy": 0.247,
+   "water": 0.001,
+   "relief": 5.6,
+   "real_height_share": 0.748,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_sydney_t0000_0600",
+   "role": "train",
+   "building": 0.41,
+   "canopy": 0.202,
+   "water": 0.0,
+   "relief": 8.9,
+   "real_height_share": 0.775,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_sydney_t0000_1200",
+   "role": "train",
+   "building": 0.41,
+   "canopy": 0.259,
+   "water": 0.001,
+   "relief": 5.1,
+   "real_height_share": 0.615,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_sydney_t0300_0900",
+   "role": "train",
+   "building": 0.227,
+   "canopy": 0.21,
+   "water": 0.0,
+   "relief": 11.2,
+   "real_height_share": 0.667,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_sydney_t0600_0300",
+   "role": "test",
+   "building": 0.327,
+   "canopy": 0.403,
+   "water": 0.0,
+   "relief": 4.4,
+   "real_height_share": 0.112,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_sydney_t0600_0900",
+   "role": "test",
+   "building": 0.139,
+   "canopy": 0.258,
+   "water": 0.014,
+   "relief": 15.2,
+   "real_height_share": 0.875,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_sydney_t0900_0300",
+   "role": "train",
+   "building": 0.235,
+   "canopy": 0.525,
+   "water": 0.0,
+   "relief": 5.4,
+   "real_height_share": 0.595,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_sydney_t0900_0900",
+   "role": "train",
+   "building": 0.449,
+   "canopy": 0.286,
+   "water": 0.0,
+   "relief": 15.1,
+   "real_height_share": 0.881,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_sydney_t0900_1200",
+   "role": "train",
+   "building": 0.513,
+   "canopy": 0.142,
+   "water": 0.0,
+   "relief": 18.9,
+   "real_height_share": 0.931,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g3_sydney_t1200_0300",
+   "role": "train",
+   "building": 0.35,
+   "canopy": 0.395,
+   "water": 0.0,
+   "relief": 6.5,
+   "real_height_share": 0.201,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/sydney_32756_333300_6247800_334800_6249300/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-08-13"
+  ],
+  "google_covered": false,
+  "default_height_m": 7.149892330169678,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0065
+  },
+  "building_source_shares_window": {
+   "gba": 0.3832,
+   "ghsl": 0.0027,
+   "ov_floors": 0.6097,
+   "ov_height": 0.0044
+  },
+  "worldcover_tiles": [
+   "S36E150"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S34_00_E151_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R14_C32"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "sydney",
+  "epsg": 32756,
+  "window": [
+   333300,
+   6247800,
+   334800,
+   6249300
+  ],
+  "overture": {
+   "n": 2869,
+   "bytes": 8686593
+  },
+  "gba": {
+   "n": 2618,
+   "bytes": 6345222
+  },
+  "google": {
+   "covered": false,
+   "reason": "no manifest for EPSG:32756 2023"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R14_C32"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "311230133"
+   ],
+   "dates": [],
+   "bytes": 2546877,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "3112301330"
+   ],
+   "dates": [
+    "2019-08-13"
+   ],
+   "bytes": 504099,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "S36E150"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_S34_00_E151_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 18,
+   "bytes": 22903559,
+   "subtypes": [
+    "human_made",
+    "ocean",
+    "stream",
+    "water"
+   ],
+   "classes": [
+    "ocean",
+    "stream",
+    "swimming_pool",
+    "water"
+   ],
+   "ocean_polygons": 1
+  },
+  "fetch_seconds": 37.9
+ }
+}

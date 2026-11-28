@@ -1,0 +1,141 @@
+{
+ "generator": "globalgen",
+ "city": "riodejaneiro",
+ "role": "train",
+ "heldout_city": false,
+ "epsg": 32723,
+ "window": [
+  681300,
+  7464000,
+  681600,
+  7464300
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.34517777777777775,
+ "canopy_fraction": 0.1945,
+ "water_fraction": 0.001388888888888889,
+ "water_cells": 125,
+ "bridge_cells": 0,
+ "relief_m": 6.9467010498046875,
+ "footprint_fraction": 0.34607777777777776,
+ "osm_footprint_fraction": 0.34607777777777776,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "height_source_shares": {
+  "gba": 0.0054,
+  "google": 0.9449,
+  "ov_floors": 0.0496
+ },
+ "real_height_share": 0.0496,
+ "quality_flags": [
+  "buildings_mostly_without_real_height"
+ ],
+ "google_qc": {
+  "google_building_cells": 35928,
+  "google_far_from_footprints_ratio": 0.1195,
+  "google_building_without_footprint": 0.3895,
+  "footprint_without_google_building": 0.2958,
+  "canopy_on_google_building": 0.026
+ },
+ "koppen": "Am",
+ "koppen_mode5km": "Am",
+ "city_lat": -22.925,
+ "city_lon": -43.23,
+ "epw": "BRA_RJ_Rio.de.Janeiro-Santos.Dumont.AP.837550_TMYx.2009-2023.epw",
+ "epw_station": {
+  "station": "BRA_RJ_Rio.de.Janeiro-Santos.Dumont.AP.837550_TMYx.2009-2023.zip",
+  "station_lat": -22.91,
+  "station_lon": -43.163,
+  "distance_km": 7.1,
+  "url": "https://climate.onebuilding.org/WMO_Region_3_South_America/BRA_Brazil/RJ_Rio_de_Janeiro/BRA_RJ_Rio.de.Janeiro-Santos.Dumont.AP.837550_TMYx.2009-2023.zip",
+  "period": "2009-2023"
+ },
+ "footprints": "Overture Maps buildings 2026-10-21.0 (ODbL)",
+ "lidar": null,
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "corrected (ens_v2_xgb; inputs Meta CHM v1/v2, Sentinel-2 L2A, WorldCover, Overture)",
+  "canopy_model": {
+   "run": "ens_v2_xgb",
+   "threshold": 0.3,
+   "file": "globalgen/canopy_fix/work/global/riodejaneiro_32723_680700_7462800_682200_7464300/canopy_ens_v2_xgb.npz"
+  },
+  "predicted_structure_cells": 0,
+  "canopy_dates": [
+   "2019-09-16"
+  ],
+  "google_covered": true,
+  "default_height_m": 7.5,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15,
+   "canopy": "corrected",
+   "cc_struct": false,
+   "cc_struct_thr": 0.5,
+   "cc_struct_min_cells": 30,
+   "cc_struct_h": 3.5
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "ratio": 0.0909,
+   "components": 579
+  },
+  "building_source_shares_window": {
+   "gba": 0.0028,
+   "ghsl": 0.0002,
+   "google": 0.9634,
+   "ov_floors": 0.0335,
+   "ov_height": 0.0001
+  },
+  "worldcover_tiles": [
+   "S24W045"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_S23_00_W044_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R12_C14"
+  ]
+ },
+ "noplant": {
+  "tag": "mask8",
+  "params": {
+   "t_p": 0.15,
+   "t_m": null,
+   "t_n": null,
+   "t_s": null,
+   "fp": true,
+   "r": 0
+  },
+  "file": "globalgen/canopy_fix/work/global/riodejaneiro_32723_680700_7462800_682200_7464300/noplant_mask8.npz",
+  "share": 0.8579,
+  "note": "1 = do not plant (possibly existing canopy or small structure); read by SiteProblem only if supported"
+ },
+ "rule": "footprints pixel-centre rasterised; height chain ov_height > ov_floors > google > gba > ghsl > default; DSM = DEM + height (flat roofs); DEM = copdem_smooth from Copernicus GLO-30; CDSM = corrected canopy model ens_v2_xgb (probability >= 0.3, height >= 2.0 m), off buildings (+1 m) and water, <= 30.0 m, patches < 4 cells removed; water = overture",
+ "licence_note": "derived from ODbL (Overture/OSM), CC BY 4.0 (Meta CHM, WorldCover, GHSL, Google 2.5D), Copernicus DEM licence; CC BY-NC 4.0 (GlobalBuildingAtlas data used)",
+ "uses_nc_data": true
+}

@@ -1,0 +1,306 @@
+{
+ "city": "riyadh",
+ "label": "Riyadh (Olaya)",
+ "lat": 24.69,
+ "lon": 46.69,
+ "epsg": 32638,
+ "window": [
+  670200,
+  2730900,
+  671700,
+  2732400
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "BWh",
+  "koppen_mode5km": "BWh",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "SAU_RI_Riyadh.AB.404380_TMYx.2004-2018.zip",
+  "station_lat": 24.71,
+  "station_lon": 46.725,
+  "distance_km": 4.2,
+  "url": "https://climate.onebuilding.org/WMO_Region_2_Asia/SAU_Saudi_Arabia/RI_Riyadh/SAU_RI_Riyadh.AB.404380_TMYx.2004-2018.zip",
+  "period": "2004-2018"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 23,
+ "rejected": [
+  {
+   "x": 0,
+   "y": 0,
+   "building": 0.636,
+   "water": 0.0,
+   "relief": 2.2,
+   "coast": false,
+   "excluded_after_physics": false
+  },
+  {
+   "x": 1200,
+   "y": 600,
+   "building": 0.603,
+   "water": 0.0,
+   "relief": 2.6,
+   "coast": false,
+   "excluded_after_physics": false
+  }
+ ],
+ "sites": [
+  {
+   "name": "g_riyadh_t0000_0600",
+   "role": "train",
+   "building": 0.32,
+   "canopy": 0.065,
+   "water": 0.0,
+   "relief": 3.5,
+   "real_height_share": 0.553,
+   "flags": [],
+   "google_qc": {}
+  },
+  {
+   "name": "g_riyadh_t0000_0900",
+   "role": "train",
+   "building": 0.284,
+   "canopy": 0.027,
+   "water": 0.0,
+   "relief": 3.8,
+   "real_height_share": 0.433,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_riyadh_t0300_0000",
+   "role": "train",
+   "building": 0.337,
+   "canopy": 0.05,
+   "water": 0.0,
+   "relief": 2.3,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_riyadh_t0300_0900",
+   "role": "train",
+   "building": 0.386,
+   "canopy": 0.026,
+   "water": 0.0,
+   "relief": 5.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_riyadh_t0600_0300",
+   "role": "test",
+   "building": 0.388,
+   "canopy": 0.012,
+   "water": 0.0,
+   "relief": 2.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_riyadh_t0600_0600",
+   "role": "test",
+   "building": 0.503,
+   "canopy": 0.014,
+   "water": 0.0,
+   "relief": 3.1,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_riyadh_t0900_0000",
+   "role": "train",
+   "building": 0.501,
+   "canopy": 0.039,
+   "water": 0.0,
+   "relief": 1.5,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_riyadh_t0900_0600",
+   "role": "train",
+   "building": 0.592,
+   "canopy": 0.009,
+   "water": 0.0,
+   "relief": 2.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height",
+    "almost_no_canopy"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_riyadh_t0900_0900",
+   "role": "train",
+   "building": 0.489,
+   "canopy": 0.012,
+   "water": 0.0,
+   "relief": 1.1,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  },
+  {
+   "name": "g_riyadh_t1200_0000",
+   "role": "train",
+   "building": 0.555,
+   "canopy": 0.038,
+   "water": 0.0,
+   "relief": 2.3,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {}
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2020-03-24"
+  ],
+  "google_covered": false,
+  "default_height_m": 7.680805206298828,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": false,
+   "source_checked": "gba_polygons",
+   "ratio": 0.0236
+  },
+  "building_source_shares_window": {
+   "gba": 0.9639,
+   "ghsl": 0.0004,
+   "ov_floors": 0.0333,
+   "ov_height": 0.0024
+  },
+  "worldcover_tiles": [
+   "N24E045"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N24_00_E046_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C23"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "riyadh",
+  "epsg": 32638,
+  "window": [
+   670200,
+   2730900,
+   671700,
+   2732400
+  ],
+  "overture": {
+   "n": 2004,
+   "bytes": 6028373
+  },
+  "gba": {
+   "n": 2049,
+   "bytes": 4899135
+  },
+  "google": {
+   "covered": false,
+   "reason": "no tile intersects the grid"
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C23"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "123022032"
+   ],
+   "dates": [],
+   "bytes": 1735046,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1230220322"
+   ],
+   "dates": [
+    "2020-03-24"
+   ],
+   "bytes": 151575,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N24E045"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N24_00_E046_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 1,
+   "bytes": 6514130,
+   "subtypes": [
+    "human_made"
+   ],
+   "classes": [
+    "swimming_pool"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 41.4
+ }
+}

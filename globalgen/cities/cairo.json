@@ -1,0 +1,379 @@
+{
+ "city": "cairo",
+ "label": "Cairo (Downtown / Azbakeya)",
+ "lat": 30.055,
+ "lon": 31.255,
+ "epsg": 32636,
+ "window": [
+  330900,
+  3325500,
+  332400,
+  3327000
+ ],
+ "seed": 42,
+ "heldout_city": false,
+ "koppen": {
+  "koppen": "BWh",
+  "koppen_mode5km": "BWh",
+  "koppen_file": "1991_2020/koppen_geiger_0p00833333.tif"
+ },
+ "epw": {
+  "station": "EGY_JZ_Giza.Agrimet.623750_TMYx.2007-2021.zip",
+  "station_lat": 30.05,
+  "station_lon": 31.217,
+  "distance_km": 3.7,
+  "url": "https://climate.onebuilding.org/WMO_Region_1_Africa/EGY_Egypt/JZ_Al_Jizah_Giza/EGY_JZ_Giza.Agrimet.623750_TMYx.2007-2021.zip",
+  "period": "2007-2021"
+ },
+ "tiles_total": 25,
+ "tiles_passing": 25,
+ "rejected": [],
+ "sites": [
+  {
+   "name": "g_cairo_t0000_0300",
+   "role": "train",
+   "building": 0.212,
+   "canopy": 0.098,
+   "water": 0.013,
+   "relief": 5.2,
+   "real_height_share": 0.152,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 16210,
+    "google_far_from_footprints_ratio": 0.1164,
+    "google_building_without_footprint": 0.1419,
+    "footprint_without_google_building": 0.2938,
+    "canopy_on_google_building": 0.0006,
+    "gap_filled_building_cells": 2054
+   }
+  },
+  {
+   "name": "g_cairo_t0000_0600",
+   "role": "train",
+   "building": 0.54,
+   "canopy": 0.01,
+   "water": 0.0,
+   "relief": 3.3,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 49098,
+    "google_far_from_footprints_ratio": 0.0933,
+    "google_building_without_footprint": 0.1326,
+    "footprint_without_google_building": 0.1255,
+    "canopy_on_google_building": 0.0524,
+    "gap_filled_building_cells": 4155
+   }
+  },
+  {
+   "name": "g_cairo_t0000_1200",
+   "role": "train",
+   "building": 0.198,
+   "canopy": 0.019,
+   "water": 0.0,
+   "relief": 4.6,
+   "real_height_share": 0.008,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 19153,
+    "google_far_from_footprints_ratio": 1.6165,
+    "google_building_without_footprint": 0.1538,
+    "footprint_without_google_building": 0.1156,
+    "canopy_on_google_building": 0.0134,
+    "gap_filled_building_cells": 11322
+   }
+  },
+  {
+   "name": "g_cairo_t0300_0900",
+   "role": "train",
+   "building": 0.537,
+   "canopy": 0.015,
+   "water": 0.0,
+   "relief": 2.3,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 54147,
+    "google_far_from_footprints_ratio": 1.2601,
+    "google_building_without_footprint": 0.1823,
+    "footprint_without_google_building": 0.0837,
+    "canopy_on_google_building": 0.0426,
+    "gap_filled_building_cells": 26942
+   }
+  },
+  {
+   "name": "g_cairo_t0600_0300",
+   "role": "test",
+   "building": 0.502,
+   "canopy": 0.013,
+   "water": 0.0,
+   "relief": 1.5,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 50805,
+    "google_far_from_footprints_ratio": 2.4901,
+    "google_building_without_footprint": 0.1542,
+    "footprint_without_google_building": 0.0582,
+    "canopy_on_google_building": 0.0409,
+    "gap_filled_building_cells": 32551
+   }
+  },
+  {
+   "name": "g_cairo_t0600_0900",
+   "role": "test",
+   "building": 0.461,
+   "canopy": 0.026,
+   "water": 0.0,
+   "relief": 2.4,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 47193,
+    "google_far_from_footprints_ratio": 1.3598,
+    "google_building_without_footprint": 0.2043,
+    "footprint_without_google_building": 0.1051,
+    "canopy_on_google_building": 0.1031,
+    "gap_filled_building_cells": 24181
+   }
+  },
+  {
+   "name": "g_cairo_t0900_0300",
+   "role": "train",
+   "building": 0.485,
+   "canopy": 0.023,
+   "water": 0.0,
+   "relief": 2.0,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 46085,
+    "google_far_from_footprints_ratio": 1.4512,
+    "google_building_without_footprint": 0.1333,
+    "footprint_without_google_building": 0.0928,
+    "canopy_on_google_building": 0.0727,
+    "gap_filled_building_cells": 26068
+   }
+  },
+  {
+   "name": "g_cairo_t0900_0900",
+   "role": "train",
+   "building": 0.422,
+   "canopy": 0.03,
+   "water": 0.0,
+   "relief": 2.3,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 40890,
+    "google_far_from_footprints_ratio": 1.3511,
+    "google_building_without_footprint": 0.1783,
+    "footprint_without_google_building": 0.127,
+    "canopy_on_google_building": 0.0337,
+    "gap_filled_building_cells": 22116
+   }
+  },
+  {
+   "name": "g_cairo_t0900_1200",
+   "role": "train",
+   "building": 0.475,
+   "canopy": 0.023,
+   "water": 0.0,
+   "relief": 2.9,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 45286,
+    "google_far_from_footprints_ratio": 0.8164,
+    "google_building_without_footprint": 0.1609,
+    "footprint_without_google_building": 0.1234,
+    "canopy_on_google_building": 0.022,
+    "gap_filled_building_cells": 19483
+   }
+  },
+  {
+   "name": "g_cairo_t1200_0300",
+   "role": "train",
+   "building": 0.513,
+   "canopy": 0.026,
+   "water": 0.0,
+   "relief": 3.6,
+   "real_height_share": 0,
+   "flags": [
+    "buildings_gap_filled_from_google_presence",
+    "buildings_mostly_without_real_height"
+   ],
+   "google_qc": {
+    "google_building_cells": 51548,
+    "google_far_from_footprints_ratio": 1.2806,
+    "google_building_without_footprint": 0.1927,
+    "footprint_without_google_building": 0.1071,
+    "canopy_on_google_building": 0.061,
+    "gap_filled_building_cells": 26169
+   }
+  }
+ ],
+ "provenance": {
+  "overture_release": "2026-10-21.0",
+  "canopy_product": "meta_chm_v2",
+  "canopy_dates": [
+   "2020-01-27"
+  ],
+  "google_covered": true,
+  "default_height_m": 10.25,
+  "options": {
+   "footprints": "overture",
+   "hchain": [
+    "ov_height",
+    "ov_floors",
+    "google",
+    "gba",
+    "ghsl",
+    "default"
+   ],
+   "chm": "v2",
+   "veg_min_h": 2.0,
+   "veg_min_cells": 4,
+   "bld_ring_m": 1,
+   "max_tree_h": 30.0,
+   "dem": "copdem_smooth",
+   "dem_sigma_m": 150.0,
+   "water": "overture",
+   "min_bld_h": 0.0,
+   "gfill": "auto",
+   "gfill_tau": 0.5,
+   "gfill_far_m": 3,
+   "gfill_min_area": 25,
+   "gfill_auto_ratio": 0.15
+  },
+  "dropped_filled_stadiums": [],
+  "google_gap_fill": {
+   "applied": true,
+   "ratio": 0.9786,
+   "components": 1196,
+   "source": "google_presence",
+   "added_cells": 518272
+  },
+  "building_source_shares_window": {
+   "gba": 0.0028,
+   "ghsl": 0.0004,
+   "google": 0.4927,
+   "google_fill": 0.4946,
+   "ov_floors": 0.0002,
+   "ov_height": 0.0094
+  },
+  "worldcover_tiles": [
+   "N30E030"
+  ],
+  "copdem_tiles": [
+   "Copernicus_DSM_COG_10_N30_00_E031_00_DEM"
+  ],
+  "ghsl_tiles": [
+   "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C21"
+  ]
+ },
+ "fetch": {
+  "raw_version": 3,
+  "city": "cairo",
+  "epsg": 32636,
+  "window": [
+   330900,
+   3325500,
+   332400,
+   3327000
+  ],
+  "overture": {
+   "n": 3123,
+   "bytes": 10299612
+  },
+  "gba": {
+   "n": 9294,
+   "bytes": 8547190
+  },
+  "google": {
+   "covered": true,
+   "tiles": [
+    "https://storage.googleapis.com/open-buildings-temporal-data/v1/geotiffs/14584_2023_06_30/tile_j4OvIkwqrm8.tif"
+   ],
+   "year": 2023,
+   "bytes": 18545576,
+   "valid_fraction": 1.0
+  },
+  "ghsl": {
+   "tiles": [
+    "GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R6_C21"
+   ]
+  },
+  "chm_v1": {
+   "version": "v1",
+   "tiles": [
+    "122121122"
+   ],
+   "dates": [],
+   "bytes": 5654883,
+   "dtype_note": ""
+  },
+  "chm_v2": {
+   "version": "v2",
+   "tiles": [
+    "1221211220"
+   ],
+   "dates": [
+    "2020-01-27"
+   ],
+   "bytes": 202625,
+   "dtype_note": ""
+  },
+  "worldcover": {
+   "tiles": [
+    "N30E030"
+   ]
+  },
+  "copdem": {
+   "tiles": [
+    "Copernicus_DSM_COG_10_N30_00_E031_00_DEM"
+   ]
+  },
+  "overture_water": {
+   "n": 3,
+   "bytes": 14430177,
+   "subtypes": [
+    "pond",
+    "river"
+   ],
+   "classes": [
+    "pond",
+    "river"
+   ],
+   "ocean_polygons": 0
+  },
+  "fetch_seconds": 187.2
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "generator": "citygen",
+ "city": "marseille",
+ "role": "train",
+ "epsg": 2154,
+ "window": [
+  893400,
+  6245700,
+  893700,
+  6246000
+ ],
+ "shape": [
+  300,
+  300
+ ],
+ "building_fraction": 0.5426888888888889,
+ "canopy_fraction": 0.11377777777777778,
+ "water_fraction": 0.0,
+ "water_cells": 0,
+ "bridge_cells": 0,
+ "relief_m": 18.517786026000977,
+ "osm_footprint_fraction": 0.4776,
+ "dtm_nodata_fraction_before_fill": 0.0,
+ "lidar": "IGN LiDAR HD MNS / MNT, G\u00e9oplateforme WMS-Raster, 0.5 m",
+ "lidar_licence": "Licence Ouverte / Open Licence 2.0 (IGN France)",
+ "footprints": "OpenStreetMap via Overpass API (ODbL 1.0)",
+ "epw": "FRA_PR_Marseille.Provence.AP.076500_TMYx.2009-2023.epw",
+ "rule": "0.5 m -> 1 m by 2x2 mean; DTM gaps filled (IDW); nDSM = DSM - DTM; inside OSM footprint = building (DSM kept); outside and nDSM >= 2 m = vegetation (CDSM = nDSM, DSM = DTM); OSM bridges = ground; elsewhere DSM = DTM",
+ "edge_m": 1,
+ "veg_min_cells": 4,
+ "bridge_halfwidth_m": 5.0
+}
