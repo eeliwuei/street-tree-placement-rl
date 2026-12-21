@@ -1,7 +1,7 @@
 # Learned street tree placement for radiant cooling across cities
 
-This repository holds the code, configuration and small result files behind the paper *Transferring learned street
-tree placement for radiant cooling to unseen cities in four climate groups* (Wei Liu, DeepFarm Inc.; submitted to
+This repository holds the code, configuration and small result files behind the paper *How much does optimized tree placement
+add over practice rules? Radiant cooling in 538 urban blocks of 52 cities* (Wei Liu, DeepFarm Inc.; submitted to
 Sustainable Cities and Society). The study places ten new trees (small: 5 m tall, 3 m crown; large: 12 m tall, 7 m
 crown) in 538 urban blocks of 52 cities, giving 1,076 conditions, and scores every design with the open-source SOLWEIG
 model as the area-mean reduction of mean radiant temperature (Tmrt) between 09:00 and 16:00 (seven hourly steps) on a
@@ -31,15 +31,17 @@ from the files shipped here.
 | Sec. 3.6 Learned placement policy | `policy/train_policy.py`, `policy/phys_worker.py`, `policy/run_p11_grpo.sh` (stage 1), `policy/run_p16.sh` (stage 2), lineage runs `run_p10g.sh`, `run_p12d.sh`, `run_p13.sh`, `run_p15.sh`, `export_spill2.py`, `fit_out_model.py`; run records in `policy/runs/*/` | yes (`policy/exported_fix2/`, a CUDA GPU, 24 CPU workers) |
 | Sec. 3.7 Evaluation and statistics | `experiments/rules/cluster_ci.py`, `extra_stats.py`, `analyze_rules.py`, `e6_analyze.py`, `budget_curves.py`, `experiments/e123/e123_report.py`, `e4_report.py`, `f3.py`, `experiments/exit/make_split.py` (`split_v1.json`) | no for the summaries (inputs shipped); see the notes for `extra_stats.py` and `analyze_rules.py` |
 | Table 4 and Fig. 3 (placement dividend over practice rules) | `experiments/rules/analyze_rules.py` -> `rules_summary.json`, `rules_rows.json`, `rules_analysis95_e6.txt` | yes for a rerun (reads training-run `designs.jsonl`); final outputs shipped |
-| Table 5 (transfer to held-out blocks and unseen cities) | `experiments/e123/e12.py`, `experiments/rules/cluster_ci.py`, `extra_stats.py`, `experiments/paper_dl/e3sum.py`, `chk2.py` | no for the statistics (`e12_results.jsonl`, `e3_out/` shipped) |
-| Table 6 and Fig. 4 (equal-budget search) | `experiments/e123/e4.py`, `e4_report.py`, `experiments/rules/budget_curves.py`, `e6.py`, `e6_analyze.py` | no for the summaries (`e4_out/`, `e6_out/` shipped) |
-| Fig. 5 (where transfer fails) | `experiments/e123/f3.py`, `f3_train.py`, `experiments/rules/extra_stats.py` | no for the statistics (`f3_features.jsonl`, `f3_train_features.jsonl` shipped); yes for a rerun of `f3.py` / `f3_train.py` (site rasters) |
-| Table 7 (sensitivity to simulation settings), Supplementary Table S2 (cooling by location) | `experiments/e123/e123_lib.py` (`VARIANTS`, `fields`, `decompose`), `e12.py`, `e123_report.py`, `experiments/rules/cluster_ci.py` | no for the statistics |
+| Table 5 and Sec. 4.2 (cooling in the pedestrian zone; transmissivity 30 % in Table 8) | `experiments/ped/ped_eval.py` (SOLWEIG reruns with hourly fields), `ped_analyze.py` -> `ped_summary.json`, `ped_diag.py` -> `ped_diag.json`; all eight rules scored in the zone: `ped_rules.py`, `ped_rules_analyze.py` -> `ped_rules_summary.json` (per-condition `ped_rules_out/`); Fig. 4: `layout_export.py`; per-condition results `experiments/ped/ped_out/` | yes for a rerun (site rasters, `policy/exported_fix2/`, rule designs, `e12_results.jsonl`); no for `ped_analyze.py` |
+| Sec. 3.4 and Supplementary S4 (greedy with corrected kernel and common spacing) | `experiments/rules/greedy_k0_check.py` -> `greedy_k0_check.json`, `greedy_spacing.py` -> `greedy_spacing_out/`, `greedy_spacing_analyze.py` -> `greedy_spacing_check.json` | yes for `greedy_spacing.py` and `greedy_k0_check.py` (`policy/exported_fix2/`); no for `greedy_spacing_analyze.py` |
+| Table 6 (transfer to held-out blocks and unseen cities) | `experiments/e123/e12.py`, `experiments/rules/cluster_ci.py`, `extra_stats.py`, `experiments/paper_dl/e3sum.py`, `chk2.py` | no for the statistics (`e12_results.jsonl`, `e3_out/` shipped) |
+| Table 7 and Fig. 5 (equal-budget search) | `experiments/e123/e4.py`, `e4_report.py`, `experiments/rules/budget_curves.py`, `e6.py`, `e6_analyze.py` | no for the summaries (`e4_out/`, `e6_out/` shipped) |
+| Fig. 6 (where transfer fails) | `experiments/e123/f3.py`, `f3_train.py`, `experiments/rules/extra_stats.py` | no for the statistics (`f3_features.jsonl`, `f3_train_features.jsonl` shipped); yes for a rerun of `f3.py` / `f3_train.py` (site rasters) |
+| Table 8 (sensitivity to simulation settings, including transmissivity 30 %), Supplementary Table S2 (cooling by location) | `experiments/e123/e123_lib.py` (`VARIANTS`, `fields`, `decompose`), `e12.py`, `e123_report.py`, `experiments/rules/cluster_ci.py` | no for the statistics |
 | Open-data versus LiDAR test (Sec. 3.7, Sec. 4.4) | `globalgen/validate_physics.py`, `globalgen/canopy_fix/phys_transfer.py`, `phys_masked.py`, `summarize_phys.py`; per-block results in `globalgen/canopy_fix/validation/physics/{best,mask8f}/` | yes (LiDAR and open-data blocks) |
-| Discussion: transmissivity 20 and 30 % | `multisite/reeval_psi.py`, `multisite/run_psi.sh`; results `multisite/runs_fix/*/*_n10/psi_sensitivity.json` | yes (site rasters and earlier search designs not shipped) |
+| Earlier check: transmissivity 20 and 30 % on benchmark conditions | `multisite/reeval_psi.py`, `multisite/run_psi.sh`; results `multisite/runs_fix/*/*_n10/psi_sensitivity.json` | yes (site rasters and earlier search designs not shipped) |
 | Field check, Los Angeles schoolyards (Discussion, Limitations) | `satellite/scripts/p3/` (`p3_ept.py`, `p3_naip.py`, `p3_layers.py`, `p3_insitu.py`, `p3_insitu_contrast.py`, `p3_insitu_spill.py`, `p3_insitu_spill_fit.py`); results `satellite/results/p3/insitu/` | no for the contrasts and the beyond-shadow fit; yes for the SOLWEIG reruns (USGS 3DEP point cloud, NAIP, OpenStreetMap) |
 | Supplementary S3 (imitation round, negative) | `policy/train_policy_exitdev_v1.py`, `policy/run_exit.sh`, `experiments/exit/` | no for `analyze_r0.py` (`demos_r0.jsonl`, `policy/runs/exit_*/done.json` shipped); a rerun needs the training logs and `exported_fix2` |
-| Supplementary S4 (language-model proposal pilot, negative) | `experiments/e5/e5_llm.py`, `run_e5.sh`, `start_qwen.sh`, `e5_report.py`, `experiments/e5_off/`; exploratory follow-ups `e5_extra.py`, `e5_robust.py` | no for `e5_report.py`, `e5_extra.py`, `e5_robust.py`; a rerun needs site rasters, `exported_fix2`, the policy training logs and a local Qwen3-32B server |
+| Language-model proposal pilot (negative, not in the paper) | `experiments/e5/e5_llm.py`, `run_e5.sh`, `start_qwen.sh`, `e5_report.py`, `experiments/e5_off/`; exploratory follow-ups `e5_extra.py`, `e5_robust.py` | no for `e5_report.py`, `e5_extra.py`, `e5_robust.py`; a rerun needs site rasters, `exported_fix2`, the policy training logs and a local Qwen3-32B server |
 
 The plotting scripts of the figures are not part of this repository; the data files they read
 (`rules_rows.json`, `budget_curves.json`, `e6_summary.json`, `f3_features.jsonl`, `cities_index.json`) are.
@@ -134,9 +136,9 @@ These commands run from a fresh clone, without site rasters or SOLWEIG, and reco
 from the shipped intermediate results. They need `numpy`, `scipy` and `pandas` (and `pyproj` for the field check).
 
 ```bash
-# Table 5 and Table 7 intervals (city-cluster bootstrap, 10,000 resamples) -> experiments/rules/cluster_ci.json
+# Table 6 and Table 8 intervals (city-cluster bootstrap, 10,000 resamples) -> experiments/rules/cluster_ci.json
 python3 experiments/rules/cluster_ci.py
-# Table 7 point values and Supplementary Table S2 (cooling by location) -> experiments/e123/e123_report.json
+# Table 8 point values and Supplementary Table S2 (cooling by location) -> experiments/e123/e123_report.json
 python3 experiments/e123/e123_report.py
 # Table 6 (equal-budget hill climbing on 332 held-out conditions)
 python3 experiments/e123/e4_report.py
@@ -448,7 +450,7 @@ bash policy/run_exit.sh exit_c1_self_s2 c1 lse 2 0 30
 bash policy/run_exit.sh exit_r0_lse_lr2e5_s1 r0 lse 1 0 30 --lr-exit 2e-5
 bash policy/run_exit.sh exit_c1_self_lr2e5_s1 c1 lse 1 0 30 --lr-exit 2e-5
 python3 experiments/exit/analyze_r0.py                        # runs from the shipped demos_r0.jsonl and exit_*/done.json
-# S4, language-model proposal pilot: serve Qwen3-32B Q4_K_M with llama.cpp llama-server on 127.0.0.1:18631
+# Language-model proposal pilot (not in the paper): serve Qwen3-32B Q4_K_M with llama.cpp llama-server on 127.0.0.1:18631
 #   (-c 98304 -np 4 --jinja --reasoning-format deepseek), or point E5_URL to another OpenAI-compatible endpoint
 LLAMA_SERVER_BIN=/path/to/llama-server QWEN_GGUF=/path/to/Qwen3-32B-Q4_K_M.gguf bash experiments/e5/start_qwen.sh
 bash experiments/e5/run_e5.sh experiments/e5 menu_random,rule,rule_hist,llm,llm_think 2
@@ -491,7 +493,7 @@ not shipped. Full citations of all data sources are in [docs/DATA.md](docs/DATA.
 ```bibtex
 @article{liu_street_tree_placement,
   author  = {Liu, Wei},
-  title   = {Transferring learned street tree placement for radiant cooling to unseen cities in four climate groups},
+  title   = {How much does optimized tree placement add over practice rules? Radiant cooling in 538 urban blocks of 52 cities},
   journal = {Sustainable Cities and Society},
   note    = {Submitted},
   year    = {2026}
