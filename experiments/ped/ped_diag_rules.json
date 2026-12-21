@@ -1,0 +1,2663 @@
+{
+ "summary": {
+  "n_conditions": 331,
+  "in_P_mean": 0.8512990936555891,
+  "band_mean": 0.8512990936555891,
+  "share_conditions_all_in_P": 0.5558912386706949
+ },
+ "rows": [
+  {
+   "site": "athens",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "athens",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "bilbao_t0600_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "bilbao_t0600_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "bilbao_t1500_2700",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "bilbao_t1500_2700",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "bilbao_t1800_1800",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "bilbao_t1800_1800",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "amsterdam_t0300_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 5.830951894845301
+  },
+  {
+   "site": "amsterdam_t0300_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.98,
+   "band": 0.98,
+   "max_dist": 17.46424919657298
+  },
+  {
+   "site": "amsterdam_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "amsterdam_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "marseille_t0900_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.98,
+   "band": 0.98,
+   "max_dist": 6.4031242374328485
+  },
+  {
+   "site": "marseille_t0900_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.84,
+   "band": 0.84,
+   "max_dist": 6.324555320336759
+  },
+  {
+   "site": "marseille_t1200_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "marseille_t1200_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "phoenix_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "phoenix_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "phoenix_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.86,
+   "band": 0.86,
+   "max_dist": 15.033296378372908
+  },
+  {
+   "site": "phoenix_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 14.866068747318506
+  },
+  {
+   "site": "g3_accra_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 18.027756377319946
+  },
+  {
+   "site": "g3_accra_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.84,
+   "band": 0.84,
+   "max_dist": 22.0
+  },
+  {
+   "site": "g3_accra_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.32,
+   "band": 0.32,
+   "max_dist": 19.1049731745428
+  },
+  {
+   "site": "g3_accra_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.4,
+   "band": 0.4,
+   "max_dist": 19.79898987322333
+  },
+  {
+   "site": "g3_ahmedabad_t0300_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_ahmedabad_t0300_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_ahmedabad_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_ahmedabad_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_almaty_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_almaty_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_almaty_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_almaty_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 15.297058540778355
+  },
+  {
+   "site": "g3_baghdad_t0000_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.96,
+   "band": 0.96,
+   "max_dist": 7.0710678118654755
+  },
+  {
+   "site": "g3_baghdad_t0000_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_baghdad_t0000_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.48,
+   "band": 0.48,
+   "max_dist": 37.0
+  },
+  {
+   "site": "g3_baghdad_t0000_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.46,
+   "band": 0.46,
+   "max_dist": 34.785054261852174
+  },
+  {
+   "site": "g3_baghdad_t0000_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_baghdad_t0000_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_baghdad_t0300_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.96,
+   "band": 0.96,
+   "max_dist": 14.142135623730951
+  },
+  {
+   "site": "g3_baghdad_t0300_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.92,
+   "band": 0.92,
+   "max_dist": 13.45362404707371
+  },
+  {
+   "site": "g3_baghdad_t0600_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.96,
+   "band": 0.96,
+   "max_dist": 7.810249675906654
+  },
+  {
+   "site": "g3_baghdad_t0600_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_baghdad_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_baghdad_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_baghdad_t0900_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.04,
+   "band": 0.04,
+   "max_dist": 46.04345773288535
+  },
+  {
+   "site": "g3_baghdad_t0900_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.24,
+   "band": 0.24,
+   "max_dist": 47.53945729601885
+  },
+  {
+   "site": "g3_baghdad_t0900_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_baghdad_t0900_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.94,
+   "band": 0.94,
+   "max_dist": 15.0
+  },
+  {
+   "site": "g3_baghdad_t0900_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.94,
+   "band": 0.94,
+   "max_dist": 23.769728648009426
+  },
+  {
+   "site": "g3_baghdad_t0900_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.78,
+   "band": 0.78,
+   "max_dist": 23.259406699226016
+  },
+  {
+   "site": "g3_baghdad_t1200_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_baghdad_t1200_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_bangkok_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 7.0710678118654755
+  },
+  {
+   "site": "g3_bangkok_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.3,
+   "band": 0.3,
+   "max_dist": 32.0624390837628
+  },
+  {
+   "site": "g3_bangkok_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_bangkok_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 33.54101966249684
+  },
+  {
+   "site": "g3_beijing_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_beijing_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_beijing_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.82,
+   "band": 0.82,
+   "max_dist": 34.132096331752024
+  },
+  {
+   "site": "g3_beijing_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.62,
+   "band": 0.62,
+   "max_dist": 34.40930106817051
+  },
+  {
+   "site": "g3_bogota_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_bogota_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_bogota_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_bogota_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0000_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0000_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0000_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0000_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0000_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0000_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 5.830951894845301
+  },
+  {
+   "site": "g3_buenosaires_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.84,
+   "band": 0.84,
+   "max_dist": 18.110770276274835
+  },
+  {
+   "site": "g3_buenosaires_t0900_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0900_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0900_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0900_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0900_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t0900_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t1200_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_buenosaires_t1200_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_cairo_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 14.866068747318506
+  },
+  {
+   "site": "g3_cairo_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.86,
+   "band": 0.86,
+   "max_dist": 14.866068747318506
+  },
+  {
+   "site": "g3_cairo_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.64,
+   "band": 0.64,
+   "max_dist": 11.40175425099138
+  },
+  {
+   "site": "g3_cairo_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.72,
+   "band": 0.72,
+   "max_dist": 11.180339887498949
+  },
+  {
+   "site": "g3_chicago_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_chicago_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_chicago_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_chicago_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_daressalaam_t0300_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.98,
+   "band": 0.98,
+   "max_dist": 7.0
+  },
+  {
+   "site": "g3_daressalaam_t0300_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.94,
+   "band": 0.94,
+   "max_dist": 7.280109889280518
+  },
+  {
+   "site": "g3_daressalaam_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.78,
+   "band": 0.78,
+   "max_dist": 12.165525060596439
+  },
+  {
+   "site": "g3_daressalaam_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 12.165525060596439
+  },
+  {
+   "site": "g3_delhi_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.62,
+   "band": 0.62,
+   "max_dist": 15.556349186104045
+  },
+  {
+   "site": "g3_delhi_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.66,
+   "band": 0.66,
+   "max_dist": 16.278820596099706
+  },
+  {
+   "site": "g3_delhi_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.82,
+   "band": 0.82,
+   "max_dist": 18.973665961010276
+  },
+  {
+   "site": "g3_delhi_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 18.973665961010276
+  },
+  {
+   "site": "g3_dhaka_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_dhaka_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_dhaka_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.84,
+   "band": 0.84,
+   "max_dist": 17.0
+  },
+  {
+   "site": "g3_dhaka_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.86,
+   "band": 0.86,
+   "max_dist": 17.0
+  },
+  {
+   "site": "g3_dubai_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_dubai_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 5.385164807134504
+  },
+  {
+   "site": "g3_dubai_t0900_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_dubai_t0900_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 5.385164807134504
+  },
+  {
+   "site": "g3_hochiminh_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 4.242640687119285
+  },
+  {
+   "site": "g3_hochiminh_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.2,
+   "band": 0.2,
+   "max_dist": 46.69047011971501
+  },
+  {
+   "site": "g3_hochiminh_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.5,
+   "band": 0.5,
+   "max_dist": 16.76305461424021
+  },
+  {
+   "site": "g3_hochiminh_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.32,
+   "band": 0.32,
+   "max_dist": 34.20526275297414
+  },
+  {
+   "site": "g3_hongkong_t0300_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_hongkong_t0300_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.5,
+   "band": 0.5,
+   "max_dist": 58.18934610390462
+  },
+  {
+   "site": "g3_hongkong_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_hongkong_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0000_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0000_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0000_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0000_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0000_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0000_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0900_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0900_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0900_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 5.0
+  },
+  {
+   "site": "g3_istanbul_t0900_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 5.0990195135927845
+  },
+  {
+   "site": "g3_istanbul_t0900_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t0900_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 5.0
+  },
+  {
+   "site": "g3_istanbul_t1200_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_istanbul_t1200_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_jakarta_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.72,
+   "band": 0.72,
+   "max_dist": 20.024984394500787
+  },
+  {
+   "site": "g3_jakarta_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 20.024984394500787
+  },
+  {
+   "site": "g3_jakarta_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_jakarta_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_johannesburg_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_johannesburg_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_johannesburg_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.6,
+   "band": 0.6,
+   "max_dist": 19.1049731745428
+  },
+  {
+   "site": "g3_johannesburg_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.68,
+   "band": 0.68,
+   "max_dist": 18.027756377319946
+  },
+  {
+   "site": "g3_karachi_t0300_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.3,
+   "band": 0.3,
+   "max_dist": 55.60575509783138
+  },
+  {
+   "site": "g3_karachi_t0300_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.26,
+   "band": 0.26,
+   "max_dist": 57.4543296888929
+  },
+  {
+   "site": "g3_karachi_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.78,
+   "band": 0.78,
+   "max_dist": 10.198039027185569
+  },
+  {
+   "site": "g3_karachi_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.74,
+   "band": 0.74,
+   "max_dist": 10.04987562112089
+  },
+  {
+   "site": "g3_khartoum_t0300_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 8.94427190999916
+  },
+  {
+   "site": "g3_khartoum_t0300_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.78,
+   "band": 0.78,
+   "max_dist": 12.0
+  },
+  {
+   "site": "g3_khartoum_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.42,
+   "band": 0.42,
+   "max_dist": 21.18962010041709
+  },
+  {
+   "site": "g3_khartoum_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.44,
+   "band": 0.44,
+   "max_dist": 20.615528128088304
+  },
+  {
+   "site": "g3_kinshasa_t0000_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.64,
+   "band": 0.64,
+   "max_dist": 14.560219778561036
+  },
+  {
+   "site": "g3_kinshasa_t0000_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.76,
+   "band": 0.76,
+   "max_dist": 14.560219778561036
+  },
+  {
+   "site": "g3_kinshasa_t0000_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_kinshasa_t0000_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_kinshasa_t0300_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_kinshasa_t0300_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_kinshasa_t0300_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.78,
+   "band": 0.78,
+   "max_dist": 22.80350850198276
+  },
+  {
+   "site": "g3_kinshasa_t0300_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.76,
+   "band": 0.76,
+   "max_dist": 21.37755832643195
+  },
+  {
+   "site": "g3_kinshasa_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.84,
+   "band": 0.84,
+   "max_dist": 25.495097567963924
+  },
+  {
+   "site": "g3_kinshasa_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.78,
+   "band": 0.78,
+   "max_dist": 26.68332812825267
+  },
+  {
+   "site": "g3_kinshasa_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.44,
+   "band": 0.44,
+   "max_dist": 17.11724276862369
+  },
+  {
+   "site": "g3_kinshasa_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.62,
+   "band": 0.62,
+   "max_dist": 17.46424919657298
+  },
+  {
+   "site": "g3_kinshasa_t0900_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.92,
+   "band": 0.92,
+   "max_dist": 10.63014581273465
+  },
+  {
+   "site": "g3_kinshasa_t0900_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.94,
+   "band": 0.94,
+   "max_dist": 11.40175425099138
+  },
+  {
+   "site": "g3_kinshasa_t0900_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.96,
+   "band": 0.96,
+   "max_dist": 7.280109889280518
+  },
+  {
+   "site": "g3_kinshasa_t0900_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.94,
+   "band": 0.94,
+   "max_dist": 8.246211251235321
+  },
+  {
+   "site": "g3_kinshasa_t0900_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.74,
+   "band": 0.74,
+   "max_dist": 15.231546211727817
+  },
+  {
+   "site": "g3_kinshasa_t0900_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 14.7648230602334
+  },
+  {
+   "site": "g3_kinshasa_t1200_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.94,
+   "band": 0.94,
+   "max_dist": 7.280109889280518
+  },
+  {
+   "site": "g3_kinshasa_t1200_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.92,
+   "band": 0.92,
+   "max_dist": 9.433981132056603
+  },
+  {
+   "site": "g3_kolkata_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_kolkata_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.64,
+   "band": 0.64,
+   "max_dist": 15.264337522473747
+  },
+  {
+   "site": "g3_kolkata_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.5,
+   "band": 0.5,
+   "max_dist": 24.698178070456937
+  },
+  {
+   "site": "g3_kolkata_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.2,
+   "band": 0.2,
+   "max_dist": 32.89376840679705
+  },
+  {
+   "site": "g3_kualalumpur_t0300_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_kualalumpur_t0300_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_kualalumpur_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_kualalumpur_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_lagos_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.64,
+   "band": 0.64,
+   "max_dist": 15.556349186104045
+  },
+  {
+   "site": "g3_lagos_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.6,
+   "band": 0.6,
+   "max_dist": 14.422205101855956
+  },
+  {
+   "site": "g3_lagos_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.7,
+   "band": 0.7,
+   "max_dist": 9.0
+  },
+  {
+   "site": "g3_lagos_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.6,
+   "band": 0.6,
+   "max_dist": 10.295630140987
+  },
+  {
+   "site": "g3_lima_t0000_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.52,
+   "band": 0.52,
+   "max_dist": 30.805843601498726
+  },
+  {
+   "site": "g3_lima_t0000_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.58,
+   "band": 0.58,
+   "max_dist": 30.0
+  },
+  {
+   "site": "g3_lima_t0000_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.76,
+   "band": 0.76,
+   "max_dist": 15.0
+  },
+  {
+   "site": "g3_lima_t0000_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.78,
+   "band": 0.78,
+   "max_dist": 17.029386365926403
+  },
+  {
+   "site": "g3_lima_t0300_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.26,
+   "band": 0.26,
+   "max_dist": 49.64876634922564
+  },
+  {
+   "site": "g3_lima_t0300_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.28,
+   "band": 0.28,
+   "max_dist": 50.0
+  },
+  {
+   "site": "g3_lima_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.76,
+   "band": 0.76,
+   "max_dist": 24.0
+  },
+  {
+   "site": "g3_lima_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.72,
+   "band": 0.72,
+   "max_dist": 24.0
+  },
+  {
+   "site": "g3_lima_t0300_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_lima_t0300_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_lima_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_lima_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_lima_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_lima_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_lima_t0900_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.38,
+   "band": 0.38,
+   "max_dist": 31.240998703626616
+  },
+  {
+   "site": "g3_lima_t0900_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.54,
+   "band": 0.54,
+   "max_dist": 30.479501308256342
+  },
+  {
+   "site": "g3_lima_t0900_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.26,
+   "band": 0.26,
+   "max_dist": 18.788294228055936
+  },
+  {
+   "site": "g3_lima_t0900_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.66,
+   "band": 0.66,
+   "max_dist": 36.76955262170047
+  },
+  {
+   "site": "g3_lima_t1200_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 22.0
+  },
+  {
+   "site": "g3_lima_t1200_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 22.0
+  },
+  {
+   "site": "g3_london_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_london_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_london_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_london_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_losangeles_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_losangeles_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_losangeles_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_losangeles_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_madrid_t0600_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_madrid_t0600_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_madrid_t0900_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_madrid_t0900_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_manila_t0000_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.7,
+   "band": 0.7,
+   "max_dist": 21.095023109728988
+  },
+  {
+   "site": "g3_manila_t0000_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.78,
+   "band": 0.78,
+   "max_dist": 20.248456731316587
+  },
+  {
+   "site": "g3_manila_t0000_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_manila_t0000_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_manila_t0000_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.6,
+   "band": 0.6,
+   "max_dist": 16.97056274847714
+  },
+  {
+   "site": "g3_manila_t0000_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 14.866068747318506
+  },
+  {
+   "site": "g3_manila_t0300_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.6,
+   "band": 0.6,
+   "max_dist": 8.54400374531753
+  },
+  {
+   "site": "g3_manila_t0300_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.2,
+   "band": 0.2,
+   "max_dist": 21.540659228538015
+  },
+  {
+   "site": "g3_manila_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.5,
+   "band": 0.5,
+   "max_dist": 10.0
+  },
+  {
+   "site": "g3_manila_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.64,
+   "band": 0.64,
+   "max_dist": 10.0
+  },
+  {
+   "site": "g3_manila_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 6.708203932499369
+  },
+  {
+   "site": "g3_manila_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_manila_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_manila_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_manila_t0900_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 7.0
+  },
+  {
+   "site": "g3_manila_t0900_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_manila_t0900_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 23.706539182259394
+  },
+  {
+   "site": "g3_manila_t0900_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 23.706539182259394
+  },
+  {
+   "site": "g3_manila_t1200_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_manila_t1200_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 5.830951894845301
+  },
+  {
+   "site": "g3_mexicocity_t0600_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.46,
+   "band": 0.46,
+   "max_dist": 11.180339887498949
+  },
+  {
+   "site": "g3_mexicocity_t0600_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.54,
+   "band": 0.54,
+   "max_dist": 11.180339887498949
+  },
+  {
+   "site": "g3_mexicocity_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_mexicocity_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 12.041594578792296
+  },
+  {
+   "site": "g3_miami_t0600_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_miami_t0600_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_miami_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_miami_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_montreal_t0000_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_montreal_t0000_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.66,
+   "band": 0.66,
+   "max_dist": 13.416407864998739
+  },
+  {
+   "site": "g3_montreal_t0000_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_montreal_t0000_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_montreal_t0300_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 5.385164807134504
+  },
+  {
+   "site": "g3_montreal_t0300_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.38,
+   "band": 0.38,
+   "max_dist": 103.24727599312246
+  },
+  {
+   "site": "g3_montreal_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_montreal_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_montreal_t0300_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_montreal_t0300_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.12,
+   "band": 0.12,
+   "max_dist": 19.1049731745428
+  },
+  {
+   "site": "g3_montreal_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.98,
+   "band": 0.98,
+   "max_dist": 14.212670403551895
+  },
+  {
+   "site": "g3_montreal_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.42,
+   "band": 0.42,
+   "max_dist": 13.601470508735444
+  },
+  {
+   "site": "g3_montreal_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.42,
+   "band": 0.42,
+   "max_dist": 15.0
+  },
+  {
+   "site": "g3_montreal_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.24,
+   "band": 0.24,
+   "max_dist": 15.620499351813308
+  },
+  {
+   "site": "g3_montreal_t0900_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.92,
+   "band": 0.92,
+   "max_dist": 12.649110640673518
+  },
+  {
+   "site": "g3_montreal_t0900_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.36,
+   "band": 0.36,
+   "max_dist": 13.601470508735444
+  },
+  {
+   "site": "g3_montreal_t0900_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.6,
+   "band": 0.6,
+   "max_dist": 17.804493814764857
+  },
+  {
+   "site": "g3_montreal_t0900_0900",
+   "tree": "large",
+   "n": 0
+  },
+  {
+   "site": "g3_montreal_t1200_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_montreal_t1200_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_moscow_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_moscow_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_moscow_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.48,
+   "band": 0.48,
+   "max_dist": 38.897300677553446
+  },
+  {
+   "site": "g3_moscow_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 38.27531841800928
+  },
+  {
+   "site": "g3_mumbai_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.6,
+   "band": 0.6,
+   "max_dist": 44.0
+  },
+  {
+   "site": "g3_mumbai_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.2,
+   "band": 0.2,
+   "max_dist": 49.09175083453431
+  },
+  {
+   "site": "g3_mumbai_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_mumbai_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 32.01562118716424
+  },
+  {
+   "site": "g3_nairobi_t0000_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 6.708203932499369
+  },
+  {
+   "site": "g3_nairobi_t0000_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 6.708203932499369
+  },
+  {
+   "site": "g3_nairobi_t0000_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 13.0
+  },
+  {
+   "site": "g3_nairobi_t0000_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 13.0
+  },
+  {
+   "site": "g3_nairobi_t0000_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_nairobi_t0000_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_nairobi_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.32,
+   "band": 0.32,
+   "max_dist": 14.7648230602334
+  },
+  {
+   "site": "g3_nairobi_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.36,
+   "band": 0.36,
+   "max_dist": 53.31041174104736
+  },
+  {
+   "site": "g3_nairobi_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.4,
+   "band": 0.4,
+   "max_dist": 33.60059523282288
+  },
+  {
+   "site": "g3_nairobi_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.64,
+   "band": 0.64,
+   "max_dist": 33.301651610693426
+  },
+  {
+   "site": "g3_nairobi_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.6,
+   "band": 0.6,
+   "max_dist": 19.235384061671343
+  },
+  {
+   "site": "g3_nairobi_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.58,
+   "band": 0.58,
+   "max_dist": 16.492422502470642
+  },
+  {
+   "site": "g3_nairobi_t0900_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.36,
+   "band": 0.36,
+   "max_dist": 12.041594578792296
+  },
+  {
+   "site": "g3_nairobi_t0900_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.64,
+   "band": 0.64,
+   "max_dist": 11.40175425099138
+  },
+  {
+   "site": "g3_nairobi_t0900_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.48,
+   "band": 0.48,
+   "max_dist": 34.36568055487916
+  },
+  {
+   "site": "g3_nairobi_t0900_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.68,
+   "band": 0.68,
+   "max_dist": 34.36568055487916
+  },
+  {
+   "site": "g3_nairobi_t0900_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_nairobi_t0900_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_nairobi_t1200_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.86,
+   "band": 0.86,
+   "max_dist": 7.615773105863909
+  },
+  {
+   "site": "g3_nairobi_t1200_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.84,
+   "band": 0.84,
+   "max_dist": 10.295630140987
+  },
+  {
+   "site": "g3_riodejaneiro_t0300_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_riodejaneiro_t0300_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_riodejaneiro_t0300_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 12.206555615733702
+  },
+  {
+   "site": "g3_riodejaneiro_t0300_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.82,
+   "band": 0.82,
+   "max_dist": 12.806248474865697
+  },
+  {
+   "site": "g3_riyadh_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_riyadh_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_riyadh_t0600_0600",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_riyadh_t0600_0600",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_santiago_t0600_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_santiago_t0600_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_santiago_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 8.94427190999916
+  },
+  {
+   "site": "g3_santiago_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.9,
+   "band": 0.9,
+   "max_dist": 8.94427190999916
+  },
+  {
+   "site": "g3_saopaulo_t0300_1200",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_saopaulo_t0300_1200",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_saopaulo_t0600_0000",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_saopaulo_t0600_0000",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_seoul_t0300_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_seoul_t0300_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_seoul_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_seoul_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_shanghai_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_shanghai_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_shanghai_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_shanghai_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_singapore_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_singapore_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.8,
+   "band": 0.8,
+   "max_dist": 9.219544457292887
+  },
+  {
+   "site": "g3_singapore_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_singapore_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_sydney_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_sydney_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_sydney_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_sydney_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_tehran_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_tehran_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_tehran_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_tehran_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_tokyo_t0600_0300",
+   "tree": "small",
+   "n": 50,
+   "in_P": 0.1,
+   "band": 0.1,
+   "max_dist": 33.54101966249684
+  },
+  {
+   "site": "g3_tokyo_t0600_0300",
+   "tree": "large",
+   "n": 50,
+   "in_P": 0.0,
+   "band": 0.0,
+   "max_dist": 36.138621999185304
+  },
+  {
+   "site": "g3_tokyo_t0600_0900",
+   "tree": "small",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  },
+  {
+   "site": "g3_tokyo_t0600_0900",
+   "tree": "large",
+   "n": 50,
+   "in_P": 1.0,
+   "band": 1.0,
+   "max_dist": 6.0
+  }
+ ]
+}
