@@ -43,7 +43,8 @@ for f in sorted((HERE / "ped_rules_out").glob("*.json")):
                  "cool_A_ok": all(abs(m["cool_A"] - m["cool_A_logged"]) < 1e-9 for m in r["designs"]),
                  "base": e["V0"]["base"], "greedy": e["V0"]["greedy"], "policy": e["V0"]["policy"],
                  "rule": {k: {"ped_cool": mean(k, "ped_cool"), "exceed_55": mean(k, "exceed_55"),
-                              "exceed_60": mean(k, "exceed_60")} for k in T1 + T2 if by.get(k)}})
+                              "exceed_60": mean(k, "exceed_60")} for k in T1 + T2 if by.get(k)},
+                 "single": {k: max(m["ped_cool"] for m in by[k]) for k in T1 + T2 if by.get(k)}})
 
 cs = [r["city"] for r in rows]
 g = np.array([r["greedy"]["ped_cool"] for r in rows]); p = np.array([r["policy"]["ped_cool"] for r in rows])
@@ -83,5 +84,14 @@ for th in (55, 60):
     c2 = [cs[i] for i in keep]
     out["C2"][f"{th}C"] = {"n_dropped": len(rows) - len(keep), "greedy": cboot(rg, c2), "best_ped_tier1": cboot(rb, c2),
                            "policy": cboot(rp, c2), "greedy_minus_rule": cboot(rg - rb, c2)}
+# Added 2026-12-22, after the fixed analysis: best single design per condition (every rule seed on its own), the
+# definition used for the block-mean dividend. The fixed analysis above enters rules at their seed means.
+single = [max([("greedy", r["greedy"]["ped_cool"]), ("policy", r["policy"]["ped_cool"])] + list(r["single"].items()),
+              key=lambda t: t[1]) for r in rows]
+s = np.array([v for _, v in single])
+out["ped_dividend_single_design"] = {"best_design_mean_K": float(s.mean()), "dividend_K": cboot(s - b, cs),
+                                     "dividend_pct_of_rule": cboot(100 * (s - b) / b, cs),
+                                     "ratio_of_means_pct": float(100 * (s.mean() / b.mean() - 1)),
+                                     "best_design_counts": dict(Counter(k for k, _ in single).most_common())}
 (HERE / "ped_rules_summary.json").write_text(json.dumps(out, indent=1))
 print(json.dumps(out, indent=1))

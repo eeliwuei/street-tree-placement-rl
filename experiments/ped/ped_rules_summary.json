@@ -228,5 +228,35 @@
     324
    ]
   }
+ },
+ "ped_dividend_single_design": {
+  "best_design_mean_K": 0.2984170845642095,
+  "dividend_K": [
+   0.03601775537530266,
+   0.02018209254543313,
+   0.05427432132193543,
+   51,
+   332
+  ],
+  "dividend_pct_of_rule": [
+   20.70787293365474,
+   11.273168986041274,
+   31.624341116768793,
+   51,
+   332
+  ],
+  "ratio_of_means_pct": 13.72631381590641,
+  "best_design_counts": {
+   "building_side": 207,
+   "greedy": 44,
+   "edge_row": 32,
+   "hotspot": 29,
+   "sunny_row": 7,
+   "shade_area": 4,
+   "random": 3,
+   "max_canopy": 3,
+   "even_spread": 2,
+   "policy": 1
+  }
  }
 }
