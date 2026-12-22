@@ -79,3 +79,6 @@ experiments/e5/e5_log/
 
 # OS
 .DS_Store
+
+# atlas export (input of atlas/build_data.py; the built files are in atlas/data)
+experiments/ped/atlas_out/

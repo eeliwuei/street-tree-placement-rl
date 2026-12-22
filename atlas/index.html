@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Tree cooling atlas</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.3.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="atlas.css">
+</head><body>
+<div id="map" aria-label="Globe with the study cities"></div>
+<aside id="panel">
+  <section id="world">
+    <h1>Tree cooling atlas</h1>
+    <p class="lead">Ten new trees, 166 city blocks that no method was trained on, five ways to place them. Which one cools most depends on the ground you count.</p>
+  </section>
+  <section id="block" hidden>
+    <button id="back" class="link" type="button">← All cities</button>
+    <h2 id="cname"></h2>
+    <p id="cmeta" class="muted"></p>
+    <div id="pager" class="pager"><button id="prev" type="button" aria-label="Previous block">‹</button><span id="pn"></span><button id="next" type="button" aria-label="Next block">›</button></div>
+  </section>
+  <div class="ctl">
+    <span class="lab" id="l-m">Count cooling over</span>
+    <div class="seg" role="group" aria-labelledby="l-m" id="metric"><button type="button" data-v="block">Whole block</button><button type="button" data-v="zone">Beside buildings</button></div>
+  </div>
+  <div class="ctl">
+    <span class="lab" id="l-t">Tree size</span>
+    <div class="seg" role="group" aria-labelledby="l-t" id="tree"><button type="button" data-v="small">Small, 5 m</button><button type="button" data-v="large">Large, 12 m</button></div>
+  </div>
+  <div class="ctl">
+    <span class="lab" id="l-d">Placement method</span>
+    <div id="bars" role="group" aria-labelledby="l-d"></div>
+    <p id="note" class="muted small"></p>
+  </div>
+  <div id="facts" hidden></div>
+  <div id="find">
+    <label class="lab" for="q">Cities, by cooling with this method</label>
+    <input id="q" type="search" placeholder="Search a city" autocomplete="off">
+    <div id="list"></div>
+  </div>
+  <p class="foot"><button id="aboutBtn" class="link" type="button">About the data</button></p>
+</aside>
+<div id="tools" hidden><div id="layers" role="group" aria-label="Map layers"></div>
+  <label id="cmpl">Compare with <select id="cmp"></select></label></div>
+<div id="legend"><span id="lt"></span><div id="ramp"></div><div id="lv"></div></div>
+<div id="msg" role="status" aria-live="polite" hidden></div>
+<dialog id="about" aria-labelledby="ah">
+  <h2 id="ah">About the data</h2>
+  <p>Each block is about 300 m by 300 m and was held out from training. Nine of the 51 cities, marked “unseen”, gave no training block at all. Every block is simulated on the sunniest summer day of its weather file, 09:00–16:00, with the SOLWEIG model.</p>
+  <p><b>Cooling</b> is the drop in mean radiant temperature (T<sub>mrt</sub>), averaged over the window and over the ground that counts: all ground in the block, or only the ground 2–6 m from a building wall. T<sub>mrt</sub> sums up the radiant heat a person receives. It is not air temperature.</p>
+  <p><b>Averages over both tree sizes</b> (332 conditions, K)</p>
+  <div class="scroll"><table id="tab"><thead><tr><th>Method</th><th>Whole block</th><th>Beside buildings</th></tr></thead><tbody></tbody></table></div>
+  <p>The two rules run with up to five random seeds. Averages use all seeds, and the map shows the first. The building-side rule plants 2–6 m from walls, so counting beside buildings favors it by construction.</p>
+  <p>Absolute values are probably too high: field data suggest the model overstates tree shade. Building outlines and canopy are model inputs with errors, not a survey. The positions are not planting advice, since utilities, access and property were not checked.</p>
+  <p class="muted small">Buildings: Overture Maps (ODbL), OpenStreetMap contributors (ODbL), Google Open Buildings, GlobalBuildingAtlas (CC BY-NC 4.0), GHS-BUILT-H, AHN, IGN, USGS 3DEP. Canopy: Meta canopy height, corrected in this study. Streets: OpenFreeMap, OpenStreetMap. Land outline: Natural Earth.</p>
+  <form method="dialog"><button class="solid">Close</button></form>
+</dialog>
+<script src="https://unpkg.com/maplibre-gl@5.3.0/dist/maplibre-gl.js"></script>
+<script src="atlas.js"></script>
+</body></html>
