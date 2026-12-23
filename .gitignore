@@ -82,3 +82,4 @@ experiments/e5/e5_log/
 
 # atlas export (input of atlas/build_data.py; the built files are in atlas/data)
 experiments/ped/atlas_out/
+experiments/ped/zone_robust_maps/

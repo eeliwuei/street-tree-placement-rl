@@ -31,12 +31,14 @@ from the files shipped here.
 | Sec. 3.6 Learned placement policy | `policy/train_policy.py`, `policy/phys_worker.py`, `policy/run_p11_grpo.sh` (stage 1), `policy/run_p16.sh` (stage 2), lineage runs `run_p10g.sh`, `run_p12d.sh`, `run_p13.sh`, `run_p15.sh`, `export_spill2.py`, `fit_out_model.py`; run records in `policy/runs/*/` | yes (`policy/exported_fix2/`, a CUDA GPU, 24 CPU workers) |
 | Sec. 3.7 Evaluation and statistics | `experiments/rules/cluster_ci.py`, `extra_stats.py`, `analyze_rules.py`, `e6_analyze.py`, `budget_curves.py`, `experiments/e123/e123_report.py`, `e4_report.py`, `f3.py`, `experiments/exit/make_split.py` (`split_v1.json`) | no for the summaries (inputs shipped); see the notes for `extra_stats.py` and `analyze_rules.py` |
 | Table 4 and Fig. 3 (placement dividend over practice rules) | `experiments/rules/analyze_rules.py` -> `rules_summary.json`, `rules_rows.json`, `rules_analysis95_e6.txt` | yes for a rerun (reads training-run `designs.jsonl`); final outputs shipped |
-| Table 5 and Sec. 4.2 (cooling in the pedestrian zone; transmissivity 30 % in Table 8) | `experiments/ped/ped_eval.py` (SOLWEIG reruns with hourly fields), `ped_analyze.py` -> `ped_summary.json`, `ped_diag_all.py` -> `ped_diag_all.json` (trunk positions, all 332 conditions; `ped_diag.py` sampled small trees only), `ped_diag_rules.py` -> `ped_diag_rules.json` (trunks inside the zone); all eight rules scored in the zone: `ped_rules.py`, `ped_rules_analyze.py` -> `ped_rules_summary.json` (per-condition `ped_rules_out/`); greedy aimed at the zone: `zone_greedy.py`, `zone_greedy_analyze.py` -> `zone_greedy_summary.json` (per-condition `zone_greedy_out/`); Fig. 4: `layout_export.py`; per-condition results `experiments/ped/ped_out/` | yes for a rerun (site rasters, `policy/exported_fix2/`, rule designs, `e12_results.jsonl`); no for `ped_analyze.py` |
+| Table 5 and Sec. 4.2 (cooling in the frontage zone, called `P`, "pedestrian" or "zone" in the code; transmissivity 30 % in Table 7) | `experiments/ped/ped_eval.py` (SOLWEIG reruns with hourly fields), `ped_analyze.py` -> `ped_summary.json`, `ped_diag_all.py` -> `ped_diag_all.json` (trunk positions, all 332 conditions; `ped_diag.py` sampled small trees only), `ped_diag_rules.py` -> `ped_diag_rules.json` (trunks inside the zone); all eight rules scored in the zone: `ped_rules.py`, `ped_rules_analyze.py` -> `ped_rules_summary.json` (per-condition `ped_rules_out/`); frontage greedy: `zone_greedy.py`, `zone_greedy_analyze.py` -> `zone_greedy_summary.json` (per-condition `zone_greedy_out/`); Fig. 5: `layout_export.py`; per-condition results `experiments/ped/ped_out/` | yes for a rerun (site rasters, `policy/exported_fix2/`, rule designs, `e12_results.jsonl`); no for `ped_analyze.py` |
+| Fig. 4 and Supplementary S10 (other settings and zone widths, street zone) | `experiments/ped/zone_robust.py` -> `zone_robust_out/`, `street_zone.py` (street segments in `street_osm/`, then street greedy) -> `street_zone_out/`, `zone_checks.py` -> `zone_checks.json` | yes for `zone_robust.py` and `street_zone.py` (site rasters; `street_zone.py` also needs the cooling maps that `zone_robust.py` writes); no for `zone_checks.py` |
+| Sec. 4.1 by climate group, policy gain by city (Supplementary S5), exceedance shares, field pairs (Supplementary S9) | `experiments/rules/review_checks.py` -> `review_checks.json` | no |
 | Sec. 3.4 and Supplementary S4 (greedy with corrected kernel and common spacing) | `experiments/rules/greedy_k0_check.py` -> `greedy_k0_check.json`, `greedy_spacing.py` -> `greedy_spacing_out/`, `greedy_spacing_analyze.py` -> `greedy_spacing_check.json` | yes for `greedy_spacing.py` and `greedy_k0_check.py` (`policy/exported_fix2/`); no for `greedy_spacing_analyze.py` |
 | Table 6 (transfer to held-out blocks and unseen cities) | `experiments/e123/e12.py`, `experiments/rules/cluster_ci.py`, `extra_stats.py`, `experiments/paper_dl/e3sum.py`, `chk2.py` | no for the statistics (`e12_results.jsonl`, `e3_out/` shipped) |
-| Table 7 and Fig. 5 (equal-budget search) | `experiments/e123/e4.py`, `e4_report.py`, `experiments/rules/budget_curves.py`, `e6.py`, `e6_analyze.py` | no for the summaries (`e4_out/`, `e6_out/` shipped) |
+| Supplementary S6 (equal-budget search) | `experiments/e123/e4.py`, `e4_report.py`, `experiments/rules/budget_curves.py`, `e6.py`, `e6_analyze.py` | no for the summaries (`e4_out/`, `e6_out/` shipped) |
 | Fig. 6 (where transfer fails) | `experiments/e123/f3.py`, `f3_train.py`, `experiments/rules/extra_stats.py` | no for the statistics (`f3_features.jsonl`, `f3_train_features.jsonl` shipped); yes for a rerun of `f3.py` / `f3_train.py` (site rasters) |
-| Table 8 (sensitivity to simulation settings, including transmissivity 30 %), Supplementary Table S2 (cooling by location) | `experiments/e123/e123_lib.py` (`VARIANTS`, `fields`, `decompose`), `e12.py`, `e123_report.py`, `experiments/rules/cluster_ci.py` | no for the statistics |
+| Table 7 (sensitivity to simulation settings, including transmissivity 30 %), Supplementary Table S2 (cooling by location) | `experiments/e123/e123_lib.py` (`VARIANTS`, `fields`, `decompose`), `e12.py`, `e123_report.py`, `experiments/rules/cluster_ci.py` | no for the statistics |
 | Open-data versus LiDAR test (Sec. 3.7, Sec. 4.4) | `globalgen/validate_physics.py`, `globalgen/canopy_fix/phys_transfer.py`, `phys_masked.py`, `summarize_phys.py`; per-block results in `globalgen/canopy_fix/validation/physics/{best,mask8f}/` | yes (LiDAR and open-data blocks) |
 | Earlier check: transmissivity 20 and 30 % on benchmark conditions | `multisite/reeval_psi.py`, `multisite/run_psi.sh`; results `multisite/runs_fix/*/*_n10/psi_sensitivity.json` | yes (site rasters and earlier search designs not shipped) |
 | Field check, Los Angeles schoolyards (Discussion, Limitations) | `satellite/scripts/p3/` (`p3_ept.py`, `p3_naip.py`, `p3_layers.py`, `p3_insitu.py`, `p3_insitu_contrast.py`, `p3_insitu_spill.py`, `p3_insitu_spill_fit.py`); results `satellite/results/p3/insitu/` | no for the contrasts and the beyond-shadow fit; yes for the SOLWEIG reruns (USGS 3DEP point cloud, NAIP, OpenStreetMap) |
@@ -79,7 +81,7 @@ street-tree-placement-rl/
 ## Interactive atlas
 
 `atlas/` shows the 166 held-out blocks on a globe and in three dimensions, with the trunk positions of five designs, their
-simulated Tmrt reduction and their cooling over the block and in the pedestrian zone. It needs a web server and a network
+simulated Tmrt reduction and their cooling over the block and in the frontage zone. It needs a web server and a network
 connection for MapLibre and the base map:
 
 ```bash
@@ -149,13 +151,13 @@ These commands run from a fresh clone, without site rasters or SOLWEIG, and reco
 from the shipped intermediate results. They need `numpy`, `scipy` and `pandas` (and `pyproj` for the field check).
 
 ```bash
-# Table 6 and Table 8 intervals (city-cluster bootstrap, 10,000 resamples) -> experiments/rules/cluster_ci.json
+# Table 6 and Table 7 intervals (city-cluster bootstrap, 10,000 resamples) -> experiments/rules/cluster_ci.json
 python3 experiments/rules/cluster_ci.py
-# Table 8 point values and Supplementary Table S2 (cooling by location) -> experiments/e123/e123_report.json
+# Table 7 point values and Supplementary Table S2 (cooling by location) -> experiments/e123/e123_report.json
 python3 experiments/e123/e123_report.py
-# Table 6 (equal-budget hill climbing on 332 held-out conditions)
+# Supplementary S6 (equal-budget hill climbing on 332 held-out conditions)
 python3 experiments/e123/e4_report.py
-# Fig. 4: budget curves and the GA / ILS comparison on 162 unseen-city conditions
+# Supplementary S6: budget curves and the GA / ILS comparison on 162 unseen-city conditions
 python3 experiments/rules/budget_curves.py
 python3 experiments/rules/e6_analyze.py
 # Numbers of the first search set and loss counts quoted in Sec. 4.2
@@ -366,7 +368,7 @@ bash experiments/e123/run_e3.sh 6 10             # physics greedy + hill climbin
 python3 experiments/paper_dl/e3sum.py
 ```
 
-### 6. Equal-budget search (Table 6, Fig. 4)
+### 6. Equal-budget search (Supplementary S6)
 
 ```bash
 bash experiments/e123/run_e4.sh e4_configs.txt 6          # hill climbing, 96 evaluations, V0 and isotropic sky -> e4_out/
@@ -378,7 +380,7 @@ python3 experiments/rules/budget_curves.py                # budget_curves.json
 
 The configuration lists are given relative to the script directory, because the scripts change into it.
 
-### 7. Where transfer fails (Fig. 5) and statistics
+### 7. Where transfer fails (Fig. 6) and statistics
 
 ```bash
 export SOLWEIG_NO_GPU=1 MS_LEAF_ON=1 MS_TREE_GROUND=0
@@ -522,6 +524,6 @@ This repository is released under the GNU General Public License v3.0 ([LICENSE]
 (Wallenberg, Lindberg and Rayner, 2022; https://github.com/UMEP-dev/UMEP-processing), which is GPL-3.0, and
 `multisite/site_problem.py` builds on them; GPL-3.0 for the whole repository follows from these files. The port
 follows the current UMEP-processing source, not the Zenodo archive of the TreePlanter paper; the deviations are
-listed in `treeplanter/SPEC.md`. Data produced with this code carry the licences of their sources
+listed in `treeplanter/SPEC.md`. The street segments in `experiments/ped/street_osm/` come from the Overture Maps transportation theme (release 2026-11-18.0), (c) OpenStreetMap contributors and Overture Maps Foundation, and are available under the ODbL 1.0. Data produced with this code carry the licences of their sources
 ([docs/DATA.md](docs/DATA.md)); in particular blocks built with GlobalBuildingAtlas heights are for non-commercial
 use only.

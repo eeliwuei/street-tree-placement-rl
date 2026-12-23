@@ -2,8 +2,8 @@
 
 A static page (`index.html`, `atlas.css`, `atlas.js`) and its data (`data/`). Serve the folder with any web server.
 
-`data/blocks/<block>.json` holds building outlines and heights, canopy, the pedestrian zone, and for each tree size five
-designs: TreePlanter greedy, zone greedy, the learned policy, the best tier-1 rule for the block mean and the building-side
+`data/blocks/<block>.json` holds building outlines and heights, canopy, the frontage zone (ground 2–6 m from buildings), and for each tree size five
+designs: TreePlanter greedy, frontage greedy, the learned policy, the best tier-1 rule for the block mean and the building-side
 rule. The files are written by `build_data.py` from the output of `../experiments/ped/atlas_export.py`.
 
 ## Data licence
