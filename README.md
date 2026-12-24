@@ -1,7 +1,7 @@
 # Learned street tree placement for radiant cooling across cities
 
 This repository holds the code, configuration and small result files behind the paper *How much does optimized tree placement
-add over practice rules? Radiant cooling in 538 urban blocks of 52 cities* (Wei Liu, DeepFarm Inc.; submitted to
+add over practice rules? Radiant cooling in 538 urban blocks of 52 cities* (Zhiying Jin, Wei Liu and Seojin Jang, DeepFarm Inc.; submitted to
 Sustainable Cities and Society). The study places ten new trees (small: 5 m tall, 3 m crown; large: 12 m tall, 7 m
 crown) in 538 urban blocks of 52 cities, giving 1,076 conditions, and scores every design with the open-source SOLWEIG
 model as the area-mean reduction of mean radiant temperature (Tmrt) between 09:00 and 16:00 (seven hourly steps) on a
