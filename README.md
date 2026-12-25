@@ -510,8 +510,6 @@ not shipped. Full citations of all data sources are in [docs/DATA.md](docs/DATA.
 
 The paper reference will be added on publication.
 
-Software citation metadata is in [CITATION.cff](CITATION.cff).
-
 ## Licence
 
 This repository is released under the GNU General Public License v3.0 ([LICENSE](LICENSE)).
