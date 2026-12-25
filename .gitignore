@@ -88,5 +88,6 @@ experiments/ped/zone_robust_maps/
 # per-condition outputs, shipped as .tar.gz
 experiments/ped/plantable_out/
 experiments/ped/plantable2_out/
+experiments/ped/plantable_fix_out/
 experiments/ped/plantable_err.txt
 experiments/ped/plantable_cooling.json
