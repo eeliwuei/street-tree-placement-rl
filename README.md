@@ -1,8 +1,7 @@
 # Learned street tree placement for radiant cooling across cities
 
-This repository holds the code, configuration and small result files behind the paper *How much does optimized tree placement
-add over practice rules? Radiant cooling in 538 urban blocks of 52 cities* (Zhiying Jin, Wei Liu and Seojin Jang, DeepFarm Inc.; manuscript prepared for
-Sustainable Cities and Society). The study places ten new trees (small: 5 m tall, 3 m crown; large: 12 m tall, 7 m
+This repository holds the code, configuration and small result files of a study on where to plant street trees for
+radiant cooling. The study places ten new trees (small: 5 m tall, 3 m crown; large: 12 m tall, 7 m
 crown) in 538 urban blocks of 52 cities, giving 1,076 conditions, and scores every design with the open-source SOLWEIG
 model as the area-mean reduction of mean radiant temperature (Tmrt) between 09:00 and 16:00 (seven hourly steps) on a
 clear summer day. It contains a headless port of the TreePlanter greedy optimiser (the reference design), eight
@@ -34,6 +33,7 @@ from the files shipped here.
 | Sec. 3.8, Sec. 4.2-4.3, Tables 4-6 and 8, Fig. 4 and 5 (plantable ground without carriageways) | `experiments/ped/plantable2_PROTOCOL.md` (fixed before the run; hashes in `plantable2_PROTOCOL.sha256`), `plantable2.py` (corrected targeted rules, interior designs, search in the interior), `plantable2_analyze.py` -> `plantable2_report.txt`, `plantable2_summary.json`; per-condition designs, trunk positions and cooling in `plantable2_out.tar.gz`; numbers computed after the fixed analysis: `posthoc_table4.py` (last two rows of Table 4), `posthoc_interior.py` (interior count of whole-zone designs), `posthoc_misc.py` (best single designs, shares of block cooling, values of Fig. 4) | no for the analysis (unpack `plantable_out.tar.gz` and `plantable2_out.tar.gz` in `experiments/ped/` first); yes for a rerun |
 | Supplementary S10, first run on plantable ground, and the off-sample settings of Table 6 | `experiments/ped/plantable_PROTOCOL.md`, `plantable.py`, `plantable_analyze.py` -> `plantable_report.txt`, `plantable_summary.json`; `plantable_roads.py` -> `plantable_roads.json` (trunks on carriageways); `layout_plantable.py` (Fig. 5); per-condition results in `plantable_out.tar.gz` | no for the analysis; yes for a rerun |
 | Sec. 4.2 comparison of the two aims, Supplementary S10 added comparisons, corrected second day (Table 6) and late afternoon on plantable ground | `experiments/ped/posthoc_v9.py` -> `posthoc_v9_report.txt`, `posthoc_v9_summary.json`; `plantable_fix_day2.py` (rescoring; the `DAY2` lines of `plantable_report.txt` and `plantable2_report.txt` had 40 conditions one hour off and are replaced by `posthoc_v9_report.txt`) | no for the statistics (`plantable_fix_out.tar.gz`, `plantable_out.tar.gz` and `plantable2_out.tar.gz` shipped, unpack in `experiments/ped`) |
+| Sec. 4.3 and Supplementary Table S10, test of the aim in block interiors and under other settings | `experiments/ped/aim_PROTOCOL.md` (fixed before the run; hashes in `aim_PROTOCOL.sha256`), `aim_robust.py`, `aim_analyze.py` -> `aim_report.txt`, `aim_summary.json` | no for the statistics (`aim_out.tar.gz` shipped, unpack in `experiments/ped`) |
 | Supplementary S10 (cooling in the frontage zone on all open ground, called `P`, "pedestrian" or "zone" in the code; transmissivity 30 %) | `experiments/ped/ped_eval.py` (SOLWEIG reruns with hourly fields), `ped_analyze.py` -> `ped_summary.json`, `ped_diag_all.py` -> `ped_diag_all.json` (trunk positions, all 332 conditions; `ped_diag.py` sampled small trees only), `ped_diag_rules.py` -> `ped_diag_rules.json` (trunks inside the zone); all eight rules scored in the zone: `ped_rules.py`, `ped_rules_analyze.py` -> `ped_rules_summary.json` (per-condition `ped_rules_out/`); frontage greedy: `zone_greedy.py`, `zone_greedy_analyze.py` -> `zone_greedy_summary.json` (per-condition `zone_greedy_out/`); earlier layout figure: `layout_export.py`; per-condition results `experiments/ped/ped_out/` | yes for a rerun (site rasters, `policy/exported_fix2/`, rule designs, `e12_results.jsonl`); no for `ped_analyze.py` |
 | Supplementary S10 (other settings and zone widths, street zone) | `experiments/ped/zone_robust.py` -> `zone_robust_out/`, `street_zone.py` (street segments in `street_osm/`, then street greedy) -> `street_zone_out/`, `zone_checks.py` -> `zone_checks.json` | yes for `zone_robust.py` and `street_zone.py` (site rasters; `street_zone.py` also needs the cooling maps that `zone_robust.py` writes); no for `zone_checks.py` |
 | Sec. 4.1 by climate group, policy gain by city (Supplementary S5), exceedance shares, field pairs (Supplementary S9) | `experiments/rules/review_checks.py` -> `review_checks.json` | no |
@@ -154,7 +154,7 @@ These commands run from a fresh clone, without site rasters or SOLWEIG, and reco
 from the shipped intermediate results. They need `numpy`, `scipy` and `pandas` (and `pyproj` for the field check).
 
 ```bash
-# Table 6 and Table 7 intervals (city-cluster bootstrap, 10,000 resamples) -> experiments/rules/cluster_ci.json
+# Table 7 and Supplementary S2 intervals (city-cluster bootstrap, 10,000 resamples) -> experiments/rules/cluster_ci.json
 python3 experiments/rules/cluster_ci.py
 # Table 7 point values and Supplementary Table S2 (cooling by location) -> experiments/e123/e123_report.json
 python3 experiments/e123/e123_report.py
@@ -351,7 +351,7 @@ python3 experiments/exit/make_split.py          # split_v1.json (shipped; sha256
 
 `e4_configs.txt` is the `held_out` list (332) and `e6_fwd.txt` the `unseen` list (162) of `split_v1.json`.
 
-### 4. Practice rules (Table 4, Fig. 3)
+### 4. Practice rules (Sec. 4.1, Fig. 3, Supplementary S12)
 
 ```bash
 bash experiments/rules/gen_then_eval.sh 10 10   # gen_rules_v2.py (torch env) -> rules_v2_designs.jsonl, then eval_rules.py for every condition
@@ -361,7 +361,7 @@ cd experiments/rules && WITH_E6=1 python3 analyze_rules.py > rules_analysis95_e6
 `gen_rules_v2.py` stores the hash of its own source in the manifest and `eval_rules.py` copies it into every
 result, so any edit to the generator changes the version tag of new results.
 
-### 5. Held-out rescoring, split by location and first search set (Tables 5 and 7, Supplementary Table S2)
+### 5. Held-out rescoring, split by location and first search set (Table 7, Supplementary S2 and S8)
 
 ```bash
 bash experiments/e123/run_e12.sh 50              # E1 (8 settings) + E2 on 332 held-out conditions -> e12_results.jsonl
@@ -383,13 +383,13 @@ python3 experiments/rules/budget_curves.py                # budget_curves.json
 
 The configuration lists are given relative to the script directory, because the scripts change into it.
 
-### 7. Where transfer fails (Fig. 6) and statistics
+### 7. Where transfer fails (Supplementary S5) and statistics
 
 ```bash
 export SOLWEIG_NO_GPU=1 MS_LEAF_ON=1 MS_TREE_GROUND=0
 $TREE_RL_PY_SOLWEIG experiments/e123/f3.py 16          # after E1-E4: f3_features.jsonl (shipped)
 $TREE_RL_PY_SOLWEIG experiments/e123/f3_train.py 16    # f3_train_features.jsonl (shipped; a rerun needs site rasters)
-python3 experiments/rules/cluster_ci.py                # Tables 5 and 7 intervals
+python3 experiments/rules/cluster_ci.py                # Table 7 and Supplementary S8 intervals
 python3 experiments/rules/extra_stats.py               # seen-city row, Köppen groups, Spearman with BH-FDR, regression
 python3 experiments/paper_dl/chk2.py
 ```
@@ -508,15 +508,7 @@ not shipped. Full citations of all data sources are in [docs/DATA.md](docs/DATA.
 
 ## Citation
 
-```bibtex
-@article{liu_street_tree_placement,
-  author  = {Liu, Wei},
-  title   = {How much does optimized tree placement add over practice rules? Radiant cooling in 538 urban blocks of 52 cities},
-  journal = {Sustainable Cities and Society},
-  note    = {Submitted},
-  year    = {2026}
-}
-```
+The paper reference will be added on publication.
 
 Software citation metadata is in [CITATION.cff](CITATION.cff).
 

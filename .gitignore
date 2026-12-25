@@ -89,5 +89,6 @@ experiments/ped/zone_robust_maps/
 experiments/ped/plantable_out/
 experiments/ped/plantable2_out/
 experiments/ped/plantable_fix_out/
+experiments/ped/aim_out/
 experiments/ped/plantable_err.txt
 experiments/ped/plantable_cooling.json

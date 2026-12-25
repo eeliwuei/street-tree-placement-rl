@@ -1,11 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the paper below."
+message: "If you use this code, please cite it as below."
 title: "Learned street tree placement for radiant cooling across cities"
 type: software
 authors:
+  - family-names: Jin
+    given-names: Zhiying
   - family-names: Liu
     given-names: Wei
-    affiliation: DeepFarm Inc.
 repository-code: "https://github.com/eeliwuei/street-tree-placement-rl"
 license: GPL-3.0-only
 keywords:
@@ -15,19 +16,3 @@ keywords:
   - TreePlanter
   - reinforcement learning
   - urban heat
-preferred-citation:
-  type: article
-  title: "How much does optimized tree placement add over practice rules? Radiant cooling in 538 urban blocks of 52 cities"
-  authors:
-    - family-names: Jin
-      given-names: Zhiying
-      affiliation: DeepFarm Inc.
-    - family-names: Liu
-      given-names: Wei
-      affiliation: DeepFarm Inc.
-    - family-names: Jang
-      given-names: Seojin
-      affiliation: DeepFarm Inc.
-  journal: "Sustainable Cities and Society"
-  status: submitted
-  year: 2026
