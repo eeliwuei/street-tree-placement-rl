@@ -55,6 +55,7 @@ satellite/work/p3/logs/
 # exports, checkpoints and run outputs
 policy/exported*/
 policy/runs/*/*.pt
+!policy/runs/p16surr_from_p11/last.pt
 policy/runs/*/designs.jsonl
 policy/runs/*.log
 policy/runs/*.status
@@ -83,3 +84,9 @@ experiments/e5/e5_log/
 # atlas export (input of atlas/build_data.py; the built files are in atlas/data)
 experiments/ped/atlas_out/
 experiments/ped/zone_robust_maps/
+
+# per-condition outputs, shipped as .tar.gz
+experiments/ped/plantable_out/
+experiments/ped/plantable2_out/
+experiments/ped/plantable_err.txt
+experiments/ped/plantable_cooling.json

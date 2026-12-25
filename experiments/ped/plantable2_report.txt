@@ -1,0 +1,256 @@
+332 C, 313 D, 0 errors
+M designs not ok {'sunny_row': 16, 'edge_row': 10, 'max_canopy': 14, 'even_spread': 11, 'random': 13, 'kerb_row': 13, 'kerb_sunny': 16, 'street_sunny_row': 11, 'street_sunniest': 15, 'street_random': 5, 'building_side': 10, 'bside_2d': 12, 'front_sunniest': 8, 'front_random': 5, 'GM': 3, 'ZM': 1, 'SM': 3} | filled trees per design {'kerb_row': 0.15, 'kerb_sunny': 0.14, 'street_sunny_row': 0.14, 'street_sunniest': 0.35, 'street_random': 0.1, 'building_side': 0.13, 'bside_2d': 0.31, 'front_sunniest': 0.19, 'front_random': 0.35}
+I designs not ok {'sunny_row': 35, 'edge_row': 33, 'max_canopy': 34, 'even_spread': 35, 'random': 35, 'kerb_row': 33, 'kerb_sunny': 31, 'street_sunny_row': 33, 'street_sunniest': 33, 'street_random': 28, 'building_side': 35, 'bside_2d': 30, 'front_sunniest': 32, 'front_random': 26, 'GM': 13, 'ZM': 11, 'SM': 10} | filled trees per design {'kerb_row': 0.59, 'kerb_sunny': 0.6, 'street_sunny_row': 0.57, 'street_sunniest': 0.88, 'street_random': 0.52, 'building_side': 0.38, 'bside_2d': 0.65, 'front_sunniest': 0.49, 'front_random': 0.72}
+
+== C1 all plantable ground
+street: 1 aiming (random in zone - random anywhere)                n=329/51 0.3385 vs 0.1780  diff 0.1605 (0.1270 to 0.1984) median 0.0801  ratio 1.902 (1.674 to 2.206)  median ratio 1.638  win 0.97
+street: 2 rule skill (best targeted - random in zone)              n=329/51 0.3781 vs 0.3385  diff 0.0395 (0.0324 to 0.0474) median 0.0241  ratio 1.117 (1.098 to 1.137)  median ratio 1.114  win 0.97
+street: 3 optimization (greedy - best targeted)                    n=329/51 0.4186 vs 0.3781  diff 0.0406 (0.0287 to 0.0562) median 0.0164  ratio 1.107 (1.078 to 1.145)  median ratio 1.066  win 0.90
+                    without top 5: diff 0.0321 (0.0266 to 0.0372) ratio 1.088 (1.073 to 1.101)
+street: best targeted - best untargeted                            n=329/51 0.3781 vs 0.2455  diff 0.1326 (0.1013 to 0.1706) median 0.0590  ratio 1.540 (1.399 to 1.738)  median ratio 1.334  win 0.97
+                    without top 5: diff 0.1117 (0.0910 to 0.1338) ratio 1.452 (1.359 to 1.571)
+street: aiming against placement within the zone                   n=329/51 0.1605 vs 0.0801  diff 0.0804 (0.0528 to 0.1138) median 0.0345  ratio 2.003 (1.653 to 2.494)  median ratio 1.820  win 0.71
+street: random in zone - best untargeted                           n=329/51 0.3385 vs 0.2455  diff 0.0930 (0.0626 to 0.1289) median 0.0319  ratio 1.379 (1.244 to 1.562)  median ratio 1.184  win 0.72
+street: greedy - best untargeted                                   n=329/51 0.4186 vs 0.2455  diff 0.1732 (0.1341 to 0.2183) median 0.0830  ratio 1.705 (1.532 to 1.935)  median ratio 1.459  win 0.99
+   block mean: greedy, best targeted, whole-block greedy [0.2014 0.1927 0.2051] | best rule {'kerb_row': 37, 'kerb_sunny': 148, 'street_sunny_row': 34, 'street_sunniest': 100, 'street_random': 10}
+frontage: 1 aiming (random in zone - random anywhere)              n=331/51 0.2531 vs 0.1102  diff 0.1428 (0.1187 to 0.1696) median 0.0890  ratio 2.296 (2.039 to 2.617)  median ratio 2.137  win 0.99
+frontage: 2 rule skill (best targeted - random in zone)            n=331/51 0.2942 vs 0.2531  diff 0.0411 (0.0334 to 0.0499) median 0.0244  ratio 1.162 (1.137 to 1.192)  median ratio 1.143  win 0.82
+frontage: 3 optimization (greedy - best targeted)                  n=331/51 0.3751 vs 0.2942  diff 0.0809 (0.0659 to 0.0967) median 0.0583  ratio 1.275 (1.238 to 1.313)  median ratio 1.250  win 0.99
+                    without top 5: diff 0.0766 (0.0636 to 0.0902) ratio 1.269 (1.234 to 1.306)
+frontage: best targeted - best untargeted                          n=331/51 0.2942 vs 0.1346  diff 0.1596 (0.1318 to 0.1900) median 0.0985  ratio 2.186 (1.962 to 2.451)  median ratio 1.966  win 0.99
+                    without top 5: diff 0.1455 (0.1224 to 0.1696) ratio 2.086 (1.895 to 2.304)
+frontage: aiming against placement within the zone                 n=331/51 0.1428 vs 0.1220  diff 0.0208 (0.0031 to 0.0400) median 0.0005  ratio 1.171 (1.025 to 1.342)  median ratio 1.003  win 0.51
+frontage: random in zone - best untargeted                         n=331/51 0.2531 vs 0.1346  diff 0.1185 (0.0952 to 0.1438) median 0.0688  ratio 1.880 (1.689 to 2.104)  median ratio 1.666  win 0.95
+frontage: greedy - best untargeted                                 n=331/51 0.3751 vs 0.1346  diff 0.2405 (0.2007 to 0.2818) median 0.1628  ratio 2.787 (2.475 to 3.134)  median ratio 2.567  win 1.00
+   block mean: greedy, best targeted, whole-block greedy [0.1784 0.1754 0.2051] | best rule {'building_side': 47, 'bside_2d': 53, 'front_sunniest': 173, 'front_random': 58}
+
+== C2 interior designs, counted in the interior
+street interior: 1 aiming (random in zone - random anywhere)       n=311/51 0.6611 vs 0.3846  diff 0.2765 (0.2110 to 0.3474) median 0.1444  ratio 1.719 (1.534 to 1.941)  median ratio 1.590  win 0.95
+street interior: 2 rule skill (best targeted - random in zone)     n=311/51 0.7324 vs 0.6611  diff 0.0713 (0.0593 to 0.0829) median 0.0435  ratio 1.108 (1.095 to 1.121)  median ratio 1.100  win 0.93
+street interior: 3 optimization (greedy - best targeted)           n=311/51 0.8117 vs 0.7324  diff 0.0793 (0.0613 to 0.0988) median 0.0386  ratio 1.108 (1.088 to 1.126)  median ratio 1.080  win 0.91
+                    without top 5: diff 0.0696 (0.0563 to 0.0823) ratio 1.099 (1.082 to 1.114)
+street interior: best targeted - best untargeted                   n=311/51 0.7324 vs 0.5029  diff 0.2295 (0.1750 to 0.2876) median 0.1078  ratio 1.456 (1.350 to 1.576)  median ratio 1.258  win 0.94
+                    without top 5: diff 0.1933 (0.1563 to 0.2342) ratio 1.387 (1.303 to 1.494)
+street interior: aiming against placement within the zone          n=311/51 0.2765 vs 0.1506  diff 0.1259 (0.0747 to 0.1812) median 0.0470  ratio 1.836 (1.519 to 2.207)  median ratio 1.528  win 0.62
+street interior: random in zone - best untargeted                  n=311/51 0.6611 vs 0.5029  diff 0.1582 (0.1083 to 0.2107) median 0.0475  ratio 1.315 (1.215 to 1.427)  median ratio 1.123  win 0.66
+street interior: greedy - best untargeted                          n=311/51 0.8117 vs 0.5029  diff 0.3088 (0.2412 to 0.3820) median 0.1544  ratio 1.614 (1.483 to 1.757)  median ratio 1.391  win 0.99
+   block mean: greedy, best targeted, whole-block greedy [0.4183 0.3926 0.4301] | best rule {'kerb_row': 52, 'kerb_sunny': 120, 'street_sunny_row': 36, 'street_sunniest': 82, 'street_random': 21}
+frontage interior: 1 aiming (random in zone - random anywhere)     n=315/51 0.5645 vs 0.2448  diff 0.3197 (0.2529 to 0.3975) median 0.1732  ratio 2.306 (2.015 to 2.674)  median ratio 2.008  win 0.97
+frontage interior: 2 rule skill (best targeted - random in zone)   n=315/51 0.6262 vs 0.5645  diff 0.0617 (0.0482 to 0.0765) median 0.0376  ratio 1.109 (1.087 to 1.135)  median ratio 1.096  win 0.72
+frontage interior: 3 optimization (greedy - best targeted)         n=315/51 0.7925 vs 0.6262  diff 0.1663 (0.1329 to 0.1991) median 0.1192  ratio 1.266 (1.230 to 1.298)  median ratio 1.261  win 0.99
+                    without top 5: diff 0.1568 (0.1258 to 0.1876) ratio 1.264 (1.229 to 1.295)
+frontage interior: best targeted - best untargeted                 n=315/51 0.6262 vs 0.3027  diff 0.3235 (0.2555 to 0.4038) median 0.1818  ratio 2.069 (1.846 to 2.352)  median ratio 1.819  win 0.96
+                    without top 5: diff 0.2805 (0.2327 to 0.3306) ratio 1.934 (1.775 to 2.120)
+frontage interior: aiming against placement within the zone        n=315/51 0.3197 vs 0.2280  diff 0.0917 (0.0417 to 0.1532) median 0.0186  ratio 1.402 (1.182 to 1.682)  median ratio 1.098  win 0.56
+frontage interior: random in zone - best untargeted                n=315/51 0.5645 vs 0.3027  diff 0.2618 (0.1986 to 0.3371) median 0.1224  ratio 1.865 (1.650 to 2.133)  median ratio 1.570  win 0.89
+frontage interior: greedy - best untargeted                        n=315/51 0.7925 vs 0.3027  diff 0.4898 (0.3943 to 0.5946) median 0.3227  ratio 2.618 (2.320 to 2.966)  median ratio 2.295  win 1.00
+   block mean: greedy, best targeted, whole-block greedy [0.3715 0.3576 0.4298] | best rule {'building_side': 40, 'bside_2d': 57, 'front_sunniest': 129, 'front_random': 89}
+
+== walkable part of the zones (no carriageway cells)
+street walkable, greedy aimed at zone: 1 aiming (random in zone - random anywhere) n=329/51 0.4223 vs 0.2208  diff 0.2015 (0.1529 to 0.2559) median 0.1039  ratio 1.912 (1.660 to 2.251)  median ratio 1.653  win 0.95
+street walkable, greedy aimed at zone: 2 rule skill (best targeted - random in zone) n=329/51 0.4615 vs 0.4223  diff 0.0392 (0.0296 to 0.0492) median 0.0215  ratio 1.093 (1.071 to 1.117)  median ratio 1.074  win 0.83
+street walkable, greedy aimed at zone: 3 optimization (greedy - best targeted) n=329/51 0.4306 vs 0.4615  diff -0.0309 (-0.0550 to -0.0090) median -0.0143  ratio 0.933 (0.883 to 0.981)  median ratio 0.953  win 0.35  NOT ABOVE 0
+                    without top 5: diff -0.0438 (-0.0640 to -0.0270) ratio 0.901 (0.860 to 0.938)
+street walkable, greedy aimed at zone: best targeted - best untargeted n=329/51 0.4615 vs 0.2932  diff 0.1683 (0.1246 to 0.2188) median 0.0757  ratio 1.574 (1.412 to 1.781)  median ratio 1.386  win 0.95
+                    without top 5: diff 0.1369 (0.1113 to 0.1652) ratio 1.465 (1.368 to 1.587)
+street walkable, greedy aimed at zone: aiming against placement within the zone n=329/51 0.2015 vs 0.0083  diff 0.1931 (0.1427 to 0.2481) median 0.0931  ratio 24.170 (-194.270 to 237.684)  median ratio 2.111  win 0.83
+street walkable, greedy aimed at zone: random in zone - best untargeted n=329/51 0.4223 vs 0.2932  diff 0.1291 (0.0845 to 0.1808) median 0.0501  ratio 1.440 (1.278 to 1.651)  median ratio 1.254  win 0.75
+street walkable, greedy aimed at zone: greedy - best untargeted    n=329/51 0.4306 vs 0.2932  diff 0.1374 (0.0873 to 0.1982) median 0.0512  ratio 1.469 (1.289 to 1.711)  median ratio 1.246  win 0.78
+   block mean: greedy, best targeted, whole-block greedy [0.2014 0.1904 0.2051] | best rule {'kerb_row': 16, 'kerb_sunny': 34, 'street_sunny_row': 109, 'street_sunniest': 115, 'street_random': 55}
+street walkable, greedy aimed at it: 1 aiming (random in zone - random anywhere) n=330/51 0.4220 vs 0.2211  diff 0.2009 (0.1522 to 0.2554) median 0.1028  ratio 1.909 (1.655 to 2.249)  median ratio 1.650  win 0.95
+street walkable, greedy aimed at it: 2 rule skill (best targeted - random in zone) n=330/51 0.4611 vs 0.4220  diff 0.0391 (0.0294 to 0.0492) median 0.0215  ratio 1.093 (1.070 to 1.117)  median ratio 1.074  win 0.83
+street walkable, greedy aimed at it: 3 optimization (greedy - best targeted) n=330/51 0.6134 vs 0.4611  diff 0.1523 (0.1207 to 0.1867) median 0.0925  ratio 1.330 (1.276 to 1.381)  median ratio 1.297  win 0.99
+                    without top 5: diff 0.1352 (0.1148 to 0.1545) ratio 1.308 (1.266 to 1.347)
+street walkable, greedy aimed at it: best targeted - best untargeted n=330/51 0.4611 vs 0.2933  diff 0.1678 (0.1241 to 0.2183) median 0.0757  ratio 1.572 (1.411 to 1.779)  median ratio 1.383  win 0.95
+                    without top 5: diff 0.1365 (0.1108 to 0.1649) ratio 1.463 (1.367 to 1.585)
+street walkable, greedy aimed at it: aiming against placement within the zone n=330/51 0.2009 vs 0.1914  diff 0.0095 (-0.0322 to 0.0618) median -0.0158  ratio 1.050 (0.840 to 1.347)  median ratio 0.828  win 0.42  NOT ABOVE 0
+street walkable, greedy aimed at it: random in zone - best untargeted n=330/51 0.4220 vs 0.2933  diff 0.1287 (0.0843 to 0.1804) median 0.0496  ratio 1.439 (1.277 to 1.649)  median ratio 1.253  win 0.75
+street walkable, greedy aimed at it: greedy - best untargeted      n=330/51 0.6134 vs 0.2933  diff 0.3201 (0.2519 to 0.3941) median 0.1873  ratio 2.091 (1.851 to 2.380)  median ratio 1.816  win 1.00
+   block mean: greedy, best targeted, whole-block greedy [0.1921 0.1904 0.2051] | best rule {'kerb_row': 16, 'kerb_sunny': 34, 'street_sunny_row': 109, 'street_sunniest': 115, 'street_random': 56}
+frontage walkable, greedy aimed at zone: 1 aiming (random in zone - random anywhere) n=331/51 0.2908 vs 0.1259  diff 0.1650 (0.1378 to 0.1953) median 0.1071  ratio 2.311 (2.063 to 2.621)  median ratio 2.184  win 0.98
+frontage walkable, greedy aimed at zone: 2 rule skill (best targeted - random in zone) n=331/51 0.3391 vs 0.2908  diff 0.0483 (0.0382 to 0.0596) median 0.0288  ratio 1.166 (1.139 to 1.196)  median ratio 1.147  win 0.79
+frontage walkable, greedy aimed at zone: 3 optimization (greedy - best targeted) n=331/51 0.4016 vs 0.3391  diff 0.0625 (0.0511 to 0.0755) median 0.0437  ratio 1.184 (1.159 to 1.210)  median ratio 1.178  win 0.90
+                    without top 5: diff 0.0575 (0.0471 to 0.0697) ratio 1.174 (1.148 to 1.201)
+frontage walkable, greedy aimed at zone: best targeted - best untargeted n=331/51 0.3391 vs 0.1533  diff 0.1858 (0.1536 to 0.2208) median 0.1228  ratio 2.212 (1.992 to 2.472)  median ratio 2.047  win 0.99
+                    without top 5: diff 0.1715 (0.1431 to 0.2010) ratio 2.122 (1.925 to 2.345)
+frontage walkable, greedy aimed at zone: aiming against placement within the zone n=331/51 0.1650 vs 0.1107  diff 0.0543 (0.0353 to 0.0731) median 0.0238  ratio 1.490 (1.313 to 1.675)  median ratio 1.196  win 0.62
+frontage walkable, greedy aimed at zone: random in zone - best untargeted n=331/51 0.2908 vs 0.1533  diff 0.1376 (0.1116 to 0.1662) median 0.0835  ratio 1.898 (1.712 to 2.120)  median ratio 1.743  win 0.95
+frontage walkable, greedy aimed at zone: greedy - best untargeted  n=331/51 0.4016 vs 0.1533  diff 0.2483 (0.2068 to 0.2939) median 0.1651  ratio 2.620 (2.332 to 2.960)  median ratio 2.536  win 0.99
+   block mean: greedy, best targeted, whole-block greedy [0.1784 0.1742 0.2051] | best rule {'building_side': 54, 'bside_2d': 48, 'front_sunniest': 160, 'front_random': 69}
+frontage walkable, greedy aimed at it: 1 aiming (random in zone - random anywhere) n=331/51 0.2908 vs 0.1259  diff 0.1650 (0.1378 to 0.1953) median 0.1071  ratio 2.311 (2.063 to 2.621)  median ratio 2.184  win 0.98
+frontage walkable, greedy aimed at it: 2 rule skill (best targeted - random in zone) n=331/51 0.3391 vs 0.2908  diff 0.0483 (0.0382 to 0.0596) median 0.0288  ratio 1.166 (1.139 to 1.196)  median ratio 1.147  win 0.79
+frontage walkable, greedy aimed at it: 3 optimization (greedy - best targeted) n=331/51 0.4505 vs 0.3391  diff 0.1114 (0.0922 to 0.1310) median 0.0819  ratio 1.329 (1.290 to 1.366)  median ratio 1.317  win 0.99
+                    without top 5: diff 0.1062 (0.0893 to 0.1232) ratio 1.321 (1.286 to 1.356)
+frontage walkable, greedy aimed at it: best targeted - best untargeted n=331/51 0.3391 vs 0.1533  diff 0.1858 (0.1536 to 0.2208) median 0.1228  ratio 2.212 (1.992 to 2.472)  median ratio 2.047  win 0.99
+                    without top 5: diff 0.1715 (0.1431 to 0.2010) ratio 2.122 (1.925 to 2.345)
+frontage walkable, greedy aimed at it: aiming against placement within the zone n=331/51 0.1650 vs 0.1597  diff 0.0053 (-0.0155 to 0.0278) median -0.0097  ratio 1.033 (0.908 to 1.185)  median ratio 0.909  win 0.44  NOT ABOVE 0
+frontage walkable, greedy aimed at it: random in zone - best untargeted n=331/51 0.2908 vs 0.1533  diff 0.1376 (0.1116 to 0.1662) median 0.0835  ratio 1.898 (1.712 to 2.120)  median ratio 1.743  win 0.95
+frontage walkable, greedy aimed at it: greedy - best untargeted    n=331/51 0.4505 vs 0.1533  diff 0.2973 (0.2485 to 0.3469) median 0.2041  ratio 2.939 (2.616 to 3.290)  median ratio 2.754  win 1.00
+   block mean: greedy, best targeted, whole-block greedy [0.1757 0.1742 0.2051] | best rule {'building_side': 54, 'bside_2d': 48, 'front_sunniest': 160, 'front_random': 69}
+
+== groups (C1)
+street small: 1 aiming (random in zone - random anywhere)          n=166/51 0.1439 vs 0.0698  diff 0.0741 (0.0551 to 0.0988) median 0.0457  ratio 2.061 (1.751 to 2.511)  median ratio 1.686  win 0.98
+street small: 2 rule skill (best targeted - random in zone)        n=166/51 0.1641 vs 0.1439  diff 0.0201 (0.0163 to 0.0244) median 0.0152  ratio 1.140 (1.109 to 1.177)  median ratio 1.128  win 0.99
+street small: 3 optimization (greedy - best targeted)              n=166/51 0.1735 vs 0.1641  diff 0.0094 (0.0059 to 0.0141) median 0.0059  ratio 1.057 (1.036 to 1.082)  median ratio 1.042  win 0.84
+                    without top 5: diff 0.0064 (0.0048 to 0.0079) ratio 1.041 (1.030 to 1.051)
+street small: best targeted - best untargeted                      n=166/51 0.1641 vs 0.0997  diff 0.0644 (0.0463 to 0.0884) median 0.0359  ratio 1.646 (1.455 to 1.929)  median ratio 1.386  win 0.97
+                    without top 5: diff 0.0472 (0.0398 to 0.0553) ratio 1.465 (1.385 to 1.577)
+street small: aiming against placement within the zone             n=166/51 0.0741 vs 0.0295  diff 0.0446 (0.0261 to 0.0699) median 0.0235  ratio 2.509 (1.856 to 3.572)  median ratio 2.181  win 0.73
+street small: random in zone - best untargeted                     n=166/51 0.1439 vs 0.0997  diff 0.0442 (0.0257 to 0.0691) median 0.0174  ratio 1.444 (1.250 to 1.728)  median ratio 1.161  win 0.69
+street small: greedy - best untargeted                             n=166/51 0.1735 vs 0.0997  diff 0.0738 (0.0533 to 0.0992) median 0.0437  ratio 1.740 (1.527 to 2.039)  median ratio 1.437  win 0.98
+   block mean: greedy, best targeted, whole-block greedy [0.0802 0.0786 0.0809] | best rule {'kerb_row': 15, 'kerb_sunny': 73, 'street_sunny_row': 13, 'street_sunniest': 64, 'street_random': 1}
+frontage small: 1 aiming (random in zone - random anywhere)        n=166/51 0.1172 vs 0.0482  diff 0.0690 (0.0588 to 0.0803) median 0.0561  ratio 2.431 (2.181 to 2.752)  median ratio 2.293  win 0.99
+frontage small: 2 rule skill (best targeted - random in zone)      n=166/51 0.1434 vs 0.1172  diff 0.0262 (0.0216 to 0.0315) median 0.0218  ratio 1.224 (1.189 to 1.265)  median ratio 1.188  win 0.89
+frontage small: 3 optimization (greedy - best targeted)            n=166/51 0.1831 vs 0.1434  diff 0.0397 (0.0335 to 0.0464) median 0.0333  ratio 1.277 (1.243 to 1.312)  median ratio 1.248  win 1.00
+                    without top 5: diff 0.0369 (0.0312 to 0.0431) ratio 1.266 (1.233 to 1.302)
+frontage small: best targeted - best untargeted                    n=166/51 0.1434 vs 0.0606  diff 0.0828 (0.0706 to 0.0967) median 0.0678  ratio 2.368 (2.141 to 2.646)  median ratio 2.165  win 1.00
+                    without top 5: diff 0.0743 (0.0645 to 0.0847) ratio 2.221 (2.038 to 2.431)
+frontage small: aiming against placement within the zone           n=166/51 0.0690 vs 0.0659  diff 0.0030 (-0.0064 to 0.0122) median -0.0007  ratio 1.046 (0.909 to 1.197)  median ratio 0.991  win 0.49  NOT ABOVE 0
+frontage small: random in zone - best untargeted                   n=166/51 0.1172 vs 0.0606  diff 0.0566 (0.0463 to 0.0674) median 0.0404  ratio 1.935 (1.743 to 2.153)  median ratio 1.780  win 0.95
+frontage small: greedy - best untargeted                           n=166/51 0.1831 vs 0.0606  diff 0.1225 (0.1055 to 0.1406) median 0.0992  ratio 3.024 (2.717 to 3.381)  median ratio 2.727  win 1.00
+   block mean: greedy, best targeted, whole-block greedy [0.0748 0.073  0.0809] | best rule {'building_side': 24, 'bside_2d': 30, 'front_sunniest': 93, 'front_random': 19}
+street large: 1 aiming (random in zone - random anywhere)          n=163/51 0.5367 vs 0.2882  diff 0.2485 (0.1991 to 0.3024) median 0.1718  ratio 1.862 (1.652 to 2.139)  median ratio 1.613  win 0.97
+street large: 2 rule skill (best targeted - random in zone)        n=163/51 0.5960 vs 0.5367  diff 0.0593 (0.0478 to 0.0720) median 0.0474  ratio 1.111 (1.092 to 1.131)  median ratio 1.102  win 0.94
+street large: 3 optimization (greedy - best targeted)              n=163/51 0.6683 vs 0.5960  diff 0.0723 (0.0518 to 0.0991) median 0.0564  ratio 1.121 (1.089 to 1.163)  median ratio 1.097  win 0.96
+                    without top 5: diff 0.0569 (0.0477 to 0.0654) ratio 1.098 (1.083 to 1.113)
+street large: best targeted - best untargeted                      n=163/51 0.5960 vs 0.3940  diff 0.2021 (0.1563 to 0.2555) median 0.1169  ratio 1.513 (1.382 to 1.692)  median ratio 1.301  win 0.97
+                    without top 5: diff 0.1643 (0.1342 to 0.1984) ratio 1.411 (1.322 to 1.530)
+street large: aiming against placement within the zone             n=163/51 0.2485 vs 0.1316  diff 0.1169 (0.0768 to 0.1646) median 0.0580  ratio 1.888 (1.576 to 2.325)  median ratio 1.628  win 0.69
+street large: random in zone - best untargeted                     n=163/51 0.5367 vs 0.3940  diff 0.1427 (0.0995 to 0.1924) median 0.0685  ratio 1.362 (1.241 to 1.522)  median ratio 1.201  win 0.75
+street large: greedy - best untargeted                             n=163/51 0.6683 vs 0.3940  diff 0.2744 (0.2153 to 0.3405) median 0.1886  ratio 1.696 (1.530 to 1.911)  median ratio 1.465  win 1.00
+   block mean: greedy, best targeted, whole-block greedy [0.3248 0.3089 0.3315] | best rule {'kerb_row': 22, 'kerb_sunny': 75, 'street_sunny_row': 21, 'street_sunniest': 36, 'street_random': 9}
+frontage large: 1 aiming (random in zone - random anywhere)        n=165/51 0.3898 vs 0.1726  diff 0.2172 (0.1785 to 0.2600) median 0.1741  ratio 2.258 (1.996 to 2.584)  median ratio 1.992  win 0.98
+frontage large: 2 rule skill (best targeted - random in zone)      n=165/51 0.4459 vs 0.3898  diff 0.0561 (0.0447 to 0.0690) median 0.0366  ratio 1.144 (1.119 to 1.171)  median ratio 1.110  win 0.76
+frontage large: 3 optimization (greedy - best targeted)            n=165/51 0.5682 vs 0.4459  diff 0.1224 (0.0978 to 0.1479) median 0.1098  ratio 1.274 (1.234 to 1.315)  median ratio 1.255  win 0.99
+                    without top 5: diff 0.1148 (0.0938 to 0.1371) ratio 1.267 (1.229 to 1.306)
+frontage large: best targeted - best untargeted                    n=165/51 0.4459 vs 0.2091  diff 0.2368 (0.1936 to 0.2839) median 0.1896  ratio 2.132 (1.905 to 2.401)  median ratio 1.857  win 0.98
+                    without top 5: diff 0.2106 (0.1744 to 0.2476) ratio 2.001 (1.816 to 2.214)
+frontage large: aiming against placement within the zone           n=165/51 0.2172 vs 0.1785  diff 0.0387 (0.0112 to 0.0697) median 0.0023  ratio 1.217 (1.059 to 1.407)  median ratio 1.019  win 0.52
+frontage large: random in zone - best untargeted                   n=165/51 0.3898 vs 0.2091  diff 0.1807 (0.1436 to 0.2213) median 0.1304  ratio 1.864 (1.670 to 2.094)  median ratio 1.579  win 0.95
+frontage large: greedy - best untargeted                           n=165/51 0.5682 vs 0.2091  diff 0.3591 (0.2962 to 0.4241) median 0.3049  ratio 2.718 (2.396 to 3.070)  median ratio 2.418  win 1.00
+   block mean: greedy, best targeted, whole-block greedy [0.2839 0.2796 0.3315] | best rule {'building_side': 23, 'bside_2d': 23, 'front_sunniest': 80, 'front_random': 39}
+street lat<23.5: 1 aiming (random in zone - random anywhere)       n=144/20 0.3480 vs 0.1903  diff 0.1576 (0.1072 to 0.2076) median 0.0754  ratio 1.828 (1.562 to 2.150)  median ratio 1.553  win 0.97
+street lat<23.5: 2 rule skill (best targeted - random in zone)     n=144/20 0.3804 vs 0.3480  diff 0.0325 (0.0237 to 0.0427) median 0.0211  ratio 1.093 (1.070 to 1.123)  median ratio 1.095  win 0.97
+street lat<23.5: 3 optimization (greedy - best targeted)           n=144/20 0.4336 vs 0.3804  diff 0.0531 (0.0289 to 0.0822) median 0.0182  ratio 1.140 (1.087 to 1.201)  median ratio 1.074  win 0.94
+                    without top 5: diff 0.0353 (0.0273 to 0.0417) ratio 1.099 (1.083 to 1.112)
+street lat<23.5: best targeted - best untargeted                   n=144/20 0.3804 vs 0.2547  diff 0.1258 (0.0832 to 0.1736) median 0.0570  ratio 1.494 (1.331 to 1.728)  median ratio 1.271  win 0.96
+                    without top 5: diff 0.0932 (0.0724 to 0.1153) ratio 1.363 (1.285 to 1.485)
+street lat<23.5: aiming against placement within the zone          n=144/20 0.1576 vs 0.0856  diff 0.0720 (0.0406 to 0.1120) median 0.0316  ratio 1.842 (1.504 to 2.508)  median ratio 1.806  win 0.69
+street lat<23.5: random in zone - best untargeted                  n=144/20 0.3480 vs 0.2547  diff 0.0933 (0.0526 to 0.1423) median 0.0260  ratio 1.366 (1.207 to 1.599)  median ratio 1.126  win 0.73
+street lat<23.5: greedy - best untargeted                          n=144/20 0.4336 vs 0.2547  diff 0.1789 (0.1157 to 0.2485) median 0.0816  ratio 1.703 (1.466 to 2.025)  median ratio 1.438  win 0.99
+   block mean: greedy, best targeted, whole-block greedy [0.2033 0.1932 0.208 ] | best rule {'kerb_row': 27, 'kerb_sunny': 51, 'street_sunny_row': 16, 'street_sunniest': 45, 'street_random': 5}
+frontage lat<23.5: 1 aiming (random in zone - random anywhere)     n=144/20 0.2480 vs 0.1124  diff 0.1356 (0.0972 to 0.1718) median 0.0859  ratio 2.206 (1.849 to 2.621)  median ratio 1.966  win 0.99
+frontage lat<23.5: 2 rule skill (best targeted - random in zone)   n=144/20 0.2750 vs 0.2480  diff 0.0270 (0.0175 to 0.0349) median 0.0117  ratio 1.109 (1.080 to 1.135)  median ratio 1.089  win 0.74
+frontage lat<23.5: 3 optimization (greedy - best targeted)         n=144/20 0.3645 vs 0.2750  diff 0.0895 (0.0594 to 0.1143) median 0.0655  ratio 1.326 (1.255 to 1.388)  median ratio 1.307  win 0.99
+                    without top 5: diff 0.0816 (0.0583 to 0.1007) ratio 1.314 (1.254 to 1.365)
+frontage lat<23.5: best targeted - best untargeted                 n=144/20 0.2750 vs 0.1357  diff 0.1393 (0.0961 to 0.1777) median 0.0812  ratio 2.027 (1.711 to 2.354)  median ratio 1.804  win 0.99
+                    without top 5: diff 0.1167 (0.0850 to 0.1446) ratio 1.866 (1.632 to 2.098)
+frontage lat<23.5: aiming against placement within the zone        n=144/20 0.1356 vs 0.1165  diff 0.0191 (-0.0080 to 0.0476) median -0.0037  ratio 1.164 (0.941 to 1.466)  median ratio 0.955  win 0.48  NOT ABOVE 0
+frontage lat<23.5: random in zone - best untargeted                n=144/20 0.2480 vs 0.1357  diff 0.1124 (0.0761 to 0.1467) median 0.0670  ratio 1.828 (1.555 to 2.123)  median ratio 1.565  win 0.97
+frontage lat<23.5: greedy - best untargeted                        n=144/20 0.3645 vs 0.1357  diff 0.2288 (0.1578 to 0.2858) median 0.1573  ratio 2.687 (2.174 to 3.141)  median ratio 2.370  win 1.00
+   block mean: greedy, best targeted, whole-block greedy [0.1809 0.1757 0.208 ] | best rule {'building_side': 7, 'bside_2d': 5, 'front_sunniest': 95, 'front_random': 37}
+street lat>=23.5: 1 aiming (random in zone - random anywhere)      n=185/31 0.3312 vs 0.1684  diff 0.1627 (0.1196 to 0.2194) median 0.0824  ratio 1.966 (1.641 to 2.516)  median ratio 1.743  win 0.97
+street lat>=23.5: 2 rule skill (best targeted - random in zone)    n=185/31 0.3762 vs 0.3312  diff 0.0451 (0.0351 to 0.0562) median 0.0294  ratio 1.136 (1.113 to 1.160)  median ratio 1.136  win 0.97
+street lat>=23.5: 3 optimization (greedy - best targeted)          n=185/31 0.4070 vs 0.3762  diff 0.0308 (0.0228 to 0.0393) median 0.0149  ratio 1.082 (1.060 to 1.106)  median ratio 1.060  win 0.86
+                    without top 5: diff 0.0264 (0.0201 to 0.0317) ratio 1.073 (1.054 to 1.092)
+street lat>=23.5: best targeted - best untargeted                  n=185/31 0.3762 vs 0.2383  diff 0.1379 (0.0961 to 0.1985) median 0.0621  ratio 1.579 (1.378 to 1.916)  median ratio 1.398  win 0.98
+                    without top 5: diff 0.1063 (0.0840 to 0.1322) ratio 1.439 (1.324 to 1.593)
+street lat>=23.5: aiming against placement within the zone         n=185/31 0.1627 vs 0.0759  diff 0.0869 (0.0461 to 0.1402) median 0.0400  ratio 2.145 (1.597 to 2.856)  median ratio 1.848  win 0.72
+street lat>=23.5: random in zone - best untargeted                 n=185/31 0.3312 vs 0.2383  diff 0.0928 (0.0529 to 0.1482) median 0.0338  ratio 1.390 (1.204 to 1.687)  median ratio 1.216  win 0.71
+street lat>=23.5: greedy - best untargeted                         n=185/31 0.4070 vs 0.2383  diff 0.1687 (0.1248 to 0.2295) median 0.0858  ratio 1.708 (1.490 to 2.063)  median ratio 1.472  win 0.99
+   block mean: greedy, best targeted, whole-block greedy [0.1999 0.1923 0.2028] | best rule {'kerb_row': 10, 'kerb_sunny': 97, 'street_sunny_row': 18, 'street_sunniest': 55, 'street_random': 5}
+frontage lat>=23.5: 1 aiming (random in zone - random anywhere)    n=187/31 0.2569 vs 0.1085  diff 0.1484 (0.1168 to 0.1906) median 0.0940  ratio 2.367 (2.008 to 2.900)  median ratio 2.277  win 0.98
+frontage lat>=23.5: 2 rule skill (best targeted - random in zone)  n=187/31 0.3090 vs 0.2569  diff 0.0520 (0.0399 to 0.0673) median 0.0371  ratio 1.202 (1.168 to 1.243)  median ratio 1.203  win 0.89
+frontage lat>=23.5: 3 optimization (greedy - best targeted)        n=187/31 0.3832 vs 0.3090  diff 0.0743 (0.0607 to 0.0900) median 0.0540  ratio 1.240 (1.210 to 1.269)  median ratio 1.224  win 0.99
+                    without top 5: diff 0.0671 (0.0568 to 0.0789) ratio 1.225 (1.201 to 1.249)
+frontage lat>=23.5: best targeted - best untargeted                n=187/31 0.3090 vs 0.1338  diff 0.1752 (0.1371 to 0.2257) median 0.1156  ratio 2.309 (1.994 to 2.760)  median ratio 2.239  win 0.99
+                    without top 5: diff 0.1541 (0.1254 to 0.1881) ratio 2.152 (1.904 to 2.457)
+frontage lat>=23.5: aiming against placement within the zone       n=187/31 0.1484 vs 0.1263  diff 0.0221 (-0.0012 to 0.0487) median 0.0041  ratio 1.175 (0.990 to 1.390)  median ratio 1.051  win 0.53  NOT ABOVE 0
+frontage lat>=23.5: random in zone - best untargeted               n=187/31 0.2569 vs 0.1338  diff 0.1232 (0.0926 to 0.1632) median 0.0719  ratio 1.921 (1.656 to 2.286)  median ratio 1.732  win 0.94
+frontage lat>=23.5: greedy - best untargeted                       n=187/31 0.3832 vs 0.1338  diff 0.2495 (0.2006 to 0.3122) median 0.1744  ratio 2.865 (2.466 to 3.414)  median ratio 2.700  win 1.00
+   block mean: greedy, best targeted, whole-block greedy [0.1765 0.1751 0.2028] | best rule {'building_side': 40, 'bside_2d': 48, 'front_sunniest': 78, 'front_random': 21}
+street unseen: 1 aiming (random in zone - random anywhere)         n=159/ 9 0.3494 vs 0.2038  diff 0.1456 (0.0969 to 0.1954) median 0.0740  ratio 1.715 (1.450 to 2.051)  median ratio 1.542  win 0.97
+street unseen: 2 rule skill (best targeted - random in zone)       n=159/ 9 0.3857 vs 0.3494  diff 0.0363 (0.0246 to 0.0494) median 0.0212  ratio 1.104 (1.075 to 1.135)  median ratio 1.099  win 0.97
+street unseen: 3 optimization (greedy - best targeted)             n=159/ 9 0.4360 vs 0.3857  diff 0.0504 (0.0286 to 0.0809) median 0.0177  ratio 1.131 (1.082 to 1.197)  median ratio 1.072  win 0.95
+                    without top 5: diff 0.0343 (0.0267 to 0.0405) ratio 1.095 (1.079 to 1.111)
+street unseen: best targeted - best untargeted                     n=159/ 9 0.3857 vs 0.2751  diff 0.1105 (0.0723 to 0.1511) median 0.0497  ratio 1.402 (1.261 to 1.575)  median ratio 1.261  win 0.97
+                    without top 5: diff 0.0856 (0.0649 to 0.1087) ratio 1.316 (1.232 to 1.429)
+street unseen: aiming against placement within the zone            n=159/ 9 0.1456 vs 0.0867  diff 0.0589 (0.0270 to 0.0949) median 0.0312  ratio 1.680 (1.329 to 2.194)  median ratio 1.734  win 0.70
+street unseen: random in zone - best untargeted                    n=159/ 9 0.3494 vs 0.2751  diff 0.0742 (0.0368 to 0.1165) median 0.0221  ratio 1.270 (1.128 to 1.452)  median ratio 1.123  win 0.70
+street unseen: greedy - best untargeted                            n=159/ 9 0.4360 vs 0.2751  diff 0.1609 (0.1038 to 0.2300) median 0.0830  ratio 1.585 (1.375 to 1.868)  median ratio 1.345  win 0.99
+   block mean: greedy, best targeted, whole-block greedy [0.2071 0.1979 0.2101] | best rule {'kerb_row': 20, 'kerb_sunny': 62, 'street_sunny_row': 15, 'street_sunniest': 58, 'street_random': 4}
+frontage unseen: 1 aiming (random in zone - random anywhere)       n=161/ 9 0.2451 vs 0.1155  diff 0.1296 (0.0901 to 0.1716) median 0.0739  ratio 2.122 (1.740 to 2.546)  median ratio 1.957  win 0.98
+frontage unseen: 2 rule skill (best targeted - random in zone)     n=161/ 9 0.2759 vs 0.2451  diff 0.0308 (0.0204 to 0.0403) median 0.0192  ratio 1.126 (1.093 to 1.157)  median ratio 1.120  win 0.77
+frontage unseen: 3 optimization (greedy - best targeted)           n=161/ 9 0.3598 vs 0.2759  diff 0.0839 (0.0552 to 0.1132) median 0.0540  ratio 1.304 (1.236 to 1.371)  median ratio 1.267  win 0.99
+                    without top 5: diff 0.0763 (0.0512 to 0.1026) ratio 1.293 (1.225 to 1.363)
+frontage unseen: best targeted - best untargeted                   n=161/ 9 0.2759 vs 0.1373  diff 0.1386 (0.0939 to 0.1843) median 0.0807  ratio 2.009 (1.667 to 2.367)  median ratio 1.774  win 0.99
+                    without top 5: diff 0.1181 (0.0838 to 0.1517) ratio 1.869 (1.599 to 2.141)
+frontage unseen: aiming against placement within the zone          n=161/ 9 0.1296 vs 0.1147  diff 0.0149 (-0.0124 to 0.0422) median -0.0040  ratio 1.130 (0.902 to 1.420)  median ratio 0.976  win 0.50  NOT ABOVE 0
+frontage unseen: random in zone - best untargeted                  n=161/ 9 0.2451 vs 0.1373  diff 0.1078 (0.0694 to 0.1476) median 0.0601  ratio 1.785 (1.487 to 2.093)  median ratio 1.514  win 0.94
+frontage unseen: greedy - best untargeted                          n=161/ 9 0.3598 vs 0.1373  diff 0.2225 (0.1521 to 0.2922) median 0.1380  ratio 2.620 (2.099 to 3.132)  median ratio 2.354  win 1.00
+   block mean: greedy, best targeted, whole-block greedy [0.1828 0.1798 0.2101] | best rule {'building_side': 13, 'bside_2d': 18, 'front_sunniest': 93, 'front_random': 37}
+
+== single rules (C1)
+street: SM vs kerb_row                                             n=329/51 0.4186 vs 0.3489  diff 0.0698 (0.0559 to 0.0844) median 0.0411  ratio 1.200 (1.168 to 1.233)  median ratio 1.158  win 1.00
+street: SM vs kerb_sunny                                           n=329/51 0.4186 vs 0.3689  diff 0.0498 (0.0367 to 0.0666) median 0.0234  ratio 1.135 (1.103 to 1.175)  median ratio 1.090  win 0.93
+street: SM vs street_sunny_row                                     n=329/51 0.4186 vs 0.3582  diff 0.0605 (0.0461 to 0.0791) median 0.0305  ratio 1.169 (1.132 to 1.216)  median ratio 1.122  win 0.97
+street: SM vs street_sunniest                                      n=329/51 0.4186 vs 0.3605  diff 0.0581 (0.0442 to 0.0759) median 0.0261  ratio 1.161 (1.128 to 1.204)  median ratio 1.103  win 0.96
+street: SM vs street_random                                        n=329/51 0.4186 vs 0.3385  diff 0.0801 (0.0649 to 0.0961) median 0.0474  ratio 1.237 (1.203 to 1.271)  median ratio 1.205  win 0.98
+frontage: ZM vs building_side                                      n=331/51 0.3751 vs 0.2377  diff 0.1374 (0.1084 to 0.1692) median 0.0942  ratio 1.578 (1.442 to 1.729)  median ratio 1.491  win 1.00
+frontage: ZM vs bside_2d                                           n=331/51 0.3751 vs 0.2401  diff 0.1350 (0.1089 to 0.1642) median 0.0912  ratio 1.563 (1.446 to 1.687)  median ratio 1.492  win 1.00
+frontage: ZM vs front_sunniest                                     n=331/51 0.3751 vs 0.2797  diff 0.0954 (0.0806 to 0.1107) median 0.0671  ratio 1.341 (1.306 to 1.378)  median ratio 1.324  win 1.00
+frontage: ZM vs front_random                                       n=331/51 0.3751 vs 0.2531  diff 0.1220 (0.1020 to 0.1424) median 0.0881  ratio 1.482 (1.432 to 1.533)  median ratio 1.491  win 1.00
+
+== roads 2 m wider (first run's greedy, new rules, one seed)
+street wide: optimization                                          n=316/51 0.3828 vs 0.3427  diff 0.0402 (0.0311 to 0.0490) median 0.0188  ratio 1.117 (1.095 to 1.138)  median ratio 1.082  win 0.90
+frontage wide: optimization                                        n=315/51 0.3571 vs 0.2841  diff 0.0730 (0.0592 to 0.0862) median 0.0475  ratio 1.257 (1.225 to 1.288)  median ratio 1.243  win 0.99
+
+== outside the zone (cooling moved): K on the ground outside, against whole-block greedy and best untargeted rule for the block
+street outside: zone greedy, best targeted rule, whole-block greedy, best block rule [0.027  0.0436 0.1791 0.1723]
+street: outside zone, zone greedy - whole-block greedy             n=329/51 0.0270 vs 0.1791  diff -0.1521 (-0.1761 to -0.1305) median -0.1011  ratio 0.151 (0.130 to 0.175)  median ratio 0.147  win 0.00  NOT ABOVE 0
+street: outside zone, best targeted - best block rule              n=329/51 0.0436 vs 0.1723  diff -0.1287 (-0.1494 to -0.1117) median -0.0815  ratio 0.253 (0.214 to 0.292)  median ratio 0.244  win 0.05  NOT ABOVE 0
+frontage outside: zone greedy, best targeted rule, whole-block greedy, best block rule [0.0974 0.1345 0.2447 0.2519]
+frontage: outside zone, zone greedy - whole-block greedy           n=329/51 0.0974 vs 0.2447  diff -0.1473 (-0.1625 to -0.1309) median -0.1002  ratio 0.398 (0.360 to 0.437)  median ratio 0.380  win 0.00  NOT ABOVE 0
+frontage: outside zone, best targeted - best block rule            n=329/51 0.1345 vs 0.2519  diff -0.1174 (-0.1277 to -0.1074) median -0.0822  ratio 0.534 (0.504 to 0.564)  median ratio 0.475  win 0.01  NOT ABOVE 0
+
+== whole block
+C1 block: greedy - best of six                                     n=329/51 0.2051 vs 0.1958  diff 0.0093 (0.0059 to 0.0126) median 0.0037  ratio 1.048 (1.031 to 1.063)  median ratio 1.033  win 0.75
+C1 block designs counted in the interior: greedy - best of six     n=329/51 0.2100 vs 0.2364  diff -0.0263 (-0.0409 to -0.0121) median -0.0172  ratio 0.889 (0.827 to 0.948)  median ratio 0.870  win 0.42  NOT ABOVE 0
+C2 interior block: greedy - best of six                            n=313/51 0.4298 vs 0.4015  diff 0.0283 (0.0205 to 0.0363) median 0.0134  ratio 1.071 (1.053 to 1.088)  median ratio 1.052  win 0.82
+D interior block: best found - best of six                         n=313/51 0.4392 vs 0.4015  diff 0.0377 (0.0311 to 0.0448) median 0.0213  ratio 1.094 (1.080 to 1.108)  median ratio 1.072  win 0.98
+                    without top 5: diff 0.0351 (0.0298 to 0.0405) ratio 1.089 (1.077 to 1.100)
+D interior block small: best found - best of six                   n=165/51 0.1808 vs 0.1676  diff 0.0132 (0.0110 to 0.0154) median 0.0110  ratio 1.079 (1.068 to 1.090)  median ratio 1.067  win 0.96
+D interior block large: best found - best of six                   n=148/50 0.7272 vs 0.6623  diff 0.0649 (0.0532 to 0.0774) median 0.0518  ratio 1.098 (1.083 to 1.114)  median ratio 1.081  win 1.00
+D interior block: searched - greedy                                n=313/51 0.4391 vs 0.4298  diff 0.0093 (0.0073 to 0.0114) median 0.0062  ratio 1.022 (1.017 to 1.027)  median ratio 1.019  win 0.98
+C3 original designs, whole block: BF - rule                        n=332/51 0.2178 vs 0.1992  diff 0.0186 (0.0162 to 0.0209) median 0.0116  ratio 1.093 (1.084 to 1.102)  median ratio 1.084  win 1.00
+C3 original designs, whole block: greedy - rule                    n=332/51 0.2068 vs 0.1992  diff 0.0077 (0.0044 to 0.0107) median 0.0026  ratio 1.038 (1.023 to 1.052)  median ratio 1.022  win 0.64
+C3 original designs, whole block: policy - greedy                  n=332/51 0.2159 vs 0.2068  diff 0.0091 (0.0074 to 0.0109) median 0.0064  ratio 1.044 (1.035 to 1.055)  median ratio 1.044  win 0.95
+C3 original designs, whole block: policy - rule                    n=332/51 0.2159 vs 0.1992  diff 0.0167 (0.0144 to 0.0189) median 0.0094  ratio 1.084 (1.075 to 1.092)  median ratio 1.074  win 0.99
+C3 original designs, interior: BF - rule                           n=332/51 0.2700 vs 0.2427  diff 0.0272 (0.0123 to 0.0419) median 0.0204  ratio 1.112 (1.051 to 1.173)  median ratio 1.138  win 0.62
+C3 original designs, interior: greedy - rule                       n=332/51 0.2059 vs 0.2427  diff -0.0368 (-0.0501 to -0.0239) median -0.0296  ratio 0.848 (0.789 to 0.903)  median ratio 0.793  win 0.35  NOT ABOVE 0
+C3 original designs, interior: policy - greedy                     n=332/51 0.2679 vs 0.2059  diff 0.0620 (0.0461 to 0.0774) median 0.0406  ratio 1.301 (1.215 to 1.397)  median ratio 1.367  win 0.75
+C3 original designs, interior: policy - rule                       n=332/51 0.2679 vs 0.2427  diff 0.0252 (0.0095 to 0.0399) median 0.0196  ratio 1.104 (1.040 to 1.164)  median ratio 1.134  win 0.61
+C3 original designs, off carriageways: BF - rule                   n=332/51 0.1624 vs 0.1452  diff 0.0172 (0.0113 to 0.0229) median 0.0099  ratio 1.118 (1.079 to 1.154)  median ratio 1.118  win 0.67
+C3 original designs, off carriageways: greedy - rule               n=332/51 0.1682 vs 0.1452  diff 0.0229 (0.0148 to 0.0312) median 0.0156  ratio 1.158 (1.103 to 1.211)  median ratio 1.153  win 0.73
+C3 original designs, off carriageways: policy - greedy             n=332/51 0.1656 vs 0.1682  diff -0.0026 (-0.0100 to 0.0044) median -0.0025  ratio 0.985 (0.943 to 1.027)  median ratio 0.989  win 0.48  NOT ABOVE 0
+C3 original designs, off carriageways: policy - rule               n=332/51 0.1656 vs 0.1452  diff 0.0204 (0.0139 to 0.0267) median 0.0101  ratio 1.140 (1.097 to 1.179)  median ratio 1.105  win 0.70
+
+== C4 off-sample, rule chosen under the main settings, first seed
+T30 street: optimization                                           n=329/51 0.3097 vs 0.2803  diff 0.0294 (0.0202 to 0.0417) median 0.0120  ratio 1.105 (1.074 to 1.145)  median ratio 1.068  win 0.86
+T30 frontage: optimization                                         n=331/51 0.2749 vs 0.2174  diff 0.0575 (0.0471 to 0.0687) median 0.0410  ratio 1.265 (1.230 to 1.304)  median ratio 1.237  win 0.99
+ISO street: optimization                                           n=329/51 0.3205 vs 0.2845  diff 0.0359 (0.0241 to 0.0528) median 0.0138  ratio 1.126 (1.087 to 1.179)  median ratio 1.074  win 0.87
+ISO frontage: optimization                                         n=331/51 0.3047 vs 0.2318  diff 0.0729 (0.0592 to 0.0880) median 0.0511  ratio 1.315 (1.272 to 1.363)  median ratio 1.290  win 0.99
+HALF street: optimization                                          n=329/51 0.4175 vs 0.3825  diff 0.0351 (0.0233 to 0.0515) median 0.0136  ratio 1.092 (1.063 to 1.130)  median ratio 1.052  win 0.81
+HALF frontage: optimization                                        n=331/51 0.3757 vs 0.3004  diff 0.0753 (0.0621 to 0.0889) median 0.0528  ratio 1.251 (1.219 to 1.283)  median ratio 1.238  win 0.99
+DAY2 street: optimization                                          n=329/51 0.3730 vs 0.3391  diff 0.0339 (0.0230 to 0.0480) median 0.0129  ratio 1.100 (1.071 to 1.137)  median ratio 1.059  win 0.83
+DAY2 frontage: optimization                                        n=331/51 0.3197 vs 0.2551  diff 0.0645 (0.0515 to 0.0786) median 0.0456  ratio 1.253 (1.217 to 1.295)  median ratio 1.229  win 0.99
+LATE:late street: optimization                                     n=329/51 0.4709 vs 0.4343  diff 0.0366 (0.0132 to 0.0660) median 0.0056  ratio 1.084 (1.032 to 1.146)  median ratio 1.019  win 0.55
+LATE:late frontage: optimization                                   n=331/51 0.3167 vs 0.2753  diff 0.0414 (0.0243 to 0.0612) median 0.0267  ratio 1.150 (1.095 to 1.203)  median ratio 1.149  win 0.76
+LATE:all street: optimization                                      n=329/51 0.4343 vs 0.3952  diff 0.0391 (0.0244 to 0.0592) median 0.0126  ratio 1.099 (1.064 to 1.145)  median ratio 1.054  win 0.71
+LATE:all frontage: optimization                                    n=331/51 0.3576 vs 0.2887  diff 0.0689 (0.0553 to 0.0827) median 0.0444  ratio 1.238 (1.207 to 1.269)  median ratio 1.220  win 0.99
+
+== cell-hours over the block (C1)
+shade_ch {'GM': 2535, 'SM': 2483, 'ZM': 2262, 'sunny_row': 2386, 'edge_row': 2309, 'max_canopy': 2207, 'even_spread': 2182, 'random': 2205, 'kerb_row': 2168, 'kerb_sunny': 2335, 'street_sunny_row': 2347, 'street_sunniest': 2365, 'street_random': 2187, 'building_side': 2170, 'bside_2d': 2192, 'front_sunniest': 2205, 'front_random': 1948}
+ex55 {'GM': 2734, 'SM': 2681, 'ZM': 2368, 'sunny_row': 2614, 'edge_row': 2541, 'max_canopy': 2398, 'even_spread': 2379, 'random': 2391, 'kerb_row': 2348, 'kerb_sunny': 2562, 'street_sunny_row': 2569, 'street_sunniest': 2610, 'street_random': 2359, 'building_side': 2358, 'bside_2d': 2382, 'front_sunniest': 2416, 'front_random': 2093}
+ex60 {'GM': 2603, 'SM': 2326, 'ZM': 2044, 'sunny_row': 2169, 'edge_row': 2083, 'max_canopy': 1964, 'even_spread': 1951, 'random': 1964, 'kerb_row': 1861, 'kerb_sunny': 2124, 'street_sunny_row': 2104, 'street_sunniest': 2149, 'street_random': 1874, 'building_side': 1955, 'bside_2d': 1966, 'front_sunniest': 2097, 'front_random': 1703}
+carriageway share of street zone, frontage zone 0.483 0.243

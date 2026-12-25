@@ -1,0 +1,151 @@
+332 stage A, 332 stage B, 0 errors
+
+candidate cells kept on plantable ground: mean share 0.468 min 0.049 | skipped 0 | designs not ok {'GM': 3, 'ZM': 1, 'SM': 3, 'sunny_row': 16, 'edge_row': 10, 'max_canopy': 14, 'even_spread': 11, 'random': 13, 'building_side': 64, 'kerb_row': 45, 'kerb_sunny': 44, 'street_sunny_row': 80, 'street_sunniest': 137, 'street_random': 76, 'bside_2d': 127, 'front_sunniest': 80, 'front_random': 128}
+
+== 1 MAIN: plantable ground, main settings
+street: optimization gain (SM - best targeted)             n=326/51  0.4147 vs 0.3543  diff 0.0604 (0.0357 to 0.0929) K  ratio 1.170 (1.104 to 1.262)  mean ratio 1.236 (1.086 to 1.461)  win 0.93
+street: targeting gain (best targeted - best untargeted)   n=326/51  0.3543 vs 0.2536  diff 0.1007 (0.0818 to 0.1213) K  ratio 1.397 (1.315 to 1.504)  mean ratio 2.278 (1.497 to 3.921)  win 0.96
+street: both                                               n=326/51  0.4147 vs 0.2536  diff 0.1611 (0.1231 to 0.2049) K  ratio 1.635 (1.477 to 1.840)  mean ratio 9.358 (1.663 to 28.121)  win 0.99
+   best targeted rule: {'street_sunniest': 126, 'kerb_sunny': 95, 'street_sunny_row': 64, 'kerb_row': 24, 'street_random': 17}
+frontage: optimization gain (ZM - best targeted)           n=323/51  0.3796 vs 0.2945  diff 0.0851 (0.0709 to 0.0999) K  ratio 1.289 (1.253 to 1.328)  mean ratio 1.324 (1.282 to 1.372)  win 1.00
+frontage: targeting gain (best targeted - best untargeted) n=323/51  0.2945 vs 0.1344  diff 0.1601 (0.1327 to 0.1896) K  ratio 2.191 (1.968 to 2.452)  mean ratio 2.729 (2.347 to 3.250)  win 0.99
+frontage: both                                             n=323/51  0.3796 vs 0.1344  diff 0.2452 (0.2065 to 0.2844) K  ratio 2.824 (2.518 to 3.164)  mean ratio 3.508 (3.038 to 4.117)  win 1.00
+   best targeted rule: {'front_sunniest': 176, 'building_side': 53, 'bside_2d': 52, 'front_random': 42}
+
+== single targeted rules against greedy (one fixed rule for all conditions)
+R: SM vs kerb_row                                          n=326/51  0.4147 vs 0.2777  diff 0.1370 (0.1016 to 0.1770) K  ratio 1.493 (1.369 to 1.639)  mean ratio 14.247 (1.538 to 41.231)  win 0.99
+R: SM vs kerb_sunny                                        n=325/51  0.4151 vs 0.2951  diff 0.1200 (0.0868 to 0.1563) K  ratio 1.407 (1.293 to 1.535)  mean ratio 14.933 (1.679 to 48.003)  win 0.96
+R: SM vs street_sunny_row                                  n=320/51  0.3962 vs 0.3417  diff 0.0544 (0.0450 to 0.0637) K  ratio 1.159 (1.137 to 1.181)  mean ratio 1.142 (1.124 to 1.161)  win 0.97
+R: SM vs street_sunniest                                   n=306/51  0.3932 vs 0.3404  diff 0.0528 (0.0438 to 0.0615) K  ratio 1.155 (1.135 to 1.174)  mean ratio 1.126 (1.109 to 1.143)  win 0.96
+R: SM vs street_random                                     n=321/51  0.3977 vs 0.3235  diff 0.0742 (0.0625 to 0.0854) K  ratio 1.229 (1.203 to 1.255)  mean ratio 1.228 (1.198 to 1.261)  win 0.98
+P: ZM vs building_side                                     n=321/51  0.3801 vs 0.2399  diff 0.1402 (0.1108 to 0.1716) K  ratio 1.584 (1.445 to 1.739)  mean ratio 1.803 (1.603 to 2.021)  win 1.00
+P: ZM vs bside_2d                                          n=307/51  0.3857 vs 0.2450  diff 0.1407 (0.1134 to 0.1696) K  ratio 1.574 (1.452 to 1.704)  mean ratio 1.734 (1.581 to 1.893)  win 1.00
+P: ZM vs front_sunniest                                    n=316/51  0.3837 vs 0.2857  diff 0.0980 (0.0835 to 0.1124) K  ratio 1.343 (1.307 to 1.380)  mean ratio 1.366 (1.327 to 1.407)  win 1.00
+P: ZM vs front_random                                      n=308/51  0.3857 vs 0.2584  diff 0.1273 (0.1087 to 0.1456) K  ratio 1.492 (1.447 to 1.540)  mean ratio 1.523 (1.472 to 1.574)  win 1.00
+
+== block mean: price of aiming, and greedy against rules on plantable ground
+A: ZM vs GM                                                n=329/51  0.1784 vs 0.2051  diff -0.0267 (-0.0302 to -0.0232) K  ratio 0.870 (0.856 to 0.884)  mean ratio 0.891 (0.877 to 0.904)  win 0.06   NOT ABOVE 0
+A: SM vs GM                                                n=329/51  0.2014 vs 0.2051  diff -0.0037 (-0.0056 to -0.0020) K  ratio 0.982 (0.973 to 0.990)  mean ratio 0.985 (0.975 to 0.993)  win 0.36   NOT ABOVE 0
+A: GM vs best of six rules                                 n=329/51  0.2051 vs 0.1957  diff 0.0093 (0.0060 to 0.0126) K  ratio 1.048 (1.032 to 1.063)  mean ratio 1.037 (1.022 to 1.051)  win 0.75
+shade_ch {'GM': 2535.3, 'ZM': 2262.3, 'SM': 2482.7, 'sunny_row': 2386.7, 'edge_row': 2308.8, 'max_canopy': 2209.2, 'even_spread': 2182.7, 'random': 2210.3, 'building_side': 2141.6, 'kerb_row': 2176.2, 'kerb_sunny': 2350.2, 'street_sunny_row': 2329.1, 'street_sunniest': 2329.2, 'street_random': 2161.7, 'bside_2d': 2131.7, 'front_sunniest': 2161.2, 'front_random': 1895.6}
+ex55 {'GM': 2734.1, 'ZM': 2367.5, 'SM': 2680.9, 'sunny_row': 2613.2, 'edge_row': 2541.2, 'max_canopy': 2396.7, 'even_spread': 2378.5, 'random': 2387.9, 'building_side': 2346.2, 'kerb_row': 2372.2, 'kerb_sunny': 2596.6, 'street_sunny_row': 2552.7, 'street_sunniest': 2613.6, 'street_random': 2346.4, 'bside_2d': 2358.9, 'front_sunniest': 2413.0, 'front_random': 2073.1}
+ex60 {'GM': 2602.6, 'ZM': 2043.8, 'SM': 2325.7, 'sunny_row': 2167.7, 'edge_row': 2083.3, 'max_canopy': 1961.6, 'even_spread': 1951.0, 'random': 1959.3, 'building_side': 1976.5, 'kerb_row': 1899.3, 'kerb_sunny': 2159.6, 'street_sunny_row': 2091.6, 'street_sunniest': 2195.5, 'street_random': 1870.5, 'bside_2d': 2017.5, 'front_sunniest': 2142.6, 'front_random': 1733.4}
+
+== 2 by tree size, latitude, city group
+street small: optimization gain (SM - best targeted)       n=166/51  0.1735 vs 0.1545  diff 0.0190 (0.0083 to 0.0381) K  ratio 1.123 (1.057 to 1.248)  mean ratio 1.158 (1.052 to 1.402)  win 0.89
+street small: targeting gain (best targeted - best untargeted) n=166/51  0.1545 vs 0.1043  diff 0.0501 (0.0386 to 0.0634) K  ratio 1.481 (1.362 to 1.628)  mean ratio 2.190 (1.550 to 3.449)  win 0.96
+street small: both                                         n=166/51  0.1735 vs 0.1043  diff 0.0691 (0.0490 to 0.0940) K  ratio 1.663 (1.462 to 1.937)  mean ratio 10.424 (1.657 to 31.890)  win 0.98
+   best targeted rule: {'street_sunniest': 81, 'kerb_sunny': 49, 'street_sunny_row': 26, 'kerb_row': 7, 'street_random': 3}
+frontage small: optimization gain (ZM - best targeted)     n=166/51  0.1831 vs 0.1429  diff 0.0402 (0.0342 to 0.0467) K  ratio 1.281 (1.248 to 1.316)  mean ratio 1.299 (1.262 to 1.339)  win 1.00
+frontage small: targeting gain (best targeted - best untargeted) n=166/51  0.1429 vs 0.0606  diff 0.0824 (0.0700 to 0.0963) K  ratio 2.360 (2.132 to 2.641)  mean ratio 2.938 (2.469 to 3.642)  win 1.00
+frontage small: both                                       n=166/51  0.1831 vs 0.0606  diff 0.1225 (0.1055 to 0.1406) K  ratio 3.024 (2.717 to 3.381)  mean ratio 3.755 (3.193 to 4.568)  win 1.00
+   best targeted rule: {'front_sunniest': 96, 'bside_2d': 30, 'building_side': 25, 'front_random': 15}
+street large: optimization gain (SM - best targeted)       n=160/51  0.6649 vs 0.5616  diff 0.1033 (0.0643 to 0.1540) K  ratio 1.184 (1.117 to 1.276)  mean ratio 1.318 (1.119 to 1.640)  win 0.97
+street large: targeting gain (best targeted - best untargeted) n=160/51  0.5616 vs 0.4084  diff 0.1532 (0.1235 to 0.1863) K  ratio 1.375 (1.294 to 1.480)  mean ratio 2.370 (1.424 to 4.436)  win 0.95
+street large: both                                         n=160/51  0.6649 vs 0.4084  diff 0.2566 (0.1996 to 0.3201) K  ratio 1.628 (1.478 to 1.818)  mean ratio 8.251 (1.656 to 24.242)  win 1.00
+   best targeted rule: {'kerb_sunny': 46, 'street_sunniest': 45, 'street_sunny_row': 38, 'kerb_row': 17, 'street_random': 14}
+frontage large: optimization gain (ZM - best targeted)     n=157/51  0.5873 vs 0.4547  diff 0.1326 (0.1102 to 0.1559) K  ratio 1.292 (1.251 to 1.334)  mean ratio 1.351 (1.290 to 1.423)  win 0.99
+frontage large: targeting gain (best targeted - best untargeted) n=157/51  0.4547 vs 0.2125  diff 0.2423 (0.1998 to 0.2865) K  ratio 2.140 (1.913 to 2.402)  mean ratio 2.507 (2.181 to 2.890)  win 0.98
+frontage large: both                                       n=157/51  0.5873 vs 0.2125  diff 0.3748 (0.3162 to 0.4331) K  ratio 2.764 (2.449 to 3.105)  mean ratio 3.247 (2.837 to 3.706)  win 1.00
+   best targeted rule: {'front_sunniest': 80, 'building_side': 28, 'front_random': 27, 'bside_2d': 22}
+street |lat|<23.5: optimization gain (SM - best targeted)  n=141/20  0.4247 vs 0.3575  diff 0.0673 (0.0316 to 0.1152) K  ratio 1.188 (1.100 to 1.317)  mean ratio 1.273 (1.086 to 1.601)  win 0.95
+street |lat|<23.5: targeting gain (best targeted - best untargeted) n=141/20  0.3575 vs 0.2610  diff 0.0965 (0.0670 to 0.1271) K  ratio 1.370 (1.265 to 1.507)  mean ratio 1.565 (1.377 to 1.846)  win 0.94
+street |lat|<23.5: both                                    n=141/20  0.4247 vs 0.2610  diff 0.1638 (0.1028 to 0.2295) K  ratio 1.627 (1.415 to 1.911)  mean ratio 1.837 (1.528 to 2.215)  win 0.99
+   best targeted rule: {'street_sunniest': 52, 'kerb_sunny': 34, 'street_sunny_row': 33, 'kerb_row': 13, 'street_random': 9}
+frontage |lat|<23.5: optimization gain (ZM - best targeted) n=141/20  0.3671 vs 0.2718  diff 0.0953 (0.0669 to 0.1188) K  ratio 1.351 (1.286 to 1.415)  mean ratio 1.399 (1.323 to 1.497)  win 0.99
+frontage |lat|<23.5: targeting gain (best targeted - best untargeted) n=141/20  0.2718 vs 0.1348  diff 0.1370 (0.0920 to 0.1753) K  ratio 2.017 (1.696 to 2.326)  mean ratio 2.475 (2.026 to 2.946)  win 0.99
+frontage |lat|<23.5: both                                  n=141/20  0.3671 vs 0.1348  diff 0.2323 (0.1612 to 0.2873) K  ratio 2.724 (2.220 to 3.153)  mean ratio 3.350 (2.721 to 3.962)  win 1.00
+   best targeted rule: {'front_sunniest': 95, 'front_random': 30, 'building_side': 12, 'bside_2d': 4}
+street |lat|>=23.5: optimization gain (SM - best targeted) n=185/31  0.4070 vs 0.3519  diff 0.0552 (0.0310 to 0.0993) K  ratio 1.157 (1.091 to 1.285)  mean ratio 1.209 (1.072 to 1.528)  win 0.91
+street |lat|>=23.5: targeting gain (best targeted - best untargeted) n=185/31  0.3519 vs 0.2479  diff 0.1040 (0.0803 to 0.1316) K  ratio 1.419 (1.305 to 1.577)  mean ratio 2.821 (1.489 to 5.778)  win 0.97
+street |lat|>=23.5: both                                   n=185/31  0.4070 vs 0.2479  diff 0.1591 (0.1161 to 0.2179) K  ratio 1.642 (1.444 to 1.953)  mean ratio 15.089 (1.622 to 49.280)  win 0.99
+   best targeted rule: {'street_sunniest': 74, 'kerb_sunny': 61, 'street_sunny_row': 31, 'kerb_row': 11, 'street_random': 8}
+frontage |lat|>=23.5: optimization gain (ZM - best targeted) n=182/31  0.3893 vs 0.3121  diff 0.0772 (0.0650 to 0.0915) K  ratio 1.247 (1.216 to 1.276)  mean ratio 1.266 (1.234 to 1.301)  win 1.00
+frontage |lat|>=23.5: targeting gain (best targeted - best untargeted) n=182/31  0.3121 vs 0.1341  diff 0.1780 (0.1406 to 0.2267) K  ratio 2.327 (2.004 to 2.781)  mean ratio 2.925 (2.371 to 3.863)  win 0.99
+frontage |lat|>=23.5: both                                 n=182/31  0.3893 vs 0.1341  diff 0.2551 (0.2085 to 0.3139) K  ratio 2.902 (2.494 to 3.450)  mean ratio 3.630 (2.972 to 4.691)  win 1.00
+   best targeted rule: {'front_sunniest': 81, 'bside_2d': 48, 'building_side': 41, 'front_random': 12}
+street unseen: optimization gain (SM - best targeted)      n=158/ 9  0.4350 vs 0.3704  diff 0.0646 (0.0329 to 0.1135) K  ratio 1.174 (1.097 to 1.304)  mean ratio 1.249 (1.083 to 1.558)  win 0.96
+street unseen: targeting gain (best targeted - best untargeted) n=158/ 9  0.3704 vs 0.2783  diff 0.0922 (0.0637 to 0.1205) K  ratio 1.331 (1.231 to 1.447)  mean ratio 1.500 (1.345 to 1.679)  win 0.96
+street unseen: both                                        n=158/ 9  0.4350 vs 0.2783  diff 0.1567 (0.0998 to 0.2246) K  ratio 1.563 (1.360 to 1.830)  mean ratio 1.750 (1.474 to 2.075)  win 0.99
+   best targeted rule: {'street_sunniest': 71, 'kerb_sunny': 43, 'street_sunny_row': 25, 'kerb_row': 10, 'street_random': 9}
+frontage unseen: optimization gain (ZM - best targeted)    n=154/ 9  0.3667 vs 0.2789  diff 0.0878 (0.0606 to 0.1149) K  ratio 1.315 (1.253 to 1.380)  mean ratio 1.315 (1.261 to 1.375)  win 1.00
+frontage unseen: targeting gain (best targeted - best untargeted) n=154/ 9  0.2789 vs 0.1367  diff 0.1421 (0.0965 to 0.1858) K  ratio 2.039 (1.684 to 2.397)  mean ratio 2.432 (2.008 to 2.881)  win 0.99
+frontage unseen: both                                      n=154/ 9  0.3667 vs 0.1367  diff 0.2300 (0.1596 to 0.2950) K  ratio 2.682 (2.150 to 3.176)  mean ratio 3.164 (2.583 to 3.740)  win 1.00
+   best targeted rule: {'front_sunniest': 94, 'front_random': 27, 'bside_2d': 18, 'building_side': 15}
+
+== 3 interior ground, at least 50 m from the block edge (rule chosen on the whole zone)
+street interior: optimization gain (SM - best targeted)    n=322/51  0.4211 vs 0.4166  diff 0.0045 (-0.0260 to 0.0322) K  ratio 1.011 (0.938 to 1.078)  mean ratio 1.372 (1.020 to 1.931)  win 0.51   NOT ABOVE 0
+street interior: targeting gain (best targeted - best untargeted) n=322/51  0.4166 vs 0.3060  diff 0.1105 (0.0806 to 0.1444) K  ratio 1.361 (1.258 to 1.491)  mean ratio 2.341 (1.711 to 3.393)  win 0.74
+street interior: both                                      n=322/51  0.4211 vs 0.3060  diff 0.1151 (0.0765 to 0.1595) K  ratio 1.376 (1.249 to 1.543)  mean ratio 2.348 (1.752 to 3.223)  win 0.65
+   best targeted rule: {'street_sunniest': 125, 'kerb_sunny': 94, 'street_sunny_row': 64, 'kerb_row': 22, 'street_random': 17}
+frontage interior: optimization gain (ZM - best targeted)  n=323/51  0.4471 vs 0.3600  diff 0.0871 (0.0642 to 0.1131) K  ratio 1.242 (1.181 to 1.306)  mean ratio 4.194 (1.332 to 10.976)  win 0.79
+frontage interior: targeting gain (best targeted - best untargeted) n=323/51  0.3600 vs 0.1620  diff 0.1980 (0.1581 to 0.2424) K  ratio 2.222 (1.970 to 2.517)  mean ratio 3.946 (2.675 to 6.003)  win 0.90
+frontage interior: both                                    n=323/51  0.4471 vs 0.1620  diff 0.2851 (0.2324 to 0.3439) K  ratio 2.759 (2.431 to 3.144)  mean ratio 4.481 (3.350 to 6.039)  win 0.95
+   best targeted rule: {'front_sunniest': 176, 'building_side': 53, 'bside_2d': 52, 'front_random': 42}
+
+== 4 wider carriageways (+2 m), one seed
+street wide: optimization gain (SM - best targeted)        n=303/51  0.3832 vs 0.3230  diff 0.0602 (0.0413 to 0.0854) K  ratio 1.187 (1.132 to 1.267)  mean ratio 3.175 (1.136 to 7.086)  win 0.93
+   best targeted rule: {'street_sunniest': 109, 'street_sunny_row': 70, 'kerb_row': 46, 'kerb_sunny': 45, 'street_random': 33}
+frontage wide: optimization gain (ZM - best targeted)      n=304/51  0.3638 vs 0.2859  diff 0.0779 (0.0648 to 0.0904) K  ratio 1.272 (1.239 to 1.306)  mean ratio 1.308 (1.269 to 1.350)  win 1.00
+   best targeted rule: {'front_sunniest': 144, 'front_random': 57, 'bside_2d': 52, 'building_side': 51}
+
+== roadway
+{'GM': 0.0, 'ZM': 0.0, 'SM': 0.0}
+
+== 5 off-sample: fixed designs, rule chosen under the main settings on the seed mean
+V0 R: optimization gain                                    n=326/51  0.4147 vs 0.3558  diff 0.0589 (0.0345 to 0.0918) K  ratio 1.165 (1.100 to 1.258)  mean ratio 5.873 (1.083 to 17.892)  win 0.88
+V0 P: optimization gain                                    n=323/51  0.3796 vs 0.2948  diff 0.0848 (0.0706 to 0.0996) K  ratio 1.287 (1.252 to 1.328)  mean ratio 1.328 (1.282 to 1.382)  win 1.00
+V0 A: best found - best simple rule                        n=332/51  0.2178 vs 0.1996  diff 0.0182 (0.0160 to 0.0202) K  ratio 1.091 (1.083 to 1.099)  mean ratio 1.088 (1.082 to 1.094)  win 1.00
+V0 A: greedy - best simple rule                            n=332/51  0.2068 vs 0.1996  diff 0.0072 (0.0040 to 0.0103) K  ratio 1.036 (1.021 to 1.050)  mean ratio 1.024 (1.011 to 1.037)  win 0.63
+V0 A: policy - greedy                                      n=332/51  0.2159 vs 0.2068  diff 0.0091 (0.0074 to 0.0109) K  ratio 1.044 (1.035 to 1.055)  mean ratio 1.053 (1.043 to 1.065)  win 0.95
+T30 R: optimization gain                                   n=326/51  0.3069 vs 0.2638  diff 0.0431 (0.0253 to 0.0669) K  ratio 1.163 (1.098 to 1.254)  mean ratio 4.659 (1.085 to 13.615)  win 0.89
+T30 P: optimization gain                                   n=323/51  0.2782 vs 0.2177  diff 0.0606 (0.0506 to 0.0710) K  ratio 1.278 (1.244 to 1.318)  mean ratio 1.315 (1.271 to 1.367)  win 1.00
+T30 A: best found - best simple rule                       n=332/51  0.1638 vs 0.1489  diff 0.0149 (0.0133 to 0.0164) K  ratio 1.100 (1.092 to 1.107)  mean ratio 1.100 (1.093 to 1.107)  win 1.00
+T30 A: greedy - best simple rule                           n=332/51  0.1554 vs 0.1489  diff 0.0065 (0.0040 to 0.0088) K  ratio 1.044 (1.028 to 1.058)  mean ratio 1.036 (1.022 to 1.048)  win 0.69
+T30 A: policy - greedy                                     n=332/51  0.1620 vs 0.1554  diff 0.0066 (0.0051 to 0.0082) K  ratio 1.043 (1.032 to 1.055)  mean ratio 1.051 (1.039 to 1.065)  win 0.90
+ISO R: optimization gain                                   n=326/51  0.3172 vs 0.2680  diff 0.0493 (0.0294 to 0.0758) K  ratio 1.184 (1.113 to 1.280)  mean ratio 22.012 (1.095 to 74.670)  win 0.89
+ISO P: optimization gain                                   n=323/51  0.3085 vs 0.2322  diff 0.0763 (0.0629 to 0.0906) K  ratio 1.329 (1.287 to 1.377)  mean ratio 1.376 (1.324 to 1.438)  win 1.00
+ISO A: best found - best simple rule                       n=332/51  0.1586 vs 0.1458  diff 0.0127 (0.0103 to 0.0149) K  ratio 1.087 (1.074 to 1.099)  mean ratio 1.077 (1.065 to 1.087)  win 0.95
+ISO A: greedy - best simple rule                           n=332/51  0.1537 vs 0.1458  diff 0.0078 (0.0054 to 0.0103) K  ratio 1.054 (1.039 to 1.068)  mean ratio 1.037 (1.024 to 1.051)  win 0.70
+ISO A: policy - greedy                                     n=332/51  0.1576 vs 0.1537  diff 0.0040 (0.0024 to 0.0056) K  ratio 1.026 (1.015 to 1.037)  mean ratio 1.034 (1.021 to 1.048)  win 0.82
+HALF R: optimization gain                                  n=326/51  0.4136 vs 0.3594  diff 0.0542 (0.0303 to 0.0866) K  ratio 1.151 (1.086 to 1.241)  mean ratio 5.422 (1.071 to 16.342)  win 0.84
+HALF P: optimization gain                                  n=323/51  0.3799 vs 0.3005  diff 0.0794 (0.0670 to 0.0923) K  ratio 1.264 (1.233 to 1.298)  mean ratio 1.306 (1.266 to 1.353)  win 1.00
+HALF A: best found - best simple rule                      n=332/51  0.2165 vs 0.2013  diff 0.0152 (0.0136 to 0.0165) K  ratio 1.075 (1.069 to 1.081)  mean ratio 1.075 (1.069 to 1.080)  win 1.00
+HALF A: greedy - best simple rule                          n=332/51  0.2061 vs 0.2013  diff 0.0048 (0.0021 to 0.0074) K  ratio 1.024 (1.011 to 1.036)  mean ratio 1.015 (1.003 to 1.025)  win 0.59
+HALF A: policy - greedy                                    n=332/51  0.2149 vs 0.2061  diff 0.0087 (0.0070 to 0.0106) K  ratio 1.042 (1.033 to 1.053)  mean ratio 1.051 (1.040 to 1.064)  win 0.92
+DAY2 R: optimization gain                                  n=326/51  0.3696 vs 0.3173  diff 0.0523 (0.0288 to 0.0845) K  ratio 1.165 (1.094 to 1.268)  mean ratio 5.732 (1.075 to 17.417)  win 0.83
+DAY2 P: optimization gain                                  n=323/51  0.3240 vs 0.2561  diff 0.0678 (0.0552 to 0.0811) K  ratio 1.265 (1.229 to 1.308)  mean ratio 1.299 (1.254 to 1.351)  win 0.99
+DAY2 A: best found - best simple rule                      n=332/51  0.1979 vs 0.1807  diff 0.0173 (0.0154 to 0.0191) K  ratio 1.096 (1.088 to 1.103)  mean ratio 1.093 (1.086 to 1.100)  win 0.99
+DAY2 A: greedy - best simple rule                          n=332/51  0.1854 vs 0.1807  diff 0.0047 (0.0017 to 0.0076) K  ratio 1.026 (1.010 to 1.042)  mean ratio 1.014 (1.000 to 1.028)  win 0.55
+DAY2 A: policy - greedy                                    n=332/51  0.1964 vs 0.1854  diff 0.0110 (0.0086 to 0.0135) K  ratio 1.060 (1.046 to 1.073)  mean ratio 1.071 (1.056 to 1.086)  win 0.93
+LATE:late R: optimization gain                             n=326/51  0.4682 vs 0.4138  diff 0.0544 (0.0215 to 0.0951) K  ratio 1.132 (1.053 to 1.229)  mean ratio 3.585 (1.044 to 9.877)  win 0.57
+LATE:late P: optimization gain                             n=323/51  0.3211 vs 0.2769  diff 0.0442 (0.0267 to 0.0639) K  ratio 1.159 (1.103 to 1.213)  mean ratio 1.219 (1.170 to 1.275)  win 0.76
+LATE:late A: best found - best simple rule                 n=332/51  0.2745 vs 0.2537  diff 0.0208 (0.0149 to 0.0268) K  ratio 1.082 (1.058 to 1.107)  mean ratio 1.093 (1.068 to 1.119)  win 0.74
+LATE:late A: greedy - best simple rule                     n=332/51  0.2425 vs 0.2537  diff -0.0112 (-0.0213 to -0.0016) K  ratio 0.956 (0.919 to 0.994)  mean ratio 0.956 (0.916 to 0.998)  win 0.39   NOT ABOVE 0
+LATE:late A: policy - greedy                               n=332/51  0.2747 vs 0.2425  diff 0.0323 (0.0212 to 0.0447) K  ratio 1.133 (1.088 to 1.186)  mean ratio 1.199 (1.137 to 1.268)  win 0.77
+LATE:all R: optimization gain                              n=326/51  0.4308 vs 0.3732  diff 0.0575 (0.0316 to 0.0918) K  ratio 1.154 (1.088 to 1.245)  mean ratio 4.816 (1.067 to 14.216)  win 0.75
+LATE:all P: optimization gain                              n=323/51  0.3620 vs 0.2895  diff 0.0726 (0.0599 to 0.0857) K  ratio 1.251 (1.219 to 1.282)  mean ratio 1.285 (1.249 to 1.324)  win 0.99
+LATE:all A: best found - best simple rule                  n=332/51  0.2348 vs 0.2158  diff 0.0190 (0.0171 to 0.0207) K  ratio 1.088 (1.079 to 1.097)  mean ratio 1.088 (1.078 to 1.097)  win 0.92
+LATE:all A: greedy - best simple rule                      n=332/51  0.2175 vs 0.2158  diff 0.0017 (-0.0031 to 0.0060) K  ratio 1.008 (0.986 to 1.028)  mean ratio 0.996 (0.975 to 1.015)  win 0.50   NOT ABOVE 0
+LATE:all A: policy - greedy                                n=332/51  0.2335 vs 0.2175  diff 0.0160 (0.0118 to 0.0208) K  ratio 1.074 (1.054 to 1.098)  mean ratio 1.091 (1.067 to 1.120)  win 0.86
+stored best found design / best value of the paper: min 0.9786 share equal 0.569
+
+== 6 policy minus prior
+policy vs prior, both over greedy, held-out                n=332/51  1.0531 vs 1.0439  diff 0.0092 (0.0073 to 0.0114) K  ratio 1.009 (1.007 to 1.011)  mean ratio 1.009 (1.007 to 1.011)  win 0.78
+policy vs prior, K, held-out                               n=332/51  0.2159 vs 0.2139  diff 0.0020 (0.0016 to 0.0024) K  ratio 1.009 (1.007 to 1.011)  mean ratio 1.009 (1.007 to 1.011)  win 0.78
+policy vs prior, both over greedy, unseen                  n=162/ 9  1.0546 vs 1.0463  diff 0.0083 (0.0054 to 0.0116) K  ratio 1.008 (1.005 to 1.011)  mean ratio 1.008 (1.005 to 1.011)  win 0.76
+policy vs prior, K, unseen                                 n=162/ 9  0.2227 vs 0.2209  diff 0.0018 (0.0011 to 0.0023) K  ratio 1.008 (1.005 to 1.011)  mean ratio 1.008 (1.005 to 1.011)  win 0.76
+
+== 7 block mean by group (published designs)
+climate A: greedy vs best rule                             n=108/15  0.2034 vs 0.1935  diff 0.0099 (0.0053 to 0.0157) K  ratio 1.051 (1.029 to 1.078)  mean ratio 1.033 (1.015 to 1.056)  win 0.69
+climate A: best found vs best rule                         n=108/15  0.2135 vs 0.1935  diff 0.0200 (0.0150 to 0.0248) K  ratio 1.104 (1.082 to 1.123)  mean ratio 1.094 (1.075 to 1.111)  win 1.00
+climate B: greedy vs best rule                             n= 88/14  0.1986 vs 0.1972  diff 0.0014 (-0.0033 to 0.0077) K  ratio 1.007 (0.982 to 1.035)  mean ratio 1.000 (0.982 to 1.020)  win 0.42   NOT ABOVE 0
+climate B: best found vs best rule                         n= 88/14  0.2137 vs 0.1972  diff 0.0166 (0.0135 to 0.0212) K  ratio 1.084 (1.074 to 1.098)  mean ratio 1.087 (1.079 to 1.096)  win 1.00
+climate C: greedy vs best rule                             n=100/17  0.2183 vs 0.2077  diff 0.0106 (0.0053 to 0.0146) K  ratio 1.051 (1.027 to 1.068)  mean ratio 1.039 (1.017 to 1.054)  win 0.76
+climate C: best found vs best rule                         n=100/17  0.2281 vs 0.2077  diff 0.0204 (0.0160 to 0.0231) K  ratio 1.098 (1.081 to 1.108)  mean ratio 1.094 (1.081 to 1.103)  win 1.00
+climate D: greedy vs best rule                             n= 36/ 5  0.2053 vs 0.1974  diff 0.0079 (0.0037 to 0.0095) K  ratio 1.040 (1.017 to 1.050)  mean ratio 1.027 (1.012 to 1.034)  win 0.69
+climate D: best found vs best rule                         n= 36/ 5  0.2145 vs 0.1974  diff 0.0171 (0.0166 to 0.0184) K  ratio 1.087 (1.080 to 1.099)  mean ratio 1.082 (1.078 to 1.091)  win 1.00
+size large: greedy vs best rule                            n=166/51  0.3330 vs 0.3185  diff 0.0146 (0.0087 to 0.0200) K  ratio 1.046 (1.028 to 1.061)  mean ratio 1.043 (1.025 to 1.059)  win 0.73
+size large: best found vs best rule                        n=166/51  0.3494 vs 0.3185  diff 0.0310 (0.0268 to 0.0350) K  ratio 1.097 (1.087 to 1.107)  mean ratio 1.096 (1.086 to 1.106)  win 1.00
+size small: greedy vs best rule                            n=166/51  0.0806 vs 0.0798  diff 0.0007 (-0.0001 to 0.0016) K  ratio 1.009 (0.999 to 1.020)  mean ratio 1.008 (0.998 to 1.018)  win 0.55   NOT ABOVE 0
+size small: best found vs best rule                        n=166/51  0.0867 vs 0.0798  diff 0.0069 (0.0061 to 0.0076) K  ratio 1.086 (1.077 to 1.094)  mean ratio 1.086 (1.077 to 1.094)  win 1.00
